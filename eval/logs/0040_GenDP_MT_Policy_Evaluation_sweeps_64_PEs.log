@@ -1,0 +1,17 @@
+# RUN 0040: GenDP-MT Policy Evaluation sweeps, 64 PEs (its eval.py, 200-cycle latency)
+# start 2026-11-18 17:16:56   cwd /mnt/r/code/570/570_gendb_addition
+# command: GMT_EVAL_PE=64 python3 sw/eval.py policy | tee /mnt/r/code/570/eval/gendpmt_policy_64.md
+
+## policy
+
+Policy Evaluation, cycles per sweep in steady state at N_PE = 64: the difference between 8 and 4 sweeps, so the cold first sweep drops out. Results stay golden-exact.
+
+| Format | States | D | Cycles per sweep | Spec model | Ratio | Nonzeros per cycle |
+|---|---|---|---|---|---|---|
+| F16 | 256 | 4 | 465 | 388 | 1.20x | 2.2 |
+| F16 | 1024 | 4 | 1203 | 880 | 1.37x | 3.4 |
+| F16 | 1024 | 8 | 1236 | 944 | 1.31x | 6.6 |
+| I32 | 512 | 4 | 1167 | 816 | 1.43x | 1.8 |
+
+<!-- 41 s -->
+

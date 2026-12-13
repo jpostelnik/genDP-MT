@@ -1,0 +1,116 @@
+
+=== python3 sw/test_iss.py (16:48:12)
+race check failures 0
+nussinov ISS failures 0
+F16 P 4 sweeps 101 code 0 top [0.0, -13.9453125, -19.90625, -21.875] bad []
+F16 P 16 sweeps 101 code 0 top [0.0, -13.9453125, -19.90625, -21.875] bad []
+I32 P 4 sweeps 131 code 0 top [0.0, -13.989, -19.984, -21.982] bad []
+I32 P 16 sweeps 131 code 0 top [0.0, -13.989, -19.984, -21.982] bad []
+I16 P 4 sweeps 98 code 0 top [0.0, -13.8984375, -19.8515625, -21.8359375] bad []
+I16 P 16 sweeps 98 code 0 top [0.0, -13.8984375, -19.8515625, -21.8359375] bad []
+policy ISS failures 0
+bsw ISS failures 0
+pairhmm ISS failures 0
+chain ISS failures 0
+poa ISS failures 0
+--- exit 0
+
+=== python3 sw/test_rtl.py --pe 4 (16:48:36)
+nussinov I16 vectors done, fails so far 0
+nussinov F16 vectors done, fails so far 0
+nussinov I32 vectors done, fails so far 0
+ok   policy F16 sweeps 101 delta 0x0 code 0 run 10834 []
+ok   policy I32 sweeps 131 delta 0x40 code 0 run 15580 []
+ok   policy I16 sweeps 98 delta 0x0 code 0 run 10519 []
+bsw done, fails 0
+bsw I32 done, fails 0
+pairhmm done, fails 0
+chain done, fails 0
+poa done, fails 0
+ok   fault ILLEGAL_CTRL []
+ok   fault ILLEGAL_COMP []
+ok   fault WINDOW mem []
+ok   fault WINDOW spm []
+ok   fault WINDOW SQ read, RD_LEN 2^31+1 []
+ok   fault WINDOW SQ write, WR_LEN 2^31+1 []
+ok   fault WINDOW SQ PACK16 write, WR_LEN 2^32-1 []
+ok   fault WINDOW HS, count 2^31+1 []
+ok   fault WATCHDOG []
+ok   fault ABORT []
+ok   fault IMAGE magic []
+ok   fault descriptor magic []
+rtl failures 0
+--- exit 0
+
+=== python3 sw/test_trace.py --pe 4 (16:49:59)
+ok   nussinov I16 240 block events, 61 enqueues []
+ok   nussinov F16 240 block events, 61 enqueues []
+ok   nussinov I32 456 block events, 61 enqueues []
+ok   policy F16 1120 block events, 81 enqueues []
+ok   policy I32 1120 block events, 81 enqueues []
+ok   policy I16 1120 block events, 81 enqueues []
+ok   bsw 260 block events, 3 enqueues []
+ok   pairhmm 56 block events, 3 enqueues []
+ok   chain 1680 block events, 62 enqueues []
+ok   poa 720 block events, 3 enqueues []
+ok   bsw I32 260 block events, 3 enqueues []
+trace failures 0
+--- exit 0
+
+=== python3 sw/test_perf.py --pe 4 (16:51:09)
+nussinov n=128 L2lat=1: cycles 46709, MAC/cycle 7.5 of 16, util 46.8%, L1 hit 6529 miss 152, L2 rd 17088 B, wr 16640 B, code 0, bad 0
+nussinov n=128 L2lat=200: cycles 49862, MAC/cycle 7.0 of 16, util 43.8%, L1 hit 6432 miss 249, L2 rd 17216 B, wr 16640 B, code 0, bad 0
+ok   slowdown at L2 latency 200: 1.07x, limit 1.25x
+ok   Policy sweep at L2 latency 800 vs 100: 1021 and 1021 cycles, 1.00x, limit 1.25x
+--- exit 0
+
+=== python3 sw/test_rtl.py --pe 16 --part nus,pol,bsw,ph,chain,poa (16:51:12)
+nussinov I16 vectors done, fails so far 0
+nussinov F16 vectors done, fails so far 0
+nussinov I32 vectors done, fails so far 0
+ok   policy F16 sweeps 101 delta 0x0 code 0 run 14865 []
+ok   policy I32 sweeps 131 delta 0x40 code 0 run 21542 []
+ok   policy I16 sweeps 98 delta 0x0 code 0 run 14436 []
+bsw done, fails 0
+bsw I32 done, fails 0
+pairhmm done, fails 0
+chain done, fails 0
+poa done, fails 0
+rtl failures 0
+--- exit 0
+
+=== python3 sw/test_mt.py --pe 4 --n 30 (16:53:39)
+ok   ['nusI16', 'polF16'] Q 2 thr 1 lat (20, 20, 10) seed 965274705 cycles=36921 rd_bursts=67 wr_bursts=287 max_out_rd=10 switches=2025 sw_max=13 sw_avg=12.5 
+ok   ['polF16', 'polI32'] Q 33 thr 30 lat (1, 1, 10) seed 60875732 cycles=26351 rd_bursts=30 wr_bursts=192 max_out_rd=5 switches=550 sw_max=13 sw_avg=12.3 ax
+ok   ['nusI32', 'bswI16'] Q 65536 thr 30 lat (20, 320, 0) seed 956461718 cycles=14171 rd_bursts=102 wr_bursts=213 max_out_rd=10 switches=4 sw_max=12 sw_avg=12.0 ax
+ok   ['nusF16', 'polI16'] Q 7 thr 2 lat (100, 100, 10) seed 65691502 cycles=20751 rd_bursts=48 wr_bursts=204 max_out_rd=10 switches=613 sw_max=13 sw_avg=12.4 a
+ok   ['ph', 'chain'] Q 1 thr 1 lat (100, 400, 0) seed 818629863 cycles=15991 rd_bursts=40 wr_bursts=42 max_out_rd=11 switches=141 sw_max=13 sw_avg=12.6 ax
+ok   ['poa', 'polF16'] Q 5000 thr 2 lat (20, 320, 0) seed 476079230 cycles=17321 rd_bursts=35 wr_bursts=193 max_out_rd=10 switches=3 sw_max=12 sw_avg=12.0 axi
+ok   ['nusI16', 'polI32', 'polF16', 'nusI16'] Q 65536 thr 30 lat (20, 320, 0) seed 742385984 cycles=41897 rd_bursts=153 wr_bursts=498 max_out_rd=15 switches=192 sw_max=12 sw_avg=12.0 
+ok   ['bswI16', 'polF16', 'nusI32', 'bswI16'] Q 2 thr 2 lat (20, 70, 0) seed 893739613 cycles=28527 rd_bursts=81 wr_bursts=143 max_out_rd=16 switches=1205 sw_max=14 sw_avg=12.6 
+ok   ['chain', 'poa', 'ph', 'bswI32'] Q 65536 thr 1 lat (1, 301, 40) seed 636493528 cycles=23067 rd_bursts=90 wr_bursts=249 max_out_rd=11 switches=22 sw_max=12 sw_avg=12.0 ax
+ok   ['nusI16', 'polF16'] Q 1 thr 8 lat (100, 400, 40) seed 906467884 cycles=39931 rd_bursts=67 wr_bursts=334 max_out_rd=10 switches=2093 sw_max=13 sw_avg=12.5 
+ok   ['polF16', 'polI32'] Q 200 thr 2 lat (20, 70, 40) seed 1072371851 cycles=23691 rd_bursts=30 wr_bursts=193 max_out_rd=11 switches=184 sw_max=13 sw_avg=12.0 a
+ok   ['nusI32', 'bswI16'] Q 65536 thr 30 lat (100, 100, 10) seed 521280113 cycles=4441 rd_bursts=33 wr_bursts=21 max_out_rd=10 switches=4 sw_max=12 sw_avg=12.0 axi4k
+ok   ['nusF16', 'polI16'] Q 5000 thr 30 lat (20, 320, 0) seed 788392424 cycles=17461 rd_bursts=58 wr_bursts=193 max_out_rd=10 switches=17 sw_max=13 sw_avg=12.1 ax
+ok   ['ph', 'chain'] Q 200 thr 8 lat (1, 51, 40) seed 231780618 cycles=6961 rd_bursts=37 wr_bursts=22 max_out_rd=13 switches=11 sw_max=13 sw_avg=12.3 axi4
+ok   ['poa', 'polF16'] Q 65536 thr 2 lat (100, 150, 10) seed 1051608830 cycles=14521 rd_bursts=34 wr_bursts=153 max_out_rd=10 switches=5 sw_max=12 sw_avg=12.0 axi
+ok   ['nusI16', 'polI32', 'polF16', 'nusI16'] Q 5000 thr 1 lat (20, 20, 10) seed 845248881 cycles=34127 rd_bursts=122 wr_bursts=352 max_out_rd=16 switches=196 sw_max=12 sw_avg=12.0 
+ok   ['bswI16', 'polF16', 'nusI32', 'bswI16'] Q 5000 thr 2 lat (1, 301, 0) seed 26417446 cycles=24607 rd_bursts=124 wr_bursts=257 max_out_rd=16 switches=25 sw_max=12 sw_avg=12.0 a
+ok   ['chain', 'poa', 'ph', 'bswI32'] Q 65536 thr 2 lat (100, 400, 0) seed 868560209 cycles=20337 rd_bursts=75 wr_bursts=237 max_out_rd=11 switches=13 sw_max=12 sw_avg=12.0 ax
+ok   ['nusI16', 'polF16'] Q 200 thr 8 lat (100, 150, 10) seed 578273269 cycles=19911 rd_bursts=67 wr_bursts=263 max_out_rd=10 switches=69 sw_max=13 sw_avg=12.3 ax
+ok   ['polF16', 'polI32'] Q 5000 thr 1 lat (20, 320, 40) seed 277561031 cycles=24811 rd_bursts=31 wr_bursts=193 max_out_rd=11 switches=184 sw_max=12 sw_avg=12.0 a
+ok   ['nusI32', 'bswI16'] Q 200 thr 2 lat (20, 20, 10) seed 783264694 cycles=11371 rd_bursts=81 wr_bursts=151 max_out_rd=10 switches=32 sw_max=14 sw_avg=12.8 ax
+ok   ['nusF16', 'polI16'] Q 200 thr 2 lat (100, 150, 10) seed 766200609 cycles=15711 rd_bursts=48 wr_bursts=160 max_out_rd=10 switches=43 sw_max=13 sw_avg=12.2 ax
+ok   ['ph', 'chain'] Q 33 thr 8 lat (1, 301, 40) seed 711112269 cycles=13121 rd_bursts=40 wr_bursts=42 max_out_rd=9 switches=9 sw_max=13 sw_avg=12.2 axi4k
+ok   ['poa', 'polF16'] Q 33 thr 1 lat (1, 301, 0) seed 388230663 cycles=25721 rd_bursts=47 wr_bursts=495 max_out_rd=10 switches=415 sw_max=13 sw_avg=12.4 a
+ok   ['nusI16', 'polI32', 'polF16', 'nusI16'] Q 65536 thr 1 lat (100, 150, 0) seed 151297683 cycles=34687 rd_bursts=119 wr_bursts=358 max_out_rd=16 switches=184 sw_max=13 sw_avg=12.0 
+ok   ['bswI16', 'polF16', 'nusI32', 'bswI16'] Q 1 thr 1 lat (20, 20, 10) seed 535924353 cycles=42597 rd_bursts=108 wr_bursts=272 max_out_rd=14 switches=2403 sw_max=14 sw_avg=12.6
+ok   ['chain', 'poa', 'ph', 'bswI32'] Q 7 thr 1 lat (100, 100, 10) seed 623380846 cycles=37697 rd_bursts=98 wr_bursts=274 max_out_rd=12 switches=1160 sw_max=13 sw_avg=12.6 
+ok   ['nusI16', 'polF16'] Q 1 thr 2 lat (1, 51, 40) seed 361088521 cycles=32931 rd_bursts=56 wr_bursts=267 max_out_rd=10 switches=1735 sw_max=13 sw_avg=12.4 
+ok   ['polF16', 'polI32'] Q 5000 thr 8 lat (100, 400, 10) seed 976464317 cycles=25161 rd_bursts=30 wr_bursts=193 max_out_rd=12 switches=184 sw_max=13 sw_avg=12.0 a
+ok   ['nusI32', 'bswI16'] Q 5000 thr 8 lat (20, 70, 0) seed 50754865 cycles=9621 rd_bursts=65 wr_bursts=98 max_out_rd=10 switches=6 sw_max=12 sw_avg=12.0 axi4k
+mt failures 0 of 30 sw_max 14
+mt total failures 0
+--- exit 0
+all done 16:53:51

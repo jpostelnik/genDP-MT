@@ -1,0 +1,5 @@
+design,PEs,pairs,cells,"cycles (one array, pairs in sequence)",cells/cycle/PE,cycles/pair
+GenDP (its simulator),4 (one array),1024,9062560,24827172,0.091,24245
+GenDP-MT (RTL),4,1024,8843524,63271004,0.035,61788
+GenDP-MT (RTL),16,1024,8843524,19147012,0.029,18698
+GenDP-MT (RTL),64,1024,8843524,8887648,0.016,8679

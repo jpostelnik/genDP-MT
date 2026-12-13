@@ -1,0 +1,10 @@
+109390 seed sequences in 4227 families
+sequence length: median 84.0, p90 187, p99 536, max 4065
+family median length: median 87, p90 192.0, max 3550.0
+<=   128  GenDP SPM dependency range in the paper (128):  76.6% of sequences,  75.7% of families
+<=   500  plain GenDP row store (~500):  98.9% of sequences,  99.1% of families
+<=  1022  GenDP-MT limit (1022):  99.4% of sequences,  99.8% of families
+wrote ../seqs/rfam_tRNA_76.txt  (X14835.1/6927-7002)
+wrote ../seqs/rfam_5S_rRNA_120.txt  (AB205145.1/27903-27784)
+wrote ../seqs/rfam_RNaseP_bact_a_350.txt  (AAKW01000074.1/145450-145799)
+wrote ../seqs/rfam_SSU_rRNA_bacteria_1499.txt  (ABGO01000325.1/3044-1546)

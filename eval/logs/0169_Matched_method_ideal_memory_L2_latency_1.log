@@ -1,0 +1,21 @@
+# RUN 0169: Matched method, ideal memory (L2 latency 1, closest to GenDP's simulator which has no memory latency): GenDP's bsw workload on batched design, 4x16 split and 1x64 joined, 1 context/array, per-task run counters; golden-checked
+# start 2026-12-05 22:24:37   cwd /mnt/r/code/570/eval/batched
+# command: export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; export GMT_LAT=1; nice python3 gendp_workloads_batched.py bsw | tee gendp_bsw_matched_lat1.md
+
+worktree 9d93b54
+GenDP's BSW (2048 pairs) on the batched design (GMT_ROOT /mnt/r/code/570/wt_batched), N_CTX = 1, L2 latency 1. 128 groups of at most 8 tasks. Every result checked against GenDP's golden output. Groups with a wrong result or failure: 0
+
+| design | mode | PEs | cycles | vs GenDP chip (higher = faster) |
+|---|---|---|---|---|
+| GenDP (its simulator) | one 4-PE array | 4 | 2932313 | 0.062x |
+| GenDP (its simulator) | chip: perfect split over 16 arrays | 64 | 183270 | 1.000x |
+| GenDP-MT batched (RTL) | 4 x 16 slices (split) | 64 | 1360380 | 0.135x |
+| GenDP-MT batched (RTL) | 1 x 64 (joined) | 64 | 3202780 | 0.057x |
+
+Matched method: per-task run counters (setup excluded), chip = sum / number of arrays, as GenDP's chip = one array / 16.
+
+| design | mode | arrays | sum of task run counters | chip cycles | vs GenDP chip (higher = faster) |
+|---|---|---|---|---|---|
+| GenDP (its simulator) | 16 x 4 | 16 | 2932313 | 183270 | 1.000x |
+| GenDP-MT batched (RTL) | 4 x 16 slices (split) | 4 | 4245180 | 1061295 | 0.173x |
+| GenDP-MT batched (RTL) | 1 x 64 (joined) | 1 | 3103250 | 3103250 | 0.059x |

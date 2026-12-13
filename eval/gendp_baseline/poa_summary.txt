@@ -1,0 +1,3 @@
+tasks 100, alignments (records) 1308, simulated 1208, skipped 100 (poa.cpp:285 loops i < poa_input_index, so the last record of each task never runs)
+non-empty correctness files: 0
+simulated alignments 1208  cells 420624051  cycles 5797078952  cells/cycle (one 4-PE array) 0.073  cells/cycle/PE 0.018

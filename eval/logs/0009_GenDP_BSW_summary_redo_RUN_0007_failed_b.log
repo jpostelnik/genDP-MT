@@ -1,0 +1,7 @@
+# RUN 0009: GenDP BSW: summary, redo (RUN 0007 failed: bad cell-count argument; its exit 0 was masked by | tee, wrapper now uses pipefail)
+# start 2026-11-12 12:32:36   cwd /mnt/r/code/570/GenDP/gendp
+# command: python3 /mnt/r/code/570/eval/gendp_baseline/bsw_summary.py /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt 45576549 /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt | tee /mnt/r/code/570/eval/gendp_baseline/bsw_51200_summary.txt
+
+pairs=51200 batches=12800 cells=45576549 cycles=75543238 mismatches=0
+cycles/batch=5902  cells/cycle per 4-PE array=0.603  per PE=0.151
+MCUPS/mm2 (7nm-normalized, paper formula, x16 arrays) = 28556

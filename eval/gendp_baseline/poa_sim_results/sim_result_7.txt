@@ -1,0 +1,20 @@
+Start Simulation: Wed Nov 18 15:38:12 2026
+
+DRAM load 7882
+DRAM store 2600484
+cycle 2806058
+len_y 494 len_x 499
+cycle 3381899
+len_y 500 len_x 556
+cycle 3712056
+len_y 506 len_x 584
+cycle 3938738
+len_y 499 len_x 612
+cycle 4038077
+len_y 492 len_x 630
+cycle 4132802
+len_y 485 len_x 641
+cycle 4242638
+len_y 485 len_x 650
+End Simulation: Wed Nov 18 15:38:47 2026
+

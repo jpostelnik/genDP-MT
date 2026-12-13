@@ -1,0 +1,15 @@
+kernel,L2_latency,idle_pct_one_context_64PE,gain_2ctx_self_pair_64PE
+nussinov,200,2.3,1.0246
+policy F16,200,13.4,1.0625
+policy I32,200,15.1,1.1030
+bsw,200,5.4,1.0279
+pairhmm,200,3.7,1.0062
+chain,200,8.8,1.0619
+poa,200,1.0,1.0131
+nussinov,800,18.3,1.0377
+policy F16,800,19.2,0.9427
+policy I32,800,24.3,1.0283
+bsw,800,15.8,1.1160
+pairhmm,800,11.5,1.0525
+chain,800,30.0,1.3343
+poa,800,31.8,0.9586

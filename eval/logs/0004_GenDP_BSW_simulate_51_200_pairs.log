@@ -1,0 +1,5 @@
+# RUN 0004: GenDP BSW: simulate 51,200 pairs
+# start 2026-11-12 12:25:24   cwd /mnt/r/code/570/GenDP/gendp
+# command: ./sim -k 1 -i /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt -o /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_output.txt -s -n 51200 > /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt
+
+read input /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt

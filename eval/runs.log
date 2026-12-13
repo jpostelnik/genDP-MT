@@ -1,0 +1,2250 @@
+===== RUN 0001: Inputs not regenerated: checksums of reference/input files used below =====
+start:    2026-11-12 12:25:07
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp-datasets
+command:  ls -la bsw_147_1m_8bit_input_512.txt bsw_147_1m_8bit_output.txt phmm_large_app_100000.txt phmm_large_output_100000.txt large.in poa_input.fasta; md5sum bsw_147_1m_8bit_output.txt large.in poa_input.fasta phmm_large_app_100000.txt phmm_large_output_100000.txt; echo; echo "bsw_147_1m_8bit_output.txt = GenDP golden BSW output from kernel/bwa-mem ksw-test (setup_gendp.sh step 4)."; echo "phmm_large_*_100000.txt = PARTIAL PairHMM reference output (reference program stopped at ~450k of 1.42M pairs on Nov 11 because writing all of it to R: takes ~6.5 h; only the first 100,001 pairs are used). See eval/gendp_baseline/run_phmm_sim.sh header."
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0001_Inputs_not_regenerated_checksums_of_refe.log
+end:      2026-11-12 12:25:23  (16 s)
+exit:     0
+--- last 15 lines of output ---
+  
+  -rwxrwxrwx 1 carlknox carlknox 205908679 Nov 11 03:04 bsw_147_1m_8bit_input_512.txt
+  -rwxrwxrwx 1 carlknox carlknox  30885705 Nov 11 03:07 bsw_147_1m_8bit_output.txt
+  -rwxrwxrwx 1 carlknox carlknox  33767045 Mar 19  2023 large.in
+  -rwxrwxrwx 1 carlknox carlknox 880530923 Nov 11 05:32 phmm_large_app_100000.txt
+  -rwxrwxrwx 1 carlknox carlknox   3833856 Nov 11 05:32 phmm_large_output_100000.txt
+  -rwxrwxrwx 1 carlknox carlknox 240567660 Mar 18  2023 poa_input.fasta
+  2d5f98be56156632c4c4385a43f49027  bsw_147_1m_8bit_output.txt
+  39bd241fa836247c7a19461c2716e491  large.in
+  fc4463b84381d735886f46287af9a5fd  poa_input.fasta
+  901c7af9ebe18b7a325d57aa647005f2  phmm_large_app_100000.txt
+  b73596bd8a27a09281f8cd05ffd98254  phmm_large_output_100000.txt
+  
+  bsw_147_1m_8bit_output.txt = GenDP golden BSW output from kernel/bwa-mem ksw-test (setup_gendp.sh step 4).
+  phmm_large_*_100000.txt = PARTIAL PairHMM reference output (reference program stopped at ~450k of 1.42M pairs on Nov 11 because writing all of it to R: takes ~6.5 h; only the first 100,001 pairs are used). See eval/gendp_baseline/run_phmm_sim.sh header.
+
+===== RUN 0002: Rfam download (not re-downloaded): checksum + licence =====
+start:    2026-11-12 12:25:23
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov/rfam
+command:  ls -la Rfam.seed.gz; md5sum Rfam.seed.gz; grep -n "Release\|Creative Commons" README | head -3; echo "downloaded Nov 11 04:14 with: curl -o Rfam.seed.gz https://ftp.ebi.ac.uk/pub/databases/Rfam/CURRENT/Rfam.seed.gz"
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0002_Rfam_download_not_re_downloaded_checksum.log
+end:      2026-11-12 12:25:24  (1 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0002: Rfam download (not re-downloaded): checksum + licence
+  # start 2026-11-12 12:25:23   cwd /mnt/r/code/570/eval/nussinov/rfam
+  # command: ls -la Rfam.seed.gz; md5sum Rfam.seed.gz; grep -n "Release\|Creative Commons" README | head -3; echo "downloaded Nov 11 04:14 with: curl -o Rfam.seed.gz https://ftp.ebi.ac.uk/pub/databases/Rfam/CURRENT/Rfam.seed.gz"
+  
+  -rwxrwxrwx 1 carlknox carlknox 5928432 Nov 11 04:14 Rfam.seed.gz
+  9a5fd1203aac3eaf3a00200f429e5aee  Rfam.seed.gz
+  4:Release 15.1
+  32:Rfam is freely available and in the public domain under the Creative Commons
+  68:Release 15.1
+  downloaded Nov 11 04:14 with: curl -o Rfam.seed.gz https://ftp.ebi.ac.uk/pub/databases/Rfam/CURRENT/Rfam.seed.gz
+
+===== RUN 0003: GenDP BSW: instruction generator =====
+start:    2026-11-12 12:25:24
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  python3 scripts/bsw_instruction_generator.py
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0003_GenDP_BSW_instruction_generator.log
+end:      2026-11-12 12:25:24  (0 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0003: GenDP BSW: instruction generator
+  # start 2026-11-12 12:25:24   cwd /mnt/r/code/570/GenDP/gendp
+  # command: python3 scripts/bsw_instruction_generator.py
+  
+
+===== RUN 0004: GenDP BSW: simulate 51,200 pairs =====
+start:    2026-11-12 12:25:24
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  ./sim -k 1 -i /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt -o /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_output.txt -s -n 51200 > /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0004_GenDP_BSW_simulate_51_200_pairs.log
+end:      2026-11-12 12:28:12  (168 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0004: GenDP BSW: simulate 51,200 pairs
+  # start 2026-11-12 12:25:24   cwd /mnt/r/code/570/GenDP/gendp
+  # command: ./sim -k 1 -i /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt -o /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_output.txt -s -n 51200 > /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt
+  
+  read input /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt
+
+===== RUN 0005: GenDP BSW: correctness vs golden (empty = 0 mismatches) =====
+start:    2026-11-12 12:28:12
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  python3 scripts/bsw_check_correctness.py /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_output.txt /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_output.txt | tee /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt; echo "mismatch lines: $(wc -l < /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt)"
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0005_GenDP_BSW_correctness_vs_golden_empty_0.log
+end:      2026-11-12 12:28:14  (2 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0005: GenDP BSW: correctness vs golden (empty = 0 mismatches)
+  # start 2026-11-12 12:28:12   cwd /mnt/r/code/570/GenDP/gendp
+  # command: python3 scripts/bsw_check_correctness.py /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_output.txt /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_output.txt | tee /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt; echo "mismatch lines: $(wc -l < /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt)"
+  
+  mismatch lines: 0
+
+===== RUN 0006: GenDP BSW: cell count for the 51,200 pairs (reference kernel) =====
+start:    2026-11-12 12:28:14
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  cd kernel/bwa-mem && ./ksw-test -i /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_character.txt -o /dev/null -x -n 51200 2>&1 | grep Update
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0006_GenDP_BSW_cell_count_for_the_51_200_pair.log
+end:      2026-11-12 12:28:17  (3 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0006: GenDP BSW: cell count for the 51,200 pairs (reference kernel)
+  # start 2026-11-12 12:28:14   cwd /mnt/r/code/570/GenDP/gendp
+  # command: cd kernel/bwa-mem && ./ksw-test -i /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_character.txt -o /dev/null -x -n 51200 2>&1 | grep Update
+  
+  Update 45576549 cells
+
+===== RUN 0007: GenDP BSW: summary (GenDP's throughput formula) =====
+start:    2026-11-12 12:28:17
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  python3 /mnt/r/code/570/eval/gendp_baseline/bsw_summary.py /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt command:
+45576549 /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt | tee /mnt/r/code/570/eval/gendp_baseline/bsw_51200_summary.txt
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0007_GenDP_BSW_summary_GenDP_s_throughput_for.log
+end:      2026-11-12 12:28:17  (0 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0007: GenDP BSW: summary (GenDP's throughput formula)
+  # start 2026-11-12 12:28:17   cwd /mnt/r/code/570/GenDP/gendp
+  # command: python3 /mnt/r/code/570/eval/gendp_baseline/bsw_summary.py /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt command:
+  45576549 /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt | tee /mnt/r/code/570/eval/gendp_baseline/bsw_51200_summary.txt
+  
+  Traceback (most recent call last):
+    File "/mnt/r/code/570/eval/gendp_baseline/bsw_summary.py", line 8, in <module>
+      cells = int(sys.argv[2]); t = cyc / (1024**3)
+  ValueError: invalid literal for int() with base 10: 'command:'
+  bash: line 2: 45576549: command not found
+
+===== RUN 0008: GenDP PairHMM: cut partial reference to 100,001 pairs, instruction generator, simulate, check =====
+start:    2026-11-12 12:28:17
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  bash /mnt/r/code/570/eval/gendp_baseline/run_phmm_sim.sh
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0008_GenDP_PairHMM_cut_partial_reference_to_1.log
+===== RUN 0009: GenDP BSW: summary, redo (RUN 0007 failed: bad cell-count argument; its exit 0 was masked by | tee, wrapper now uses pipefail) =====
+start:    2026-11-12 12:32:36
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  python3 /mnt/r/code/570/eval/gendp_baseline/bsw_summary.py /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt 45576549 /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt | tee /mnt/r/code/570/eval/gendp_baseline/bsw_51200_summary.txt
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0009_GenDP_BSW_summary_redo_RUN_0007_failed_b.log
+end:      2026-11-12 12:32:36  (0 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0009: GenDP BSW: summary, redo (RUN 0007 failed: bad cell-count argument; its exit 0 was masked by | tee, wrapper now uses pipefail)
+  # start 2026-11-12 12:32:36   cwd /mnt/r/code/570/GenDP/gendp
+  # command: python3 /mnt/r/code/570/eval/gendp_baseline/bsw_summary.py /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt 45576549 /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt | tee /mnt/r/code/570/eval/gendp_baseline/bsw_51200_summary.txt
+  
+  pairs=51200 batches=12800 cells=45576549 cycles=75543238 mismatches=0
+  cycles/batch=5902  cells/cycle per 4-PE array=0.603  per PE=0.151
+  MCUPS/mm2 (7nm-normalized, paper formula, x16 arrays) = 28556
+
+end:      2026-11-12 13:12:04  (2627 s)
+exit:     0
+--- last 15 lines of output ---
+  + ./sim -k 2 -i /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_app_100000_cut.txt -n 100000 -o /mnt/r/code/570/eval/gendp_baseline/phmm_100000_sim_output.txt -s
+  read input /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_app_100000_cut.txt
+  + t 'PairHMM sim end'
+  ++ date +%H:%M:%S
+  + echo '### PairHMM sim end: 13:12:04'
+  ### PairHMM sim end: 13:12:04
+  + python3 scripts/phmm_check_correctness.py /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_output_100000_cut.txt /mnt/r/code/570/eval/gendp_baseline/phmm_100000_sim_output.txt
+  ++ wc -l
+  ++ wc -l
+  + echo 'sim output lines: 100001  mismatching lines: 0'
+  sim output lines: 100001  mismatching lines: 0
+  + t 'PairHMM done'
+  ++ date +%H:%M:%S
+  + echo '### PairHMM done: 13:12:04'
+  ### PairHMM done: 13:12:04
+
+===== RUN 0010: GenDP PairHMM: summary (GenDP's throughput formula + cell/cycle sums) =====
+start:    2026-11-12 13:12:04
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  cd /mnt/r/code/570/eval/gendp_baseline && python3 /mnt/r/code/570/GenDP/gendp/scripts/phmm_throughput.py phmm_100000_sim_result.txt phmm_100000_correctness.txt | tee phmm_100000_summary.txt && awk '/^cells/{c+=$2; y+=$4; n++} END{printf "pairs %d  cells %d  cycles %d  cells/cycle (one 4-PE array) %.3f  cells/cycle/PE %.3f\n", n, c, y, c/y, c/y/4}' phmm_100000_sim_result.txt | tee -a phmm_100000_summary.txt
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0010_GenDP_PairHMM_summary_GenDP_s_throughput.log
+end:      2026-11-12 13:12:05  (1 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0010: GenDP PairHMM: summary (GenDP's throughput formula + cell/cycle sums)
+  # start 2026-11-12 13:12:04   cwd /mnt/r/code/570/GenDP/gendp
+  # command: cd /mnt/r/code/570/eval/gendp_baseline && python3 /mnt/r/code/570/GenDP/gendp/scripts/phmm_throughput.py phmm_100000_sim_result.txt phmm_100000_correctness.txt | tee phmm_100000_summary.txt && awk '/^cells/{c+=$2; y+=$4; n++} END{printf "pairs %d  cells %d  cycles %d  cells/cycle (one 4-PE array) %.3f  cells/cycle/PE %.3f\n", n, c, y, c/y, c/y/4}' phmm_100000_sim_result.txt | tee -a phmm_100000_summary.txt
+  
+  PairHMM Simulation results verified.
+  PairHMM Throughput: 17361.598 MCUPS/mm2
+  pairs 100001  cells 853296016  cycles 2326273674  cells/cycle (one 4-PE array) 0.367  cells/cycle/PE 0.092
+
+===== RUN 0011: GenDP POA: 100 tasks (reference kernel, simulate 8 at a time, check) =====
+start:    2026-11-12 13:12:05
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  bash /mnt/r/code/570/eval/gendp_baseline/run_poa.sh
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0011_GenDP_POA_100_tasks_reference_kernel_sim.log
+===== RUN 0012: GenDP POA: redo of RUN 0011 (interrupted by WSL crash on Nov 12), now 4 simulators at a time =====
+start:    2026-11-18 15:20:35
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  bash /mnt/r/code/570/eval/gendp_baseline/run_poa.sh
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0012_GenDP_POA_redo_of_RUN_0011_interrupted_b.log
+===== RUN 0013: GenDP POA: redo of RUN 0011 (interrupted by WSL crash on Nov 12), now 2 simulators at a time =====
+start:    2026-11-18 15:23:50
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  bash /mnt/r/code/570/eval/gendp_baseline/run_poa.sh
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0013_GenDP_POA_redo_of_RUN_0011_interrupted_b.log
+end:      2026-11-18 16:45:55  (4925 s)
+exit:     0
+--- last 15 lines of output ---
+  ++ date +%H:%M:%S
+  + echo '### POA reference done: 15:36:37'
+  ### POA reference done: 15:36:37
+  + bash scripts/poa_throughput.sh
+  + t 'POA done'
+  ++ date +%H:%M:%S
+  + echo '### POA done: 16:45:54'
+  ### POA done: 16:45:54
+  + cp -r poa_sim_results poa_correctness /mnt/r/code/570/eval/gendp_baseline/
+  + tail -5 /mnt/r/code/570/eval/gendp_baseline/poa_throughput.txt
+  read input ../gendp-datasets/poa/input/input_98
+  read input ../gendp-datasets/poa/input/input_99
+  read input ../gendp-datasets/poa/input/input_100
+  POA Simulation results verified.
+  POA Throughput: 3434.280 MCUPS/mm2
+
+===== RUN 0014: GenDP POA: summary =====
+start:    2026-11-18 16:45:56
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  bash /mnt/r/code/570/eval/gendp_baseline/poa_summary.sh | tee /mnt/r/code/570/eval/gendp_baseline/poa_summary.txt; tail -2 /mnt/r/code/570/eval/gendp_baseline/poa_throughput.txt
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0014_GenDP_POA_summary.log
+end:      2026-11-18 16:45:57  (1 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0014: GenDP POA: summary
+  # start 2026-11-18 16:45:56   cwd /mnt/r/code/570/GenDP/gendp
+  # command: bash /mnt/r/code/570/eval/gendp_baseline/poa_summary.sh | tee /mnt/r/code/570/eval/gendp_baseline/poa_summary.txt; tail -2 /mnt/r/code/570/eval/gendp_baseline/poa_throughput.txt
+  
+  tasks 100, alignments (records) 1308, simulated 1208, skipped 100 (poa.cpp:285 loops i < poa_input_index, so the last record of each task never runs)
+  non-empty correctness files: 0
+  simulated alignments 1208  cells 420624051  cycles 5797078952  cells/cycle (one 4-PE array) 0.073  cells/cycle/PE 0.018
+  POA Simulation results verified.
+  POA Throughput: 3434.280 MCUPS/mm2
+
+===== RUN 0015: GenDP profiling build (-DPROFILE, into eval/gendp_profile) =====
+start:    2026-11-18 16:45:57
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  cd /mnt/r/code/570/eval/gendp_profile && rm -f *.o && for f in /mnt/r/code/570/GenDP/gendp/*.cpp; do [ $(basename $f) = test.cpp ] && continue; g++ -c -O2 -std=c++11 -w -DPROFILE -I/mnt/r/code/570/GenDP/gendp $f -o $(basename $f .cpp).o || exit 1; done && g++ -O2 *.o -o sim_profile && ls -la sim_profile
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0015_GenDP_profiling_build_DPROFILE_into_eval.log
+end:      2026-11-18 16:46:04  (7 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0015: GenDP profiling build (-DPROFILE, into eval/gendp_profile)
+  # start 2026-11-18 16:45:57   cwd /mnt/r/code/570/GenDP/gendp
+  # command: cd /mnt/r/code/570/eval/gendp_profile && rm -f *.o && for f in /mnt/r/code/570/GenDP/gendp/*.cpp; do [ $(basename $f) = test.cpp ] && continue; g++ -c -O2 -std=c++11 -w -DPROFILE -I/mnt/r/code/570/GenDP/gendp $f -o $(basename $f .cpp).o || exit 1; done && g++ -O2 *.o -o sim_profile && ls -la sim_profile
+  
+  -rwxrwxrwx 1 carlknox carlknox 124648 Nov 18 16:46 sim_profile
+
+===== RUN 0016: GenDP BSW: regenerate instruction files before the profile run =====
+start:    2026-11-18 16:46:04
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  python3 scripts/bsw_instruction_generator.py
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0016_GenDP_BSW_regenerate_instruction_files_b.log
+end:      2026-11-18 16:46:04  (0 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0016: GenDP BSW: regenerate instruction files before the profile run
+  # start 2026-11-18 16:46:04   cwd /mnt/r/code/570/GenDP/gendp
+  # command: python3 scripts/bsw_instruction_generator.py
+  
+
+===== RUN 0017: GenDP BSW profile: first 64 pairs, per-cycle trace =====
+start:    2026-11-18 16:46:04
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  /mnt/r/code/570/eval/gendp_profile/sim_profile -k 1 -i /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt -o /mnt/r/code/570/eval/gendp_profile/bsw64_out.txt -s -n 64 > /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt; ls -la /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0017_GenDP_BSW_profile_first_64_pairs_per_cyc.log
+end:      2026-11-18 16:47:42  (98 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0017: GenDP BSW profile: first 64 pairs, per-cycle trace
+  # start 2026-11-18 16:46:04   cwd /mnt/r/code/570/GenDP/gendp
+  # command: /mnt/r/code/570/eval/gendp_profile/sim_profile -k 1 -i /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt -o /mnt/r/code/570/eval/gendp_profile/bsw64_out.txt -s -n 64 > /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt; ls -la /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt
+  
+  read input /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt
+  -rwxrwxrwx 1 carlknox carlknox 42015287 Nov 18 16:47 /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt
+
+===== RUN 0018: GenDP BSW profile: tally control slots =====
+start:    2026-11-18 16:47:42
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  python3 /mnt/r/code/570/eval/gendp_profile/mix.py /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt | tee /mnt/r/code/570/eval/gendp_profile/bsw64_mix.txt
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0018_GenDP_BSW_profile_tally_control_slots.log
+end:      2026-11-18 16:47:43  (1 s)
+exit:     0
+--- last 15 lines of output ---
+  # command: python3 /mnt/r/code/570/eval/gendp_profile/mix.py /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt | tee /mnt/r/code/570/eval/gendp_profile/bsw64_mix.txt
+  
+  control slot-cycles, % of all slot-cycles (2 per PE per cycle)
+  PE     move-data  move-instr      set-PC branch/jump  addr-arith       no-op        wait
+  0          30.4%        1.6%        6.3%        0.0%        4.7%       42.7%       14.2%
+  1          29.0%        1.6%        6.3%        0.0%        0.7%       48.0%       14.2%
+  2          28.0%        1.6%        6.3%        0.0%        0.7%       49.1%       14.2%
+  3          22.6%        1.6%        6.4%        0.0%        0.7%       54.4%       14.2%
+  all        27.5%        1.6%        6.3%        0.0%        1.7%       48.6%       14.2%
+  
+  compute: % of cycles the CU pair issued a non-halt instruction
+  PE0: 65.2%  (20585 of 31570)
+  PE1: 65.5%  (20665 of 31570)
+  PE2: 65.2%  (20585 of 31570)
+  PE3: 65.8%  (20762 of 31570)
+
+===== RUN 0019: GenDP profiling build gives same cycles as normal build (first 16 batches) =====
+start:    2026-11-18 16:47:43
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/GenDP/gendp
+command:  grep ^cycle /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt | head -16 | awk '{s+=$NF} END{print "profile build:", s}'; grep ^cycle /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt | head -16 | awk '{s+=$NF} END{print "normal build: ", s}'
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0019_GenDP_profiling_build_gives_same_cycles.log
+end:      2026-11-18 16:47:44  (1 s)
+exit:     141
+--- last 15 lines of output ---
+  # RUN 0019: GenDP profiling build gives same cycles as normal build (first 16 batches)
+  # start 2026-11-18 16:47:43   cwd /mnt/r/code/570/GenDP/gendp
+  # command: grep ^cycle /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt | head -16 | awk '{s+=$NF} END{print "profile build:", s}'; grep ^cycle /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt | head -16 | awk '{s+=$NF} END{print "normal build: ", s}'
+  
+  profile build: 31570
+  normal build:  31570
+
+===== RUN 0020: GenDP-MT: switch to the Nov 18 commit fc76142 (branch rtl/pe64-defaults-clock-gating; was d3c93b4) =====
+start:    2026-11-18 16:47:44
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/570_gendb_addition
+command:  git fetch -q origin && git checkout --detach fc76142 && git log -3 --format='%h %ad %an: %s' --date=short
+versions: GenDP 6aab293 | GenDP-MT d3c93b4 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0020_GenDP_MT_switch_to_the_Nov_18_commit_fc7.log
+end:      2026-11-18 16:47:45  (1 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0020: GenDP-MT: switch to the Nov 18 commit fc76142 (branch rtl/pe64-defaults-clock-gating; was d3c93b4)
+  # start 2026-11-18 16:47:44   cwd /mnt/r/code/570/570_gendb_addition
+  # command: git fetch -q origin && git checkout --detach fc76142 && git log -3 --format='%h %ad %an: %s' --date=short
+  
+  HEAD is now at fc76142 Merge pull request #3 from jpostelnik/rtl/pe64-defaults-clock-gating
+  fc76142 2026-11-18 Jonathan Postelnik: Merge pull request #3 from jpostelnik/rtl/pe64-defaults-clock-gating
+  d662713 2026-11-18 jpostelnik: Measure 2 and 4 contexts at 64 PEs; fix a testbench done race
+  776155e 2026-11-18 jpostelnik: update .gitignore
+
+===== RUN 0022: GenDP-MT: core tests one by one (lint/yosys/icarus skipped: local tool versions) =====
+start:    2026-11-18 16:48:12
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/570_gendb_addition
+command:  sh /mnt/r/code/570/eval/design_core_tests.sh 2>&1 | tee /mnt/r/code/570/eval/design_core_tests.log
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0022_GenDP_MT_core_tests_one_by_one_lint_yosy.log
+end:      2026-11-18 16:53:51  (339 s)
+exit:     0
+--- last 15 lines of output ---
+  ok   ['polF16', 'polI32'] Q 5000 thr 1 lat (20, 320, 40) seed 277561031 cycles=24811 rd_bursts=31 wr_bursts=193 max_out_rd=11 switches=184 sw_max=12 sw_avg=12.0 a
+  ok   ['nusI32', 'bswI16'] Q 200 thr 2 lat (20, 20, 10) seed 783264694 cycles=11371 rd_bursts=81 wr_bursts=151 max_out_rd=10 switches=32 sw_max=14 sw_avg=12.8 ax
+  ok   ['nusF16', 'polI16'] Q 200 thr 2 lat (100, 150, 10) seed 766200609 cycles=15711 rd_bursts=48 wr_bursts=160 max_out_rd=10 switches=43 sw_max=13 sw_avg=12.2 ax
+  ok   ['ph', 'chain'] Q 33 thr 8 lat (1, 301, 40) seed 711112269 cycles=13121 rd_bursts=40 wr_bursts=42 max_out_rd=9 switches=9 sw_max=13 sw_avg=12.2 axi4k
+  ok   ['poa', 'polF16'] Q 33 thr 1 lat (1, 301, 0) seed 388230663 cycles=25721 rd_bursts=47 wr_bursts=495 max_out_rd=10 switches=415 sw_max=13 sw_avg=12.4 a
+  ok   ['nusI16', 'polI32', 'polF16', 'nusI16'] Q 65536 thr 1 lat (100, 150, 0) seed 151297683 cycles=34687 rd_bursts=119 wr_bursts=358 max_out_rd=16 switches=184 sw_max=13 sw_avg=12.0 
+  ok   ['bswI16', 'polF16', 'nusI32', 'bswI16'] Q 1 thr 1 lat (20, 20, 10) seed 535924353 cycles=42597 rd_bursts=108 wr_bursts=272 max_out_rd=14 switches=2403 sw_max=14 sw_avg=12.6
+  ok   ['chain', 'poa', 'ph', 'bswI32'] Q 7 thr 1 lat (100, 100, 10) seed 623380846 cycles=37697 rd_bursts=98 wr_bursts=274 max_out_rd=12 switches=1160 sw_max=13 sw_avg=12.6 
+  ok   ['nusI16', 'polF16'] Q 1 thr 2 lat (1, 51, 40) seed 361088521 cycles=32931 rd_bursts=56 wr_bursts=267 max_out_rd=10 switches=1735 sw_max=13 sw_avg=12.4 
+  ok   ['polF16', 'polI32'] Q 5000 thr 8 lat (100, 400, 10) seed 976464317 cycles=25161 rd_bursts=30 wr_bursts=193 max_out_rd=12 switches=184 sw_max=13 sw_avg=12.0 a
+  ok   ['nusI32', 'bswI16'] Q 5000 thr 8 lat (20, 70, 0) seed 50754865 cycles=9621 rd_bursts=65 wr_bursts=98 max_out_rd=10 switches=6 sw_max=12 sw_avg=12.0 axi4k
+  mt failures 0 of 30 sw_max 14
+  mt total failures 0
+  --- exit 0
+  all done 16:53:51
+
+===== RUN 0023: GenDP-MT: design RTL tests at 64 PEs (Nussinov, Policy Eval, BSW, PairHMM, Chain, POA) =====
+start:    2026-11-18 16:53:51
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/570_gendb_addition
+command:  python3 sw/test_rtl.py --pe 64 --part nus,pol,bsw,ph,chain,poa
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0023_GenDP_MT_design_RTL_tests_at_64_PEs_Nuss.log
+end:      2026-11-18 17:03:08  (557 s)
+exit:     0
+--- last 15 lines of output ---
+  # start 2026-11-18 16:53:51   cwd /mnt/r/code/570/570_gendb_addition
+  # command: python3 sw/test_rtl.py --pe 64 --part nus,pol,bsw,ph,chain,poa
+  
+  nussinov I16 vectors done, fails so far 0
+  nussinov F16 vectors done, fails so far 0
+  nussinov I32 vectors done, fails so far 0
+  ok   policy F16 sweeps 101 delta 0x0 code 0 run 40286 []
+  ok   policy I32 sweeps 131 delta 0x40 code 0 run 60287 []
+  ok   policy I16 sweeps 98 delta 0x0 code 0 run 39137 []
+  bsw done, fails 0
+  bsw I32 done, fails 0
+  pairhmm done, fails 0
+  chain done, fails 0
+  poa done, fails 0
+  rtl failures 0
+
+===== RUN 0029: Nussinov: GenDP microbenchmark build (GenDP's unmodified libsimulator.a) =====
+start:    2026-11-18 17:07:06
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  g++ -O2 -std=c++11 -w -I/mnt/r/code/570/GenDP/gendp gendp_microbench.cpp /mnt/r/code/570/GenDP/gendp/libsimulator.a -fsanitize=address -static-libasan -lpthread -o gendp_microbench && ls -la gendp_microbench
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0029_Nussinov_GenDP_microbenchmark_build_GenD.log
+end:      2026-11-18 17:07:08  (2 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0029: Nussinov: GenDP microbenchmark build (GenDP's unmodified libsimulator.a)
+  # start 2026-11-18 17:07:06   cwd /mnt/r/code/570/eval/nussinov
+  # command: g++ -O2 -std=c++11 -w -I/mnt/r/code/570/GenDP/gendp gendp_microbench.cpp /mnt/r/code/570/GenDP/gendp/libsimulator.a -fsanitize=address -static-libasan -lpthread -o gendp_microbench && ls -la gendp_microbench
+  
+  -rwxrwxrwx 1 carlknox carlknox 2566536 Nov 18 17:07 gendp_microbench
+
+===== RUN 0030: Nussinov: GenDP microbenchmark runs + negative control =====
+start:    2026-11-18 17:07:08
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  for k in 8 64 256 500; do echo "\$ ./gendp_microbench $k"; ./gendp_microbench $k; done; echo; echo "\$ ./gendp_microbench 64 1 conflict   # negative control"; ./gendp_microbench 64 1 conflict; echo "exit $?"
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0030_Nussinov_GenDP_microbenchmark_runs_negat.log
+end:      2026-11-18 17:07:08  (0 s)
+exit:     0
+--- last 15 lines of output ---
+  K=8 words  total_cycles=41  acc=1986 want=1986 OK  forwarded_in_order=8/8
+  main pushes 1 word / 2 cycles (16 cycles for the stream); PE0 keeps up iff acc is right
+  $ ./gendp_microbench 64
+  K=64 words  total_cycles=153  acc=2253 want=2253 OK  forwarded_in_order=64/64
+  main pushes 1 word / 2 cycles (128 cycles for the stream); PE0 keeps up iff acc is right
+  $ ./gendp_microbench 256
+  K=256 words  total_cycles=537  acc=3734 want=3734 OK  forwarded_in_order=256/256
+  main pushes 1 word / 2 cycles (512 cycles for the stream); PE0 keeps up iff acc is right
+  $ ./gendp_microbench 500
+  K=500 words  total_cycles=1025  acc=5427 want=5427 OK  forwarded_in_order=500/500
+  main pushes 1 word / 2 cycles (1000 cycles for the stream); PE0 keeps up iff acc is right
+  
+  $ ./gendp_microbench 64 1 conflict   # negative control
+  PE[0] PC[5 5] dest position confliction.
+  exit 255
+
+===== RUN 0031: Nussinov: GenDP estimate equation vs cycle model =====
+start:    2026-11-18 17:07:08
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  python3 model_equations.py | tee model_equations.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0031_Nussinov_GenDP_estimate_equation_vs_cycl.log
+end:      2026-11-18 17:07:08  (0 s)
+exit:     0
+--- last 15 lines of output ---
+  | 128 | 4 | 2 | 224960 | 223296 | 0.993 | 0.388 | 0.391 |
+  | 128 | 16 | 2 | 66880 | 64832 | 0.969 | 0.327 | 0.337 |
+  | 128 | 64 | 2 | 34080 | 31936 | 0.937 | 0.160 | 0.171 |
+  | 256 | 4 | 2 | 1576320 | 1572992 | 0.998 | 0.443 | 0.444 |
+  | 256 | 16 | 2 | 427648 | 423552 | 0.990 | 0.409 | 0.413 |
+  | 256 | 64 | 2 | 153920 | 149632 | 0.972 | 0.284 | 0.292 |
+  | 500 | 4 | 2 | 11054500 | 11048000 | 0.999 | 0.471 | 0.471 |
+  | 500 | 16 | 2 | 2875388 | 2867196 | 0.997 | 0.453 | 0.454 |
+  | 500 | 64 | 2 | 857308 | 848732 | 0.990 | 0.380 | 0.384 |
+  | 76 | 4 | 2 | 57000 | 56012 | 0.983 | 0.321 | 0.326 |
+  | 76 | 16 | 2 | 19288 | 18008 | 0.934 | 0.237 | 0.254 |
+  | 120 | 4 | 2 | 188780 | 187220 | 0.992 | 0.381 | 0.385 |
+  | 120 | 16 | 2 | 57160 | 55112 | 0.964 | 0.315 | 0.327 |
+  | 350 | 4 | 2 | 3894878 | 3890302 | 0.999 | 0.459 | 0.459 |
+  | 350 | 16 | 2 | 1032018 | 1026386 | 0.995 | 0.433 | 0.435 |
+
+===== RUN 0032: Nussinov: GenDP estimate (equation) table =====
+start:    2026-11-18 17:07:08
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  python3 gendp_estimate.py
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0032_Nussinov_GenDP_estimate_equation_table.log
+end:      2026-11-18 17:07:09  (1 s)
+exit:     0
+--- last 15 lines of output ---
+     64   4  2      36384    0.300
+     64  16  2      12064    0.226
+     76   4  2      56012    0.326
+     76  16  2      18008    0.254
+    120   4  2     187220    0.385
+    120  16  2      55112    0.327
+    128   4  2     223296    0.391
+    128  16  2      64832    0.337
+    256   4  2    1572992    0.444
+    256  16  2     423552    0.413
+    350   4  2    3890302    0.459
+    350  16  2    1026386    0.435
+    500   4  2   11048000    0.471
+    500  16  2    2867196    0.454
+  
+
+===== RUN 0034: Nussinov: GenDP-MT RTL sweep, random RNAs (n x PEs x L2 latency) =====
+start:    2026-11-18 17:07:10
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  nice -n 5 python3 gendpmt_rtl_sweep.py | tee gendpmt_rtl_sweep.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0034_Nussinov_GenDP_MT_RTL_sweep_random_RNAs.log
+end:      2026-11-18 17:13:13  (363 s)
+exit:     0
+--- last 15 lines of output ---
+  | 64 | 16 | 200 | 6497 | 43680 | 6.72 | 0.42 | 10.5% | 1 |
+  | 128 | 16 | 1 | 17845 | 349504 | 19.59 | 1.22 | 30.6% | 2 |
+  | 128 | 16 | 200 | 19599 | 349504 | 17.83 | 1.11 | 27.9% | 2 |
+  | 256 | 16 | 1 | 79159 | 2796160 | 35.32 | 2.21 | 55.2% | 7 |
+  | 256 | 16 | 200 | 82532 | 2796160 | 33.88 | 2.12 | 52.9% | 7 |
+  | 510 | 16 | 1 | 458011 | 22108415 | 48.27 | 3.02 | 75.4% | 40 |
+  | 510 | 16 | 200 | 465562 | 22108415 | 47.49 | 2.97 | 74.2% | 40 |
+  | 64 | 64 | 1 | 6682 | 43680 | 6.54 | 0.10 | 2.6% | 3 |
+  | 64 | 64 | 200 | 7232 | 43680 | 6.04 | 0.09 | 2.4% | 4 |
+  | 128 | 64 | 1 | 11854 | 349504 | 29.48 | 0.46 | 11.5% | 5 |
+  | 128 | 64 | 200 | 12458 | 349504 | 28.05 | 0.44 | 11.0% | 6 |
+  | 256 | 64 | 1 | 39160 | 2796160 | 71.40 | 1.12 | 27.9% | 16 |
+  | 256 | 64 | 200 | 40963 | 2796160 | 68.26 | 1.07 | 26.7% | 16 |
+  | 510 | 64 | 1 | 166869 | 22108415 | 132.49 | 2.07 | 51.8% | 64 |
+  | 510 | 64 | 200 | 171029 | 22108415 | 129.27 | 2.02 | 50.5% | 68 |
+
+===== RUN 0037: GenDP-MT BSW cells/cycle/PE (its own BSW test) =====
+start:    2026-11-18 17:15:55
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval
+command:  python3 gendpmt_bsw_cells.py | tee gendpmt_bsw_cells.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0037_GenDP_MT_BSW_cells_cycle_PE_its_own_BSW.log
+end:      2026-11-18 17:16:41  (46 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0037: GenDP-MT BSW cells/cycle/PE (its own BSW test)
+  # start 2026-11-18 17:15:55   cwd /mnt/r/code/570/eval
+  # command: python3 gendpmt_bsw_cells.py | tee gendpmt_bsw_cells.md
+  
+  | N_PE | ref len (rows) | query len | lanes | cells | L2 lat | cycles | cells/cycle/PE |
+  |---|---|---|---|---|---|---|---|
+  | 4 | 64 | 150 | 2 | 19200 | 1 | 32614 | 0.147 |
+  | 4 | 64 | 150 | 2 | 19200 | 200 | 36470 | 0.132 |
+  | 16 | 256 | 150 | 2 | 76800 | 1 | 35533 | 0.135 |
+  | 16 | 256 | 150 | 2 | 76800 | 200 | 38893 | 0.123 |
+  | 64 | 1024 | 150 | 2 | 307200 | 1 | 46529 | 0.103 |
+  | 64 | 1024 | 150 | 2 | 307200 | 200 | 49974 | 0.096 |
+
+===== RUN 0038: GenDP-MT Policy Evaluation sweeps, 16 PEs (its eval.py, 200-cycle latency) =====
+start:    2026-11-18 17:16:41
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/570_gendb_addition
+command:  GMT_EVAL_PE=16 python3 sw/eval.py policy | tee /mnt/r/code/570/eval/gendpmt_policy_16.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0038_GenDP_MT_Policy_Evaluation_sweeps_16_PEs.log
+end:      2026-11-18 17:16:52  (11 s)
+exit:     0
+--- last 15 lines of output ---
+  # command: GMT_EVAL_PE=16 python3 sw/eval.py policy | tee /mnt/r/code/570/eval/gendpmt_policy_16.md
+  
+  ## policy
+  
+  Policy Evaluation, cycles per sweep in steady state at N_PE = 16: the difference between 8 and 4 sweeps, so the cold first sweep drops out. Results stay golden-exact.
+  
+  | Format | States | D | Cycles per sweep | Spec model | Ratio | Nonzeros per cycle |
+  |---|---|---|---|---|---|---|
+  | F16 | 256 | 4 | 437 | 352 | 1.24x | 2.3 |
+  | F16 | 1024 | 4 | 1583 | 1168 | 1.36x | 2.6 |
+  | F16 | 1024 | 8 | 1850 | 1424 | 1.30x | 4.4 |
+  | I32 | 512 | 4 | 1401 | 912 | 1.54x | 1.5 |
+  
+  <!-- 11 s -->
+  
+
+===== RUN 0039: GenDP-MT Policy Evaluation sweeps, 4 PEs (its eval.py, 200-cycle latency) =====
+start:    2026-11-18 17:16:52
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/570_gendb_addition
+command:  GMT_EVAL_PE=4 python3 sw/eval.py policy | tee /mnt/r/code/570/eval/gendpmt_policy_4.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0039_GenDP_MT_Policy_Evaluation_sweeps_4_PEs.log
+end:      2026-11-18 17:16:56  (4 s)
+exit:     0
+--- last 15 lines of output ---
+  # command: GMT_EVAL_PE=4 python3 sw/eval.py policy | tee /mnt/r/code/570/eval/gendpmt_policy_4.md
+  
+  ## policy
+  
+  Policy Evaluation, cycles per sweep in steady state at N_PE = 4: the difference between 8 and 4 sweeps, so the cold first sweep drops out. Results stay golden-exact.
+  
+  | Format | States | D | Cycles per sweep | Spec model | Ratio | Nonzeros per cycle |
+  |---|---|---|---|---|---|---|
+  | F16 | 256 | 4 | 765 | 748 | 1.02x | 1.3 |
+  | F16 | 1024 | 4 | 2877 | 2860 | 1.01x | 1.4 |
+  | F16 | 1024 | 8 | 3901 | 3884 | 1.00x | 2.1 |
+  | I32 | 512 | 4 | 2101 | 1836 | 1.14x | 1.0 |
+  
+  <!-- 3 s -->
+  
+
+===== RUN 0040: GenDP-MT Policy Evaluation sweeps, 64 PEs (its eval.py, 200-cycle latency) =====
+start:    2026-11-18 17:16:56
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/570_gendb_addition
+command:  GMT_EVAL_PE=64 python3 sw/eval.py policy | tee /mnt/r/code/570/eval/gendpmt_policy_64.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0040_GenDP_MT_Policy_Evaluation_sweeps_64_PEs.log
+end:      2026-11-18 17:17:37  (41 s)
+exit:     0
+--- last 15 lines of output ---
+  # command: GMT_EVAL_PE=64 python3 sw/eval.py policy | tee /mnt/r/code/570/eval/gendpmt_policy_64.md
+  
+  ## policy
+  
+  Policy Evaluation, cycles per sweep in steady state at N_PE = 64: the difference between 8 and 4 sweeps, so the cold first sweep drops out. Results stay golden-exact.
+  
+  | Format | States | D | Cycles per sweep | Spec model | Ratio | Nonzeros per cycle |
+  |---|---|---|---|---|---|---|
+  | F16 | 256 | 4 | 465 | 388 | 1.20x | 2.2 |
+  | F16 | 1024 | 4 | 1203 | 880 | 1.37x | 3.4 |
+  | F16 | 1024 | 8 | 1236 | 944 | 1.31x | 6.6 |
+  | I32 | 512 | 4 | 1167 | 816 | 1.43x | 1.8 |
+  
+  <!-- 41 s -->
+  
+
+===== RUN 0041: Combine policy outputs into gendpmt_policy.md =====
+start:    2026-11-18 17:17:37
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/570_gendb_addition
+command:  { echo '## N_PE=16'; cat /mnt/r/code/570/eval/gendpmt_policy_16.md; echo; echo '## N_PE=4'; cat /mnt/r/code/570/eval/gendpmt_policy_4.md; echo; echo '## N_PE=64'; cat /mnt/r/code/570/eval/gendpmt_policy_64.md; } > /mnt/r/code/570/eval/gendpmt_policy.md && rm /mnt/r/code/570/eval/gendpmt_policy_16.md /mnt/r/code/570/eval/gendpmt_policy_4.md /mnt/r/code/570/eval/gendpmt_policy_64.md && cat /mnt/r/code/570/eval/gendpmt_policy.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0041_Combine_policy_outputs_into_gendpmt_poli.log
+end:      2026-11-18 17:17:38  (1 s)
+exit:     0
+--- last 15 lines of output ---
+  
+  ## N_PE=64
+  ## policy
+  
+  Policy Evaluation, cycles per sweep in steady state at N_PE = 64: the difference between 8 and 4 sweeps, so the cold first sweep drops out. Results stay golden-exact.
+  
+  | Format | States | D | Cycles per sweep | Spec model | Ratio | Nonzeros per cycle |
+  |---|---|---|---|---|---|---|
+  | F16 | 256 | 4 | 465 | 388 | 1.20x | 2.2 |
+  | F16 | 1024 | 4 | 1203 | 880 | 1.37x | 3.4 |
+  | F16 | 1024 | 8 | 1236 | 944 | 1.31x | 6.6 |
+  | I32 | 512 | 4 | 1167 | 816 | 1.43x | 1.8 |
+  
+  <!-- 41 s -->
+  
+
+===== RUN 0042: Policy Evaluation: GenDP lower bound (analysis) vs GenDP-MT RTL =====
+start:    2026-11-18 17:17:38
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/policy
+command:  python3 gendp_bound.py
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0042_Policy_Evaluation_GenDP_lower_bound_anal.log
+end:      2026-11-18 17:17:38  (0 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0042: Policy Evaluation: GenDP lower bound (analysis) vs GenDP-MT RTL
+  # start 2026-11-18 17:17:38   cwd /mnt/r/code/570/eval/policy
+  # command: python3 gendp_bound.py
+  
+  # fmt  S  D | GenDP 4-PE array lower bound (packed..separate) | fits GenDP? | GenDP-MT 4 PEs | GenDP-MT 16 PEs | ratio (4 PEs)
+  I32 512 4 | 2560..4608 | yes | 2101 | 1401 | 1.2-2.2x
+  F16 256 4 | 1280..2304 | only as 32-bit (no F16) | 765 | 437 | 1.7-3.0x
+  F16 1024 4 | 5120..9216 | NO: V (S words) > 512-word scratchpad | 2877 | 1583 | -
+  F16 1024 8 | 9216..17408 | NO: V (S words) > 512-word scratchpad | 3901 | 1850 | -
+
+===== RUN 0045: CPU baselines: random RNAs (1 thread, OpenMP 16/32, 16 pinned copies) =====
+start:    2026-11-18 17:17:41
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  bash run_cpu_baselines.sh | tee cpu_baselines.txt
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0045_CPU_baselines_random_RNAs_1_thread_OpenM.log
+end:      2026-11-18 17:17:57  (16 s)
+exit:     0
+--- last 15 lines of output ---
+  omp32    256 97 0.009251 0.302
+  batch16  256  -  -  83.055 (sum of 16 cores)
+  single   512 195 0.003154 7.093
+  omp16    512 195 0.001992 11.230
+  omp32    512 195 0.003511 6.371
+  batch16  512  -  -  71.482 (sum of 16 cores)
+  single   1024 407 0.022348 8.008
+  omp16    1024 407 0.006494 27.557
+  omp32    1024 407 0.009388 19.062
+  batch16  1024  -  -  99.671 (sum of 16 cores)
+  single   2048 800 0.169520 8.445
+  omp16    2048 800 0.041672 34.355
+  omp32    2048 800 0.065874 21.733
+  batch16  2048  -  -  82.249 (sum of 16 cores)
+  end 17:17:57
+
+===== RUN 0046: CPU baselines: real Rfam RNAs =====
+start:    2026-11-18 17:17:58
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  bash run_cpu_rfam.sh | tee cpu_rfam.txt
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0046_CPU_baselines_real_Rfam_RNAs.log
+end:      2026-11-18 17:18:06  (8 s)
+exit:     0
+--- last 15 lines of output ---
+  
+  start 17:17:58
+  single   seqs/rfam_5S_rRNA_120.txt 120 47 0.000062 4.645
+  omp16    seqs/rfam_5S_rRNA_120.txt 120 47 0.000178 1.621
+  batch16  seqs/rfam_5S_rRNA_120.txt  62.059 Gops/s (sum of 16 cores)
+  single   seqs/rfam_RNaseP_bact_a_350.txt 350 130 0.001023 6.987
+  omp16    seqs/rfam_RNaseP_bact_a_350.txt 350 130 0.001142 6.255
+  batch16  seqs/rfam_RNaseP_bact_a_350.txt  86.618 Gops/s (sum of 16 cores)
+  single   seqs/rfam_SSU_rRNA_bacteria_1499.txt 1499 577 0.071763 7.823
+  omp16    seqs/rfam_SSU_rRNA_bacteria_1499.txt 1499 577 0.016021 35.040
+  batch16  seqs/rfam_SSU_rRNA_bacteria_1499.txt  106.005 Gops/s (sum of 16 cores)
+  single   seqs/rfam_tRNA_76.txt 76 28 0.000013 5.625
+  omp16    seqs/rfam_tRNA_76.txt 76 28 0.000057 1.287
+  batch16  seqs/rfam_tRNA_76.txt  70.326 Gops/s (sum of 16 cores)
+  end 17:18:06
+
+===== RUN 0047: CPU vs accelerators normalization (assumptions printed in output) =====
+start:    2026-11-18 17:18:06
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  python3 cpu_normalize.py | tee cpu_normalized.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0047_CPU_vs_accelerators_normalization_assump.log
+end:      2026-11-18 17:18:06  (0 s)
+exit:     0
+--- last 15 lines of output ---
+  # command: python3 cpu_normalize.py | tee cpu_normalized.md
+  
+  Assumptions: clock 2.0 GHz for both accelerators; plain GenDP = 16 arrays x 4 PEs, one fold per array, 5.4 mm2 at 28 nm = 0.692 mm2 7nm-scaled (/7.8, GenDP's factor); CPU = 16 Zen 3 cores, 161.4 mm2 (2 CCDs, I/O die excluded); GenDP-MT = 16 PEs, area unknown.
+  Gops/s = billions of add-max steps per second. CPU numbers are measured; accelerator numbers are cycles x clock.
+  
+  | RNA | n | CPU 1 core | CPU 16 threads, 1 fold | CPU 16 cores, 16 folds | GenDP chip (estimate) | GenDP-MT 16 PEs as 4x4 | GenDP-MT 16 PEs as 1x16 | CPU Gops/s/mm2 | GenDP Gops/s/mm2 (estimate) | ratio |
+  |---|---|---|---|---|---|---|---|---|---|---|
+  | tRNA_76 | 76 | 5.6 | 1.3 | 70.3 | 41.7 | 36.5 | 18.9 | 0.44 | 60.3 | 138x |
+  | 5S_rRNA_120 | 120 | 4.6 | 1.6 | 62.1 | 49.3 | 57.0 | 35.8 | 0.38 | 71.2 | 185x |
+  | RNaseP_bact_a_350 | 350 | 7.0 | 6.3 | 86.6 | 58.8 | 93.4 | 83.5 | 0.54 | 84.9 | 158x |
+  | SSU_rRNA_bacteria_1499 | 1499 | 7.8 | 35.0 | 106.0 | – | – | – | 0.66 | – | – |
+  
+  Notes: '–' = not run (GenDP estimate limited to n <= 500; GenDP-MT can't take n > 1022).
+  CPU single-fold times at n = 76-120 are 13-74 us (best of 20), so the small-n CPU numbers are noisy.
+  Splitting ONE short fold across 16 threads is slower than 1 thread (sync per anti-diagonal); batching independent folds is the fair CPU mode.
+
+===== RUN 0052: Redo RUN 0019 without head (its exit 141 was SIGPIPE from head under pipefail; output was correct) =====
+start:    2026-11-18 17:18:55
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/gendp_baseline
+command:  awk '/^cycle/ && n<16 {s+=$NF; n++} END{print "profile build:", s}' ../gendp_profile/bsw64_profile.txt; awk '/^cycle/ && n<16 {s+=$NF; n++} END{print "normal build: ", s}' bsw_51200_sim_result.txt
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0052_Redo_RUN_0019_without_head_its_exit_141.log
+end:      2026-11-18 17:19:00  (5 s)
+exit:     0
+--- last 15 lines of output ---
+  # RUN 0052: Redo RUN 0019 without head (its exit 141 was SIGPIPE from head under pipefail; output was correct)
+  # start 2026-11-18 17:18:55   cwd /mnt/r/code/570/eval/gendp_baseline
+  # command: awk '/^cycle/ && n<16 {s+=$NF; n++} END{print "profile build:", s}' ../gendp_profile/bsw64_profile.txt; awk '/^cycle/ && n<16 {s+=$NF; n++} END{print "normal build: ", s}' bsw_51200_sim_result.txt
+  
+  profile build: 31570
+  normal build:  31570
+
+===== RUN 0055: GenDP-MT utilization per kernel, one context, 16 and 64 PEs, L2 latency 1/50/200/800, + upper bound on 2-context gain =====
+start:    2026-11-18 17:19:13
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval
+command:  python3 gendpmt_util.py | tee gendpmt_util.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0055_GenDP_MT_utilization_per_kernel_one_cont.log
+end:      2026-11-18 17:44:10  (1497 s)
+exit:     0
+--- last 15 lines of output ---
+  | pairhmm | 36879 | 11.5% | 50.0% | 1 |
+  | chain | 648810 | 30.0% | 9.4% | 1 |
+  | poa | 419892 | 31.8% | 4.0% | 1 |
+  
+  Upper bound on two-context gain, N_PE = 64, L2 latency = 800 (row kernel + column kernel):
+  
+  | | nussinov | policy F16 | policy I32 | bsw | pairhmm | chain | poa |
+  |---|---|---|---|---|---|---|---|
+  | nussinov | 1.224 | 1.187 | 1.137 | 1.197 | 1.198 | 1.168 | 1.260 |
+  | policy F16 | 1.187 | 1.237 | 1.271 | 1.212 | 1.166 | 1.031 | 1.049 |
+  | policy I32 | 1.137 | 1.271 | 1.320 | 1.239 | 1.178 | 1.023 | 1.036 |
+  | bsw | 1.197 | 1.212 | 1.239 | 1.188 | 1.150 | 1.033 | 1.051 |
+  | pairhmm | 1.198 | 1.166 | 1.178 | 1.150 | 1.129 | 1.057 | 1.088 |
+  | chain | 1.168 | 1.031 | 1.023 | 1.033 | 1.057 | 1.429 | 1.443 |
+  | poa | 1.260 | 1.049 | 1.036 | 1.051 | 1.088 | 1.443 | 1.467 |
+
+===== RUN 0056: GenDP-MT two-context gain (design's own eval.py ctx), 16 PEs =====
+start:    2026-11-18 17:44:10
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/570_gendb_addition
+command:  GMT_EVAL_PE=16 python3 sw/eval.py ctx | tee /mnt/r/code/570/eval/gendpmt_ctx_16.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0056_GenDP_MT_two_context_gain_design_s_own_e.log
+end:      2026-11-18 17:57:55  (825 s)
+exit:     0
+--- last 15 lines of output ---
+  | pairhmm + poa + chain + bsw | 50 | 420140 | 418740 | 1.00x |
+  | pairhmm + poa + chain + bsw | 200 | 463540 | 461510 | 1.00x |
+  | pairhmm + poa + chain + bsw | 400 | 521290 | 515200 | 1.01x |
+  | pairhmm + poa + chain + bsw | 800 | 640640 | 626290 | 1.02x |
+  | policy F16 + chain + policy I32 + poa | 50 | 416010 | 410690 | 1.01x |
+  | policy F16 + chain + policy I32 + poa | 200 | 458500 | 445340 | 1.03x |
+  | policy F16 + chain + policy I32 + poa | 400 | 519960 | 506380 | 1.03x |
+  | policy F16 + chain + policy I32 + poa | 800 | 647640 | 608300 | 1.06x |
+  | nussinov + policy F16 | 50 | 102970 | 99330 | 1.04x |
+  | nussinov + policy F16 | 200 | 108990 | 103600 | 1.05x |
+  | nussinov + policy F16 | 400 | 125720 | 118440 | 1.06x |
+  | nussinov + policy F16 | 800 | 213010 | 208810 | 1.02x |
+  
+  <!-- 825 s -->
+  
+
+===== RUN 0058: Nussinov ablation steps 1-2 on GenDP-MT RTL (fc76142): 16-bit lanes off (I32 kernel), multithreading off (N_CTX=1); 4/16/64 PEs, L2 lat 1/200, n 64/128/254 =====
+start:    2026-11-30 15:10:28
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  python3 gendpmt_ablation.py | tee gendpmt_ablation.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0058_Nussinov_ablation_steps_1_2_on_GenDP_MT.log
+===== RUN 0059: Nussinov 1-row-per-PE variant (new, eval/nussinov/nussinov_1row.py): full-table correctness vs reference on RTL, n 1..128, 4 and 16 PEs, + design's I32 2-row on the same RNA =====
+start:    2026-11-30 15:18:08
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  python3 test_1row.py | tee test_1row.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0059_Nussinov_1_row_per_PE_variant_new_eval_n.log
+end:      2026-11-30 15:18:35  (27 s)
+exit:     0
+--- last 15 lines of output ---
+  | 4 | 40 | 10573 | exact | 7304 | exact |
+  | 4 | 64 | 27786 | exact | 17315 | exact |
+  | 4 | 100 | 78339 | exact | 45281 | exact |
+  | 4 | 128 | 144722 | exact | 80611 | exact |
+  | 16 | 1 | 830 | exact | 892 | exact |
+  | 16 | 2 | 878 | exact | 970 | exact |
+  | 16 | 5 | 1031 | exact | 1211 | exact |
+  | 16 | 8 | 1150 | exact | 1428 | exact |
+  | 16 | 17 | 1996 | exact | 2032 | exact |
+  | 16 | 40 | 4914 | exact | 4667 | exact |
+  | 16 | 64 | 10202 | exact | 7898 | exact |
+  | 16 | 100 | 25656 | exact | 18372 | exact |
+  | 16 | 128 | 44020 | exact | 28886 | exact |
+  
+  non-exact runs: 0
+
+===== RUN 0060: Nussinov ablation step C: 1 row/PE (I32) variant, 4/16/64 PEs, L2 lat 1/200, n 64/128/254, 3 sims in parallel =====
+start:    2026-11-30 15:18:55
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  python3 gendpmt_ablation_1row.py | tee gendpmt_ablation_1row.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0060_Nussinov_ablation_step_C_1_row_PE_I32_va.log
+===== RUN 0062: Redo of RUN 0058's 'MT off' rows: GMT_CTX=1 so the kernel's SPM_SIZE matches the 1-context build (RUN 0058 passed 256 on a 512-word window); baseline rerun alongside =====
+start:    2026-11-30 17:43:28
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  GMT_ONLY="MT off (I16, 1 ctx)" python3 gendpmt_ablation.py | tee gendpmt_ablation_mtfix.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0062_Redo_of_RUN_0058_s_MT_off_rows_GMT_CTX_1.log
+----- END RUN 0062: Redo of RUN 0058's 'MT off' rows: GMT_CTX=1 so the kernel's SPM_SIZE matches the 1-context build (RUN 0058 passed 256 on a 512-word window); baseline rerun alongside
+end:      2026-11-30 17:45:53  (145 s)  [RUN 0062]
+exit:     0  [RUN 0062]
+--- last 15 lines of output (RUN 0062) ---
+  | 16 | 200 | 128 | MT off (I16, 1 ctx) | 20111 | 1.09 | 0.97x | exact |
+  | 16 | 200 | 254 | baseline (I16, 2 ctx) | 81216 | 2.10 | 1.00x | not read back |
+  | 16 | 200 | 254 | MT off (I16, 1 ctx) | 81728 | 2.09 | 0.99x | not read back |
+  | 64 | 1 | 64 | baseline (I16, 2 ctx) | 6682 | 0.10 | 1.00x | exact |
+  | 64 | 1 | 64 | MT off (I16, 1 ctx) | 7194 | 0.09 | 0.93x | exact |
+  | 64 | 1 | 128 | baseline (I16, 2 ctx) | 11854 | 0.46 | 1.00x | exact |
+  | 64 | 1 | 128 | MT off (I16, 1 ctx) | 12366 | 0.44 | 0.96x | exact |
+  | 64 | 1 | 254 | baseline (I16, 2 ctx) | 38720 | 1.10 | 1.00x | not read back |
+  | 64 | 1 | 254 | MT off (I16, 1 ctx) | 39232 | 1.09 | 0.99x | not read back |
+  | 64 | 200 | 64 | baseline (I16, 2 ctx) | 7232 | 0.09 | 1.00x | exact |
+  | 64 | 200 | 64 | MT off (I16, 1 ctx) | 7744 | 0.09 | 0.93x | exact |
+  | 64 | 200 | 128 | baseline (I16, 2 ctx) | 12458 | 0.44 | 1.00x | exact |
+  | 64 | 200 | 128 | MT off (I16, 1 ctx) | 12970 | 0.42 | 0.96x | exact |
+  | 64 | 200 | 254 | baseline (I16, 2 ctx) | 40396 | 1.06 | 1.00x | not read back |
+  | 64 | 200 | 254 | MT off (I16, 1 ctx) | 40908 | 1.04 | 0.99x | not read back |
+
+===== RUN 0064: MT best case: all7fit4 mix, 64 PEs, N_CTX=2, L2 latency 200 =====
+start:    2026-11-30 17:46:17
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 2 all7fit4 | tee mix_all7fit4_ctx2_lat200.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0064_MT_best_case_all7fit4_mix_64_PEs_N_CTX_2.log
+===== RUN 0065: MT best case: all7fit4 mix, 64 PEs, N_CTX=4, L2 latency 200 =====
+start:    2026-11-30 17:46:17
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 4 all7fit4 | tee mix_all7fit4_ctx4_lat200.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0065_MT_best_case_all7fit4_mix_64_PEs_N_CTX_4.log
+===== RUN 0066: MT best case: all7fit4 mix, 64 PEs, N_CTX=1, L2 latency 200 =====
+start:    2026-11-30 17:46:17
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 1 all7fit4 | tee mix_all7fit4_ctx1_lat200.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0066_MT_best_case_all7fit4_mix_64_PEs_N_CTX_1.log
+----- END RUN 0066: MT best case: all7fit4 mix, 64 PEs, N_CTX=1, L2 latency 200
+end:      2026-11-30 17:51:01  (284 s)  [RUN 0066]
+exit:     0  [RUN 0066]
+--- last 15 lines of output (RUN 0066) ---
+  # RUN 0066: MT best case: all7fit4 mix, 64 PEs, N_CTX=1, L2 latency 200
+  # start 2026-11-30 17:46:17   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 1 all7fit4 | tee mix_all7fit4_ctx1_lat200.md
+  
+  RESULT all7fit4 var=default defs="" n_ctx=1 rc=0 cycles=733600 l1_hit=95.2% switches=1 codes=[0, 1, 1, 0, 0, 0, 0] golden_fail=[] wall=283s
+
+----- END RUN 0064: MT best case: all7fit4 mix, 64 PEs, N_CTX=2, L2 latency 200
+end:      2026-11-30 17:51:29  (312 s)  [RUN 0064]
+exit:     0  [RUN 0064]
+--- last 15 lines of output (RUN 0064) ---
+  # RUN 0064: MT best case: all7fit4 mix, 64 PEs, N_CTX=2, L2 latency 200
+  # start 2026-11-30 17:46:17   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 2 all7fit4 | tee mix_all7fit4_ctx2_lat200.md
+  
+  RESULT all7fit4 var=default defs="" n_ctx=2 rc=0 cycles=741440 l1_hit=92.3% switches=17 codes=[0, 1, 1, 0, 0, 0, 0] golden_fail=[] wall=312s
+
+----- END RUN 0065: MT best case: all7fit4 mix, 64 PEs, N_CTX=4, L2 latency 200
+end:      2026-11-30 17:56:31  (614 s)  [RUN 0065]
+exit:     0  [RUN 0065]
+--- last 15 lines of output (RUN 0065) ---
+  # RUN 0065: MT best case: all7fit4 mix, 64 PEs, N_CTX=4, L2 latency 200
+  # start 2026-11-30 17:46:17   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 4 all7fit4 | tee mix_all7fit4_ctx4_lat200.md
+  
+  RESULT all7fit4 var=default defs="" n_ctx=4 rc=0 cycles=731010 l1_hit=93.5% switches=83 codes=[0, 1, 1, 0, 0, 0, 0] golden_fail=[] wall=614s
+
+===== RUN 0067: MT best case: all7fit4 mix, 64 PEs, N_CTX=4, L2 latency 800 =====
+start:    2026-11-30 17:56:31
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 4 all7fit4 | tee mix_all7fit4_ctx4_lat800.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0067_MT_best_case_all7fit4_mix_64_PEs_N_CTX_4.log
+===== RUN 0068: MT best case: all7fit4 mix, 64 PEs, N_CTX=1, L2 latency 800 =====
+start:    2026-11-30 17:56:31
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 1 all7fit4 | tee mix_all7fit4_ctx1_lat800.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0068_MT_best_case_all7fit4_mix_64_PEs_N_CTX_1.log
+===== RUN 0069: MT best case: all7fit4 mix, 64 PEs, N_CTX=2, L2 latency 800 =====
+start:    2026-11-30 17:56:31
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 2 all7fit4 | tee mix_all7fit4_ctx2_lat800.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0069_MT_best_case_all7fit4_mix_64_PEs_N_CTX_2.log
+----- END RUN 0068: MT best case: all7fit4 mix, 64 PEs, N_CTX=1, L2 latency 800
+end:      2026-11-30 18:04:13  (462 s)  [RUN 0068]
+exit:     0  [RUN 0068]
+--- last 15 lines of output (RUN 0068) ---
+  # RUN 0068: MT best case: all7fit4 mix, 64 PEs, N_CTX=1, L2 latency 800
+  # start 2026-11-30 17:56:31   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 1 all7fit4 | tee mix_all7fit4_ctx1_lat800.md
+  
+  RESULT all7fit4 var=default defs="" n_ctx=1 rc=0 cycles=1295560 l1_hit=95.1% switches=1 codes=[0, 1, 1, 0, 0, 0, 0] golden_fail=[] wall=461s
+
+----- END RUN 0069: MT best case: all7fit4 mix, 64 PEs, N_CTX=2, L2 latency 800
+end:      2026-11-30 18:04:50  (499 s)  [RUN 0069]
+exit:     0  [RUN 0069]
+--- last 15 lines of output (RUN 0069) ---
+  # RUN 0069: MT best case: all7fit4 mix, 64 PEs, N_CTX=2, L2 latency 800
+  # start 2026-11-30 17:56:31   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 2 all7fit4 | tee mix_all7fit4_ctx2_lat800.md
+  
+  RESULT all7fit4 var=default defs="" n_ctx=2 rc=0 cycles=1301090 l1_hit=95.7% switches=25 codes=[0, 1, 1, 0, 0, 0, 0] golden_fail=[] wall=498s
+
+----- END RUN 0067: MT best case: all7fit4 mix, 64 PEs, N_CTX=4, L2 latency 800
+end:      2026-11-30 18:05:41  (550 s)  [RUN 0067]
+exit:     0  [RUN 0067]
+--- last 15 lines of output (RUN 0067) ---
+  # RUN 0067: MT best case: all7fit4 mix, 64 PEs, N_CTX=4, L2 latency 800
+  # start 2026-11-30 17:56:31   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 4 all7fit4 | tee mix_all7fit4_ctx4_lat800.md
+  
+  RESULT all7fit4 var=default defs="" n_ctx=4 rc=0 cycles=1266160 l1_hit=94.1% switches=131 codes=[0, 1, 1, 0, 0, 0, 0] golden_fail=[] wall=549s
+
+===== RUN 0070: MT best case 2: Policy-with-Policy pairs (pairs~'policy F16 + policy'), 64 PEs, N_CTX=1, L2 latency 800 =====
+start:    2026-11-30 18:06:47
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 1 'pairs~policy F16 + policy' | tee pairs_policy_ctx1_lat800.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0070_MT_best_case_2_Policy_with_Policy_pairs.log
+===== RUN 0071: MT best case 2: Policy-with-Policy pairs (pairs~'policy F16 + policy'), 64 PEs, N_CTX=2, L2 latency 800 =====
+start:    2026-11-30 18:06:47
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 2 'pairs~policy F16 + policy' | tee pairs_policy_ctx2_lat800.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0071_MT_best_case_2_Policy_with_Policy_pairs.log
+----- END RUN 0070: MT best case 2: Policy-with-Policy pairs (pairs~'policy F16 + policy'), 64 PEs, N_CTX=1, L2 latency 800
+end:      2026-11-30 18:07:42  (55 s)  [RUN 0070]
+exit:     0  [RUN 0070]
+--- last 15 lines of output (RUN 0070) ---
+  # RUN 0070: MT best case 2: Policy-with-Policy pairs (pairs~'policy F16 + policy'), 64 PEs, N_CTX=1, L2 latency 800
+  # start 2026-11-30 18:06:47   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 1 'pairs~policy F16 + policy' | tee pairs_policy_ctx1_lat800.md
+  
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=1 rc=0 cycles=53480 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=19s
+  RESULT policy F16 + policy I16 var=default defs="" n_ctx=1 rc=0 cycles=53480 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=19s
+  RESULT policy F16 + policy I32 var=default defs="" n_ctx=1 rc=0 cycles=47320 l1_hit=91.7% switches=1 codes=[1, 1] golden_fail=[] wall=17s
+
+----- END RUN 0071: MT best case 2: Policy-with-Policy pairs (pairs~'policy F16 + policy'), 64 PEs, N_CTX=2, L2 latency 800
+end:      2026-11-30 18:07:47  (60 s)  [RUN 0071]
+exit:     0  [RUN 0071]
+--- last 15 lines of output (RUN 0071) ---
+  # RUN 0071: MT best case 2: Policy-with-Policy pairs (pairs~'policy F16 + policy'), 64 PEs, N_CTX=2, L2 latency 800
+  # start 2026-11-30 18:06:47   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 2 'pairs~policy F16 + policy' | tee pairs_policy_ctx2_lat800.md
+  
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=2 rc=0 cycles=54950 l1_hit=92.7% switches=28 codes=[1, 1] golden_fail=[] wall=21s
+  RESULT policy F16 + policy I16 var=default defs="" n_ctx=2 rc=0 cycles=54950 l1_hit=92.7% switches=28 codes=[1, 1] golden_fail=[] wall=21s
+  RESULT policy F16 + policy I32 var=default defs="" n_ctx=2 rc=0 cycles=48020 l1_hit=92.9% switches=24 codes=[1, 1] golden_fail=[] wall=18s
+
+===== RUN 0072: MT check: same Policy pairs at L2 latency 200, N_CTX=2 (to reproduce the design's pairs table, which reports 1.085x for policy F16 + policy F16) =====
+start:    2026-11-30 18:08:08
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 2 'pairs~policy F16 + policy' | tee pairs_policy_ctx2_lat200.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0072_MT_check_same_Policy_pairs_at_L2_latency.log
+===== RUN 0073: MT check: same Policy pairs at L2 latency 200, N_CTX=1 (to reproduce the design's pairs table, which reports 1.085x for policy F16 + policy F16) =====
+start:    2026-11-30 18:08:08
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 1 'pairs~policy F16 + policy' | tee pairs_policy_ctx1_lat200.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0073_MT_check_same_Policy_pairs_at_L2_latency.log
+----- END RUN 0072: MT check: same Policy pairs at L2 latency 200, N_CTX=2 (to reproduce the design's pairs table, which reports 1.085x for policy F16 + policy F16)
+end:      2026-11-30 18:08:48  (40 s)  [RUN 0072]
+exit:     0  [RUN 0072]
+--- last 15 lines of output (RUN 0072) ---
+  # RUN 0072: MT check: same Policy pairs at L2 latency 200, N_CTX=2 (to reproduce the design's pairs table, which reports 1.085x for policy F16 + policy F16)
+  # start 2026-11-30 18:08:08   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 2 'pairs~policy F16 + policy' | tee pairs_policy_ctx2_lat200.md
+  
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=2 rc=0 cycles=36960 l1_hit=93.1% switches=25 codes=[1, 1] golden_fail=[] wall=14s
+  RESULT policy F16 + policy I16 var=default defs="" n_ctx=2 rc=0 cycles=36960 l1_hit=93.1% switches=25 codes=[1, 1] golden_fail=[] wall=14s
+  RESULT policy F16 + policy I32 var=default defs="" n_ctx=2 rc=0 cycles=29820 l1_hit=93.3% switches=21 codes=[1, 1] golden_fail=[] wall=11s
+
+----- END RUN 0073: MT check: same Policy pairs at L2 latency 200, N_CTX=1 (to reproduce the design's pairs table, which reports 1.085x for policy F16 + policy F16)
+end:      2026-11-30 18:08:50  (42 s)  [RUN 0073]
+exit:     0  [RUN 0073]
+--- last 15 lines of output (RUN 0073) ---
+  # RUN 0073: MT check: same Policy pairs at L2 latency 200, N_CTX=1 (to reproduce the design's pairs table, which reports 1.085x for policy F16 + policy F16)
+  # start 2026-11-30 18:08:08   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 1 'pairs~policy F16 + policy' | tee pairs_policy_ctx1_lat200.md
+  
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=1 rc=0 cycles=40110 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=14s
+  RESULT policy F16 + policy I16 var=default defs="" n_ctx=1 rc=0 cycles=40110 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=14s
+  RESULT policy F16 + policy I32 var=default defs="" n_ctx=1 rc=0 cycles=34510 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=12s
+
+===== RUN 0075: Policy Evaluation ablation: F16 vs I16 vs I32 at the same sizes (S 256/512, D 4/8), 16 and 64 PEs, L2 lat 1/200 =====
+start:    2026-12-01 12:35:32
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/policy
+command:  python3 gendpmt_policy_format.py | tee gendpmt_policy_format.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0075_Policy_Evaluation_ablation_F16_vs_I16_vs.log
+----- END RUN 0075: Policy Evaluation ablation: F16 vs I16 vs I32 at the same sizes (S 256/512, D 4/8), 16 and 64 PEs, L2 lat 1/200
+end:      2026-12-01 12:38:59  (207 s)  [RUN 0075]
+exit:     0  [RUN 0075]
+--- last 15 lines of output (RUN 0075) ---
+  | 64 | 1 | 512 | 8 | F16 | 724 | 1.00x | 5.66 |
+  | 64 | 1 | 512 | 8 | I16 | 724 | 1.00x | 5.66 |
+  | 64 | 1 | 512 | 8 | I32 | 1190 | 0.61x | 3.44 |
+  | 64 | 200 | 256 | 4 | F16 | 465 | 1.00x | 2.20 |
+  | 64 | 200 | 256 | 4 | I16 | 465 | 1.00x | 2.20 |
+  | 64 | 200 | 256 | 4 | I32 | 678 | 0.69x | 1.51 |
+  | 64 | 200 | 256 | 8 | F16 | 481 | 1.00x | 4.26 |
+  | 64 | 200 | 256 | 8 | I16 | 481 | 1.00x | 4.26 |
+  | 64 | 200 | 256 | 8 | I32 | 681 | 0.71x | 3.01 |
+  | 64 | 200 | 512 | 4 | F16 | 700 | 1.00x | 2.93 |
+  | 64 | 200 | 512 | 4 | I16 | 700 | 1.00x | 2.93 |
+  | 64 | 200 | 512 | 4 | I32 | 1167 | 0.60x | 1.75 |
+  | 64 | 200 | 512 | 8 | F16 | 724 | 1.00x | 5.66 |
+  | 64 | 200 | 512 | 8 | I16 | 724 | 1.00x | 5.66 |
+  | 64 | 200 | 512 | 8 | I32 | 1185 | 0.61x | 3.46 |
+
+===== RUN 0079: MT per workload: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 200 =====
+start:    2026-12-01 12:49:16
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 2 self | tee self_ctx2_lat200.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0079_MT_per_workload_11_self_pairs_64_PEs_N_C.log
+===== RUN 0080: MT per workload: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 800 =====
+start:    2026-12-01 12:49:17
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 2 self | tee self_ctx2_lat800.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0080_MT_per_workload_11_self_pairs_64_PEs_N_C.log
+===== RUN 0081: MT per workload: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 200 =====
+start:    2026-12-01 12:49:17
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 1 self | tee self_ctx1_lat200.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0081_MT_per_workload_11_self_pairs_64_PEs_N_C.log
+===== RUN 0082: MT per workload: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 800 =====
+start:    2026-12-01 12:49:17
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 1 self | tee self_ctx1_lat800.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0082_MT_per_workload_11_self_pairs_64_PEs_N_C.log
+===== RUN 0083: Ablation, BSW 16-bit lanes: I16 (2 tables/PE) vs I32 (1 table/PE), 4/16/64 PEs, L2 lat 1/200, 4 random tasks each =====
+start:    2026-12-01 12:50:37
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/ablation
+command:  python3 bsw_lanes.py | tee bsw_lanes.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0083_Ablation_BSW_16_bit_lanes_I16_2_tables_P.log
+----- END RUN 0083: Ablation, BSW 16-bit lanes: I16 (2 tables/PE) vs I32 (1 table/PE), 4/16/64 PEs, L2 lat 1/200, 4 random tasks each
+end:      2026-12-01 12:53:08  (151 s)  [RUN 0083]
+exit:     0  [RUN 0083]
+--- last 15 lines of output (RUN 0083) ---
+  
+  | N_PE | L2 lat | format | tables/task | cells | cycles | cells/cycle/PE | vs I16 | results |
+  |---|---|---|---|---|---|---|---|---|
+  | 4 | 1 | I16 | 2 | 32768 | 54908 | 0.149 | 1.00x | 4/4 exact |
+  | 4 | 1 | I32 | 1 | 16384 | 50764 | 0.081 | 0.54x | 4/4 exact |
+  | 4 | 200 | I16 | 2 | 32768 | 70240 | 0.117 | 1.00x | 4/4 exact |
+  | 4 | 200 | I32 | 1 | 16384 | 66672 | 0.061 | 0.53x | 4/4 exact |
+  | 16 | 1 | I16 | 2 | 131072 | 58004 | 0.141 | 1.00x | 4/4 exact |
+  | 16 | 1 | I32 | 1 | 65536 | 53684 | 0.076 | 0.54x | 4/4 exact |
+  | 16 | 200 | I16 | 2 | 131072 | 62736 | 0.131 | 1.00x | 4/4 exact |
+  | 16 | 200 | I32 | 1 | 65536 | 58504 | 0.070 | 0.54x | 4/4 exact |
+  | 64 | 1 | I16 | 2 | 524288 | 69724 | 0.117 | 1.00x | 4/4 exact |
+  | 64 | 1 | I32 | 1 | 262144 | 64656 | 0.063 | 0.54x | 4/4 exact |
+  | 64 | 200 | I16 | 2 | 524288 | 74360 | 0.110 | 1.00x | 4/4 exact |
+  | 64 | 200 | I32 | 1 | 262144 | 69332 | 0.059 | 0.54x | 4/4 exact |
+
+----- END RUN 0077: GenDP's BSW data (first 2,048 pairs) on GenDP-MT RTL at 4/16/64 PEs vs GenDP's simulator on the same pairs (cells/cycle/PE, cycles/pair; results vs design reference)
+end:      2026-12-01 12:59:47  (900 s)  [RUN 0077]
+exit:     0  [RUN 0077]
+--- last 15 lines of output (RUN 0077) ---
+  # RUN 0077: GenDP's BSW data (first 2,048 pairs) on GenDP-MT RTL at 4/16/64 PEs vs GenDP's simulator on the same pairs (cells/cycle/PE, cycles/pair; results vs design reference)
+  # start 2026-12-01 12:44:47   cwd /mnt/r/code/570/eval/baseline_on_mt
+  # command: python3 bsw_gendp_data.py | tee bsw_gendp_data.md
+  
+  First 2048 pairs of GenDP BSW data. Design: L2 latency 200. Tasks with a wrong result or failure: 0
+  
+  | design | PEs | pairs | cells computed | cycles (one array, tasks in sequence) | cells/cycle/PE | cycles/pair |
+  |---|---|---|---|---|---|---|
+  | GenDP (its simulator, banded ksw_extend) | 4 (one array) | 2048 | 2634223 | 2932313 | 0.225 | 1432 |
+  | GenDP-MT (RTL, full-table SW) | 4 | 2048 | 5183717 | 11392953 | 0.114 | 5563 |
+  | GenDP-MT (RTL, full-table SW) | 16 | 2048 | 5183717 | 4717500 | 0.069 | 2303 |
+  | GenDP-MT (RTL, full-table SW) | 64 | 2048 | 5183717 | 2863473 | 0.028 | 1398 |
+  
+  Whole chip, same 2048 pairs: GenDP = 16 arrays in parallel -> ~183270 cycles; GenDP-MT 64 PEs = one array -> 2863473 cycles.
+
+----- END RUN 0081: MT per workload: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 200
+end:      2026-12-01 13:00:33  (676 s)  [RUN 0081]
+exit:     0  [RUN 0081]
+--- last 15 lines of output (RUN 0081) ---
+  # RUN 0081: MT per workload: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 200
+  # start 2026-12-01 12:49:17   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 1 self | tee self_ctx1_lat200.md
+  
+  RESULT nussinov I16 + nussinov I16 var=default defs="" n_ctx=1 rc=0 cycles=85820 l1_hit=44.7% switches=1 codes=[0, 0] golden_fail=[] wall=34s
+  RESULT nussinov F16 + nussinov F16 var=default defs="" n_ctx=1 rc=0 cycles=85820 l1_hit=44.7% switches=1 codes=[0, 0] golden_fail=[] wall=35s
+  RESULT nussinov I32 254 + nussinov I32 254 var=default defs="" n_ctx=1 rc=0 cycles=145250 l1_hit=60.8% switches=1 codes=[0, 0] golden_fail=[] wall=57s
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=1 rc=0 cycles=40110 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=15s
+  RESULT policy I16 + policy I16 var=default defs="" n_ctx=1 rc=0 cycles=40110 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=16s
+  RESULT policy I32 + policy I32 var=default defs="" n_ctx=1 rc=0 cycles=29260 l1_hit=90.3% switches=1 codes=[1, 1] golden_fail=[] wall=12s
+  RESULT bsw I16 + bsw I16 var=default defs="" n_ctx=1 rc=0 cycles=39480 l1_hit=68.0% switches=1 codes=[0, 0] golden_fail=[] wall=16s
+  RESULT bsw I32 + bsw I32 var=default defs="" n_ctx=1 rc=0 cycles=36960 l1_hit=67.7% switches=1 codes=[0, 0] golden_fail=[] wall=14s
+  RESULT pairhmm + pairhmm var=default defs="" n_ctx=1 rc=0 cycles=69300 l1_hit=46.7% switches=1 codes=[0, 0] golden_fail=[] wall=27s
+  RESULT chain + chain var=default defs="" n_ctx=1 rc=0 cycles=998340 l1_hit=91.7% switches=1 codes=[0, 0] golden_fail=[] wall=364s
+  RESULT poa + poa var=default defs="" n_ctx=1 rc=0 cycles=233240 l1_hit=99.7% switches=1 codes=[0, 0] golden_fail=[] wall=86s
+
+----- END RUN 0079: MT per workload: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 200
+end:      2026-12-01 13:00:43  (687 s)  [RUN 0079]
+exit:     0  [RUN 0079]
+--- last 15 lines of output (RUN 0079) ---
+  # RUN 0079: MT per workload: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 200
+  # start 2026-12-01 12:49:16   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 2 self | tee self_ctx2_lat200.md
+  
+  RESULT nussinov I16 + nussinov I16 var=default defs="" n_ctx=2 rc=0 cycles=82670 l1_hit=46.3% switches=8 codes=[0, 0] golden_fail=[] wall=35s
+  RESULT nussinov F16 + nussinov F16 var=default defs="" n_ctx=2 rc=0 cycles=82670 l1_hit=46.3% switches=8 codes=[0, 0] golden_fail=[] wall=36s
+  RESULT nussinov I32 254 + nussinov I32 254 var=default defs="" n_ctx=2 rc=0 cycles=142030 l1_hit=62.4% switches=8 codes=[0, 0] golden_fail=[] wall=59s
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=2 rc=0 cycles=36960 l1_hit=93.1% switches=25 codes=[1, 1] golden_fail=[] wall=15s
+  RESULT policy I16 + policy I16 var=default defs="" n_ctx=2 rc=0 cycles=36960 l1_hit=93.1% switches=25 codes=[1, 1] golden_fail=[] wall=16s
+  RESULT policy I32 + policy I32 var=default defs="" n_ctx=2 rc=0 cycles=25830 l1_hit=92.3% switches=22 codes=[1, 1] golden_fail=[] wall=11s
+  RESULT bsw I16 + bsw I16 var=default defs="" n_ctx=2 rc=0 cycles=37590 l1_hit=68.4% switches=8 codes=[0, 0] golden_fail=[] wall=15s
+  RESULT bsw I32 + bsw I32 var=default defs="" n_ctx=2 rc=0 cycles=35070 l1_hit=68.4% switches=8 codes=[0, 0] golden_fail=[] wall=14s
+  RESULT pairhmm + pairhmm var=default defs="" n_ctx=2 rc=0 cycles=67830 l1_hit=49.0% switches=8 codes=[0, 0] golden_fail=[] wall=27s
+  RESULT chain + chain var=default defs="" n_ctx=2 rc=0 cycles=939260 l1_hit=94.6% switches=505 codes=[0, 0] golden_fail=[] wall=367s
+  RESULT poa + poa var=default defs="" n_ctx=2 rc=0 cycles=229180 l1_hit=99.7% switches=12 codes=[0, 0] golden_fail=[] wall=91s
+
+----- END RUN 0080: MT per workload: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 800
+end:      2026-12-01 13:08:54  (1177 s)  [RUN 0080]
+exit:     0  [RUN 0080]
+--- last 15 lines of output (RUN 0080) ---
+  # RUN 0080: MT per workload: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 800
+  # start 2026-12-01 12:49:17   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 2 self | tee self_ctx2_lat800.md
+  
+  RESULT nussinov I16 + nussinov I16 var=default defs="" n_ctx=2 rc=0 cycles=219380 l1_hit=71.7% switches=156 codes=[0, 0] golden_fail=[] wall=90s
+  RESULT nussinov F16 + nussinov F16 var=default defs="" n_ctx=2 rc=0 cycles=219380 l1_hit=71.7% switches=156 codes=[0, 0] golden_fail=[] wall=94s
+  RESULT nussinov I32 254 + nussinov I32 254 var=default defs="" n_ctx=2 rc=0 cycles=393190 l1_hit=80.2% switches=249 codes=[0, 0] golden_fail=[] wall=159s
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=2 rc=0 cycles=54950 l1_hit=92.7% switches=28 codes=[1, 1] golden_fail=[] wall=22s
+  RESULT policy I16 + policy I16 var=default defs="" n_ctx=2 rc=0 cycles=54950 l1_hit=92.7% switches=28 codes=[1, 1] golden_fail=[] wall=22s
+  RESULT policy I32 + policy I32 var=default defs="" n_ctx=2 rc=0 cycles=39620 l1_hit=93.7% switches=23 codes=[1, 1] golden_fail=[] wall=16s
+  RESULT bsw I16 + bsw I16 var=default defs="" n_ctx=2 rc=0 cycles=42840 l1_hit=67.1% switches=8 codes=[0, 0] golden_fail=[] wall=16s
+  RESULT bsw I32 + bsw I32 var=default defs="" n_ctx=2 rc=0 cycles=40320 l1_hit=67.1% switches=8 codes=[0, 0] golden_fail=[] wall=16s
+  RESULT pairhmm + pairhmm var=default defs="" n_ctx=2 rc=0 cycles=74620 l1_hit=47.8% switches=8 codes=[0, 0] golden_fail=[] wall=30s
+  RESULT chain + chain var=default defs="" n_ctx=2 rc=0 cycles=976850 l1_hit=94.4% switches=507 codes=[0, 0] golden_fail=[] wall=372s
+  RESULT poa + poa var=default defs="" n_ctx=2 rc=0 cycles=902720 l1_hit=99.7% switches=20 codes=[0, 0] golden_fail=[] wall=340s
+
+----- END RUN 0082: MT per workload: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 800
+end:      2026-12-01 13:09:32  (1215 s)  [RUN 0082]
+exit:     0  [RUN 0082]
+--- last 15 lines of output (RUN 0082) ---
+  # RUN 0082: MT per workload: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 800
+  # start 2026-12-01 12:49:17   cwd /mnt/r/code/570/eval/mt
+  # command: GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 1 self | tee self_ctx1_lat800.md
+  
+  RESULT nussinov I16 + nussinov I16 var=default defs="" n_ctx=1 rc=0 cycles=226800 l1_hit=44.7% switches=1 codes=[0, 0] golden_fail=[] wall=88s
+  RESULT nussinov F16 + nussinov F16 var=default defs="" n_ctx=1 rc=0 cycles=226800 l1_hit=44.7% switches=1 codes=[0, 0] golden_fail=[] wall=92s
+  RESULT nussinov I32 254 + nussinov I32 254 var=default defs="" n_ctx=1 rc=0 cycles=404320 l1_hit=59.6% switches=1 codes=[0, 0] golden_fail=[] wall=153s
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=1 rc=0 cycles=53480 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=20s
+  RESULT policy I16 + policy I16 var=default defs="" n_ctx=1 rc=0 cycles=53480 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=20s
+  RESULT policy I32 + policy I32 var=default defs="" n_ctx=1 rc=0 cycles=43190 l1_hit=90.8% switches=1 codes=[1, 1] golden_fail=[] wall=16s
+  RESULT bsw I16 + bsw I16 var=default defs="" n_ctx=1 rc=0 cycles=49980 l1_hit=68.0% switches=1 codes=[0, 0] golden_fail=[] wall=18s
+  RESULT bsw I32 + bsw I32 var=default defs="" n_ctx=1 rc=0 cycles=47460 l1_hit=67.7% switches=1 codes=[0, 0] golden_fail=[] wall=17s
+  RESULT pairhmm + pairhmm var=default defs="" n_ctx=1 rc=0 cycles=80850 l1_hit=46.7% switches=1 codes=[0, 0] golden_fail=[] wall=30s
+  RESULT chain + chain var=default defs="" n_ctx=1 rc=0 cycles=1305570 l1_hit=90.8% switches=1 codes=[0, 0] golden_fail=[] wall=461s
+  RESULT poa + poa var=default defs="" n_ctx=1 rc=0 cycles=867440 l1_hit=99.7% switches=1 codes=[0, 0] golden_fail=[] wall=300s
+
+===== RUN 0094: Redo RUN 0092 (0092 failed: SyntaxError from an apostrophe added in a wording edit) =====
+start:    2026-12-01 17:38:55
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/area
+command:  python3 area_compare.py | tee area_compare.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0094_Redo_RUN_0092_0092_failed_SyntaxError_fr.log
+----- END RUN 0094: Redo RUN 0092 (0092 failed: SyntaxError from an apostrophe added in a wording edit)
+end:      2026-12-01 17:38:56  (1 s)  [RUN 0094]
+exit:     0  [RUN 0094]
+--- last 15 lines of output (RUN 0094) ---
+  | GenDP | 64 int + 4 FP | 22 nm (ideal scaling) | 3.33 | 5.39 x 0.617 | 0.049 |
+  | GenDP-MT | 16 | 22 nm | 15.39 (11.46 cells) | synthesized, memories as flops | 0.716 (cells) |
+  | GenDP-MT | 16 | 22 nm | 2.07 | estimate: logic 0.92 + 4.39 Mbit x 0.261 | 0.129 |
+  | GenDP-MT | 64 | 22 nm | 5.88 | estimate: 4 x logic + 8.35 Mbit (S2, S3) x 0.261 | 0.092 |
+  | GenDP-MT | 64 | 22 nm | 5.6-6.7 | design doc line 258 (also S1, the doc densities) | 0.087-0.105 |
+  
+  Area ratio at 64 PEs, 22 nm: GenDP-MT / GenDP = 1.77x (ours), 1.68-2.01x (doc range).
+  Caveats: cells only (no wiring, no clock tree); GenDP-MT logic at 64 PEs is 4x the 16-PE logic (a guess); ideal scaling.
+  
+  BSW on GenDP's data (2048 pairs), per cycle per mm2 (EQUAL CLOCKS ASSUMED; clocks unknown):
+  | design | cycles for all pairs | area (mm2, 22 nm) | pairs per 1000 cycles per mm2 |
+  |---|---|---|---|
+  | GenDP, 64 PEs (16 arrays) | 183270 | 3.33 | 3.36 |
+  | GenDP-MT, 64 PEs (one array) | 2863473 | 5.88 | 0.122 |
+  GenDP-MT / GenDP, per cycle per mm2: 0.036x
+
+===== RUN 0102: GenDP Nussinov estimate: sensitivity to assumed constants and to 8-bit SIMD packing (analysis) =====
+start:    2026-12-01 18:42:34
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  python3 gendp_estimate_sensitivity.py
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0102_GenDP_Nussinov_estimate_sensitivity_to_a.log
+----- END RUN 0102: GenDP Nussinov estimate: sensitivity to assumed constants and to 8-bit SIMD packing (analysis)
+end:      2026-12-01 18:42:34  (0 s)  [RUN 0102]
+exit:     0  [RUN 0102]
+--- last 15 lines of output (RUN 0102) ---
+  # n  P  T_TAIL  STRIP_GAP  c  | GenDP add-max/cycle/PE | GenDP-MT (RTL) | GenDP-MT / GenDP
+  128 4 16 256 2 | 0.391 | 1.87 | 4.78x
+  128 4 0 0 2 | 0.482 | 1.87 | 3.88x
+  128 4 0 256 2 | 0.461 | 1.87 | 4.06x
+  128 4 16 0 2 | 0.406 | 1.87 | 4.60x
+  128 4 32 512 2 | 0.329 | 1.87 | 5.68x
+  128 4 16 256 0.5 | 1.001 | 1.87 | 1.87x
+  128 4 0 0 0.5 | 1.928 | 1.87 | 0.97x
+  254 4 16 256 2 | 0.444 | 2.74 | 6.17x
+  254 4 0 0 2 | 0.491 | 2.74 | 5.58x
+  254 4 0 256 2 | 0.485 | 2.74 | 5.65x
+  254 4 16 0 2 | 0.449 | 2.74 | 6.11x
+  254 4 32 512 2 | 0.405 | 2.74 | 6.76x
+  254 4 16 256 0.5 | 1.379 | 2.74 | 1.99x
+  254 4 0 0 0.5 | 1.964 | 2.74 | 1.40x
+
+===== RUN 0109: Redo RUN 0059 with real random sequences (generator bug fixed): 1-row-per-PE kernel full-table correctness =====
+start:    2026-12-01 19:02:34
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  python3 test_1row.py | tee test_1row.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0109_Redo_RUN_0059_with_real_random_sequences.log
+----- END RUN 0109: Redo RUN 0059 with real random sequences (generator bug fixed): 1-row-per-PE kernel full-table correctness
+end:      2026-12-01 19:02:59  (25 s)  [RUN 0109]
+exit:     0  [RUN 0109]
+--- last 15 lines of output (RUN 0109) ---
+  | 4 | 40 | 10573 | exact | 7304 | exact |
+  | 4 | 64 | 27786 | exact | 17315 | exact |
+  | 4 | 100 | 78339 | exact | 45281 | exact |
+  | 4 | 128 | 144722 | exact | 80611 | exact |
+  | 16 | 1 | 830 | exact | 892 | exact |
+  | 16 | 2 | 878 | exact | 970 | exact |
+  | 16 | 5 | 1031 | exact | 1211 | exact |
+  | 16 | 8 | 1150 | exact | 1428 | exact |
+  | 16 | 17 | 1996 | exact | 2032 | exact |
+  | 16 | 40 | 4914 | exact | 4667 | exact |
+  | 16 | 64 | 10202 | exact | 7898 | exact |
+  | 16 | 100 | 25656 | exact | 18372 | exact |
+  | 16 | 128 | 44020 | exact | 28886 | exact |
+  
+  non-exact runs: 0
+
+===== RUN 0110: Redo RUN 0108 with real random sequences: Nussinov full-table readback n = 254, 350 (real), 510 =====
+start:    2026-12-01 19:03:06
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  cd /mnt/r/code/570/eval/nussinov && python3 check_large.py | tee check_large.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0110_Redo_RUN_0108_with_real_random_sequences.log
+----- END RUN 0110: Redo RUN 0108 with real random sequences: Nussinov full-table readback n = 254, 350 (real), 510
+end:      2026-12-01 19:03:36  (30 s)  [RUN 0110]
+exit:     0  [RUN 0110]
+--- last 15 lines of output (RUN 0110) ---
+  # RUN 0110: Redo RUN 0108 with real random sequences: Nussinov full-table readback n = 254, 350 (real), 510
+  # start 2026-12-01 19:03:06   cwd /mnt/r/code/570/eval/nussinov
+  # command: cd /mnt/r/code/570/eval/nussinov && python3 check_large.py | tee check_large.md
+  
+  | sequence | n | N_PE | cycles | cells checked | wrong cells | N(0,n-1) |
+  |---|---|---|---|---|---|---|
+  | random n=254 | 254 | 4 | 248861 | 32385 | 0 | 98 |
+  | rfam_RNaseP_bact_a_350 | 350 | 4 | 612629 | 61425 | 0 | 130 |
+  | random n=510 | 510 | 4 | 1816045 | 130305 | 0 | 192 |
+
+===== RUN 0111: Redo RUN 0036 with real random sequences: real vs random RNA cycle counts =====
+start:    2026-12-01 19:03:36
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  cd /mnt/r/code/570/eval/nussinov && python3 gendpmt_rtl_real_vs_random.py | tee gendpmt_rtl_real_vs_random.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0111_Redo_RUN_0036_with_real_random_sequences.log
+----- END RUN 0111: Redo RUN 0036 with real random sequences: real vs random RNA cycle counts
+end:      2026-12-01 19:05:14  (98 s)  [RUN 0111]
+exit:     0  [RUN 0111]
+--- last 15 lines of output (RUN 0111) ---
+  # RUN 0111: Redo RUN 0036 with real random sequences: real vs random RNA cycle counts
+  # start 2026-12-01 19:03:36   cwd /mnt/r/code/570/eval/nussinov
+  # command: cd /mnt/r/code/570/eval/nussinov && python3 gendpmt_rtl_real_vs_random.py | tee gendpmt_rtl_real_vs_random.md
+  
+  | real RNA | n | N_PE | real cycles | random cycles (seeds 1, 2, 3) | real / mean random |
+  |---|---|---|---|---|---|
+  | 5S_rRNA_120 | 120 | 4 | 40459 | 40459, 40459, 40459 | 1.0000 |
+  | 5S_rRNA_120 | 120 | 16 | 16107 | 16107, 16107, 16107 | 1.0000 |
+  | RNaseP_bact_a_350 | 350 | 4 | 612629 | 612629, 612629, 612629 | 1.0000 |
+  | RNaseP_bact_a_350 | 350 | 16 | 170863 | 170863, 170863, 170863 | 1.0000 |
+  | tRNA_76 | 76 | 4 | 16047 | 16047, 16047, 16047 | 1.0000 |
+  | tRNA_76 | 76 | 16 | 7799 | 7799, 7799, 7799 | 1.0000 |
+
+===== RUN 0112: Redo RUN 0107 (syntax error): Nussinov on real Rfam RNAs at L2 latency 200, 4 and 16 PEs =====
+start:    2026-12-01 19:05:14
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  cd /mnt/r/code/570/eval/nussinov && GMT_LAT=200 python3 gendpmt_rtl_rfam.py | tee gendpmt_rtl_rfam_lat200.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0112_Redo_RUN_0107_syntax_error_Nussinov_on_r.log
+----- END RUN 0112: Redo RUN 0107 (syntax error): Nussinov on real Rfam RNAs at L2 latency 200, 4 and 16 PEs
+end:      2026-12-01 19:05:48  (34 s)  [RUN 0112]
+exit:     0  [RUN 0112]
+--- last 15 lines of output (RUN 0112) ---
+  # RUN 0112: Redo RUN 0107 (syntax error): Nussinov on real Rfam RNAs at L2 latency 200, 4 and 16 PEs
+  # start 2026-12-01 19:05:14   cwd /mnt/r/code/570/eval/nussinov
+  # command: cd /mnt/r/code/570/eval/nussinov && GMT_LAT=200 python3 gendpmt_rtl_rfam.py | tee gendpmt_rtl_rfam_lat200.md
+  
+  | sequence | n | N_PE | cycles | MACs/cycle/PE | util (of 4/PE) | table checked |
+  |---|---|---|---|---|---|---|
+  | rfam_5S_rRNA_120.txt | 120 | 4 | 43524 | 1.65 | 41.4% | yes, exact |
+  | rfam_5S_rRNA_120.txt | 120 | 16 | 17841 | 1.01 | 25.2% | yes, exact |
+  | rfam_RNaseP_bact_a_350.txt | 350 | 4 | 1544061 | 1.16 | 28.9% | no (n>128, as in the design eval) |
+  | rfam_RNaseP_bact_a_350.txt | 350 | 16 | 175488 | 2.54 | 63.6% | no (n>128, as in the design eval) |
+  | rfam_SSU_rRNA_bacteria_1499.txt | 1499 | - | too long for GenDP-MT (n <= 1022) | | | |
+  | rfam_tRNA_76.txt | 76 | 4 | 17733 | 1.03 | 25.8% | yes, exact |
+  | rfam_tRNA_76.txt | 76 | 16 | 9136 | 0.50 | 12.5% | yes, exact |
+
+===== RUN 0114: Nussinov on real Rfam RNAs, L2 latency 1, 4 and 16 PEs (rerun of RUN 0035 with the repaired script) =====
+start:    2026-12-01 19:12:20
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  cd /mnt/r/code/570/eval/nussinov && python3 gendpmt_rtl_rfam.py | tee gendpmt_rtl_rfam.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0114_Nussinov_on_real_Rfam_RNAs_L2_latency_1.log
+===== RUN 0127: GenDP Nussinov microbenchmarks (one PE), all four variants, K = 8..252, seeds 1-3, negative controls (redo of RUN 0125) =====
+start:    2026-12-01 19:19:10
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/nussinov
+command:  cd /mnt/r/code/570/eval/nussinov && export ASAN_OPTIONS=detect_leaks=0; for b in gendp_microbench gendp_microbench_simd gendp_microbench_2row gendp_microbench_2row_simd; do echo "== $b"; for k in 8 64 128 252; do for s in 1 2 3; do ./$b $k $s | head -1; done; done; echo "-- negative control:"; ./$b 64 1 conflict | head -1; done
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0127_GenDP_Nussinov_microbenchmarks_one_PE_al.log
+----- END RUN 0127: GenDP Nussinov microbenchmarks (one PE), all four variants, K = 8..252, seeds 1-3, negative controls (redo of RUN 0125)
+end:      2026-12-01 19:19:11  (1 s)  [RUN 0127]
+exit:     255  [RUN 0127]
+--- last 15 lines of output (RUN 0127) ---
+  == gendp_microbench_2row_simd
+  K=8 words  total_cycles=61  A=[87 106 83 83] want [87 106 83 83]  B=[75 101 74 73] want [75 101 74 73] OK  forwarded_in_order=8/8  add-max done=64
+  K=8 words  total_cycles=61  A=[86 106 120 83] want [86 106 120 83]  B=[75 96 110 73] want [75 96 110 73] OK  forwarded_in_order=8/8  add-max done=64
+  K=8 words  total_cycles=61  A=[87 92 100 83] want [87 92 100 83]  B=[70 103 81 73] want [70 103 81 73] OK  forwarded_in_order=8/8  add-max done=64
+  K=64 words  total_cycles=229  A=[118 95 87 83] want [118 95 87 83]  B=[81 85 74 73] want [81 85 74 73] OK  forwarded_in_order=64/64  add-max done=512
+  K=64 words  total_cycles=229  A=[99 116 112 84] want [99 116 112 84]  B=[107 89 77 73] want [107 89 77 73] OK  forwarded_in_order=64/64  add-max done=512
+  K=64 words  total_cycles=229  A=[110 115 100 84] want [110 115 100 84]  B=[72 77 110 74] want [72 77 110 74] OK  forwarded_in_order=64/64  add-max done=512
+  K=128 words  total_cycles=421  A=[101 90 87 83] want [101 90 87 83]  B=[90 76 83 74] want [90 76 83 74] OK  forwarded_in_order=128/128  add-max done=1024
+  K=128 words  total_cycles=421  A=[113 89 104 83] want [113 89 104 83]  B=[90 75 80 73] want [90 75 80 73] OK  forwarded_in_order=128/128  add-max done=1024
+  K=128 words  total_cycles=421  A=[91 101 88 83] want [91 101 88 83]  B=[84 96 107 74] want [84 96 107 74] OK  forwarded_in_order=128/128  add-max done=1024
+  K=252 words  total_cycles=793  A=[88 105 114 85] want [88 105 114 85]  B=[76 89 76 73] want [76 89 76 73] OK  forwarded_in_order=252/252  add-max done=2016
+  K=252 words  total_cycles=793  A=[114 118 82 89] want [114 118 82 89]  B=[90 92 107 77] want [90 92 107 77] OK  forwarded_in_order=252/252  add-max done=2016
+  K=252 words  total_cycles=793  A=[94 95 103 87] want [94 95 103 87]  B=[94 87 101 77] want [94 87 101 77] OK  forwarded_in_order=252/252  add-max done=2016
+  -- negative control:
+  PE[0] PC[4 4] dest position confliction.
+
+===== RUN 0128: GenDP Nussinov best-mapping estimates (1/2 rows per PE x 32-bit / 8-bit batch), from RUN 0127 per-word costs =====
+start:    2026-12-01 19:19:44
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/policy
+command:  cd /mnt/r/code/570/eval/nussinov && python3 gendp_estimate_best.py
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0128_GenDP_Nussinov_best_mapping_estimates_1.log
+----- END RUN 0128: GenDP Nussinov best-mapping estimates (1/2 rows per PE x 32-bit / 8-bit batch), from RUN 0127 per-word costs
+end:      2026-12-01 19:19:45  (1 s)  [RUN 0128]
+exit:     0  [RUN 0128]
+--- last 15 lines of output (RUN 0128) ---
+  # RUN 0128: GenDP Nussinov best-mapping estimates (1/2 rows per PE x 32-bit / 8-bit batch), from RUN 0127 per-word costs
+  # start 2026-12-01 19:19:44   cwd /mnt/r/code/570/eval/policy
+  # command: cd /mnt/r/code/570/eval/nussinov && python3 gendp_estimate_best.py
+  
+  #    n | 1row32 | 2row32 | 1row8x4 | 2row8x4 | best one RNA (32-bit) | best batch of 4 RNAs (8-bit) | best overall
+     64 | 0.300 | 0.412 | 1.201 | 1.650 | 0.412 | 1.650 | 1.650
+     76 | 0.326 | 0.445 | 1.306 | 1.780 | 0.445 | 1.780 | 1.780
+    120 | 0.385 | 0.521 | 1.538 | 2.086 | 0.521 | 2.086 | 2.086
+    128 | 0.391 | 0.530 | 1.565 | 2.120 | 0.530 | 2.120 | 2.120
+    254 | 0.444 | 0.597 | 1.776 | 2.387 | 0.597 | 2.387 | 2.387
+    256 | 0.444 | 0.597 | - | - | 0.597 | - | 0.597
+    350 | 0.459 | - | - | - | 0.459 | - | 0.459
+    500 | 0.471 | - | - | - | 0.471 | - | 0.471
+
+===== RUN 0129: Policy GenDP lower bounds with the reward vector R also streamed in (one array and whole chip) =====
+start:    2026-12-01 19:19:45
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/policy
+command:  cd /mnt/r/code/570/eval/policy && python3 gendp_bound.py && python3 gendp_bound_chip.py
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0129_Policy_GenDP_lower_bounds_with_the_rewar.log
+----- END RUN 0129: Policy GenDP lower bounds with the reward vector R also streamed in (one array and whole chip)
+end:      2026-12-01 19:19:45  (0 s)  [RUN 0129]
+exit:     0  [RUN 0129]
+--- last 15 lines of output (RUN 0129) ---
+  # RUN 0129: Policy GenDP lower bounds with the reward vector R also streamed in (one array and whole chip)
+  # start 2026-12-01 19:19:45   cwd /mnt/r/code/570/eval/policy
+  # command: cd /mnt/r/code/570/eval/policy && python3 gendp_bound.py && python3 gendp_bound_chip.py
+  
+  # fmt  S  D | GenDP 4-PE array lower bound (packed..separate) | fits GenDP? | GenDP-MT 4 PEs | GenDP-MT 16 PEs | ratio (4 PEs)
+  I32 512 4 | 3072..5120 | yes | 2101 | 1401 | 1.5-2.4x
+  F16 256 4 | 1536..2560 | only as 32-bit (no F16) | 765 | 437 | 2.0-3.3x
+  F16 1024 4 | 6144..10240 | NO: V (S words) > 512-word scratchpad | 2877 | 1583 | -
+  F16 1024 8 | 10240..18432 | NO: V (S words) > 512-word scratchpad | 3901 | 1850 | -
+  # fmt  S  D | GenDP chip lower bound (packed..separate) | GenDP-MT 64 PEs | GenDP-MT / GenDP bound (packed)
+  I32 512 4 | 672..800 | 1167 | 1.74x the cycles
+  F16 256 4 | 336..400 | 465 | 1.38x the cycles
+
+===== RUN 0131: Area estimate: add scaling-factor sensitivity and the post-S2 multithreading memory cost =====
+start:    2026-12-01 19:22:21
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/area
+command:  cd /mnt/r/code/570/eval/area && python3 area_compare.py | tee area_compare.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0131_Area_estimate_add_scaling_factor_sensiti.log
+----- END RUN 0131: Area estimate: add scaling-factor sensitivity and the post-S2 multithreading memory cost
+end:      2026-12-01 19:22:21  (0 s)  [RUN 0131]
+exit:     0  [RUN 0131]
+--- last 15 lines of output (RUN 0131) ---
+  | GenDP-MT | 64 | 22 nm | 5.6-6.7 | design doc line 258 (also S1, the doc densities) | 0.087-0.105 |
+  
+  Area ratio at 64 PEs, 22 nm: GenDP-MT / GenDP = 1.77x (ours), 1.68-2.01x (doc range).
+  Caveats: cells only (no wiring, no clock tree); GenDP-MT logic at 64 PEs is 4x the 16-PE logic (a guess); ideal scaling.
+  
+  scale factor 0.617: GenDP 3.33 mm2, GenDP-MT 64 PEs 5.88 mm2, ratio 1.77x
+  scale factor 0.810: GenDP 4.37 mm2, GenDP-MT 64 PEs 6.56 mm2, ratio 1.50x
+  scale factor 0.900: GenDP 4.85 mm2, GenDP-MT 64 PEs 6.88 mm2, ratio 1.42x
+  second-context state after S2: 1.83 Mbit at 64 PEs -> 0.48 mm2 = 8% of the 64-PE estimate (doc: 2.88 Mbit, before S2)
+  BSW on GenDP's data (2048 pairs), per cycle per mm2 (EQUAL CLOCKS ASSUMED; clocks unknown):
+  | design | cycles for all pairs | area (mm2, 22 nm) | pairs per 1000 cycles per mm2 |
+  |---|---|---|---|
+  | GenDP, 64 PEs (16 arrays) | 183270 | 3.33 | 3.36 |
+  | GenDP-MT, 64 PEs (one array) | 2863473 | 5.88 | 0.122 |
+  GenDP-MT / GenDP, per cycle per mm2: 0.036x
+
+===== RUN 0133: CPU Nussinov on Rfam RNAs with 16-bit scores: 1 core, 16 cores, 32 hardware threads =====
+start:    2026-12-01 19:23:21
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/Nextcloud/School/EECS570/final_project
+command:  bash /mnt/r/code/570/eval/nussinov/run_cpu_rfam_i16.sh | tee /mnt/r/code/570/eval/nussinov/cpu_rfam_i16.txt
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0133_CPU_Nussinov_on_Rfam_RNAs_with_16_bit_sc.log
+----- END RUN 0133: CPU Nussinov on Rfam RNAs with 16-bit scores: 1 core, 16 cores, 32 hardware threads
+end:      2026-12-01 19:23:30  (9 s)  [RUN 0133]
+exit:     0  [RUN 0133]
+--- last 15 lines of output (RUN 0133) ---
+  # start 2026-12-01 19:23:21   cwd /mnt/r/Nextcloud/School/EECS570/final_project
+  # command: bash /mnt/r/code/570/eval/nussinov/run_cpu_rfam_i16.sh | tee /mnt/r/code/570/eval/nussinov/cpu_rfam_i16.txt
+  
+  single16b  seqs/rfam_5S_rRNA_120.txt 120 47 0.000053 5.437
+  batch16_16b  seqs/rfam_5S_rRNA_120.txt  51.532 Gops/s (sum of 16 cores)
+  batch32_16b  seqs/rfam_5S_rRNA_120.txt  115.869 Gops/s (sum of 32 hardware threads)
+  single16b  seqs/rfam_RNaseP_bact_a_350.txt 350 130 0.000815 8.768
+  batch16_16b  seqs/rfam_RNaseP_bact_a_350.txt  122.267 Gops/s (sum of 16 cores)
+  batch32_16b  seqs/rfam_RNaseP_bact_a_350.txt  145.847 Gops/s (sum of 32 hardware threads)
+  single16b  seqs/rfam_SSU_rRNA_bacteria_1499.txt 1499 577 0.037072 15.143
+  batch16_16b  seqs/rfam_SSU_rRNA_bacteria_1499.txt  200.912 Gops/s (sum of 16 cores)
+  batch32_16b  seqs/rfam_SSU_rRNA_bacteria_1499.txt  268.901 Gops/s (sum of 32 hardware threads)
+  single16b  seqs/rfam_tRNA_76.txt 76 28 0.000015 4.991
+  batch16_16b  seqs/rfam_tRNA_76.txt  66.051 Gops/s (sum of 16 cores)
+  batch32_16b  seqs/rfam_tRNA_76.txt  121.881 Gops/s (sum of 32 hardware threads)
+
+===== RUN 0135: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 800 =====
+start:    2026-12-01 19:36:36
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  cd /mnt/r/code/570/eval/mt && GMT_SAME_IMG=1 GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 1 self | tee self_fix_ctx1_lat800.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0135_MT_per_workload_image_address_fix_11_sel.log
+===== RUN 0136: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 800 =====
+start:    2026-12-01 19:36:37
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  cd /mnt/r/code/570/eval/mt && GMT_SAME_IMG=1 GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 2 self | tee self_fix_ctx2_lat800.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0136_MT_per_workload_image_address_fix_11_sel.log
+===== RUN 0137: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 200 =====
+start:    2026-12-01 19:36:37
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  cd /mnt/r/code/570/eval/mt && GMT_SAME_IMG=1 GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 1 self | tee self_fix_ctx1_lat200.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0137_MT_per_workload_image_address_fix_11_sel.log
+===== RUN 0138: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 200 =====
+start:    2026-12-01 19:36:37
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/mt
+command:  cd /mnt/r/code/570/eval/mt && GMT_SAME_IMG=1 GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 2 self | tee self_fix_ctx2_lat200.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0138_MT_per_workload_image_address_fix_11_sel.log
+----- END RUN 0137: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 200
+end:      2026-12-01 19:47:21  (644 s)  [RUN 0137]
+exit:     0  [RUN 0137]
+--- last 15 lines of output (RUN 0137) ---
+  # RUN 0137: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 200
+  # start 2026-12-01 19:36:37   cwd /mnt/r/code/570/eval/mt
+  # command: cd /mnt/r/code/570/eval/mt && GMT_SAME_IMG=1 GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 1 self | tee self_fix_ctx1_lat200.md
+  
+  RESULT nussinov I16 + nussinov I16 var=default defs="" n_ctx=1 rc=0 cycles=84700 l1_hit=43.9% switches=1 codes=[0, 0] golden_fail=[] wall=31s
+  RESULT nussinov F16 + nussinov F16 var=default defs="" n_ctx=1 rc=0 cycles=84700 l1_hit=43.9% switches=1 codes=[0, 0] golden_fail=[] wall=32s
+  RESULT nussinov I32 254 + nussinov I32 254 var=default defs="" n_ctx=1 rc=0 cycles=144270 l1_hit=62.4% switches=1 codes=[0, 0] golden_fail=[] wall=53s
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=1 rc=0 cycles=39270 l1_hit=92.4% switches=1 codes=[1, 1] golden_fail=[] wall=14s
+  RESULT policy I16 + policy I16 var=default defs="" n_ctx=1 rc=0 cycles=39270 l1_hit=92.4% switches=1 codes=[1, 1] golden_fail=[] wall=14s
+  RESULT policy I32 + policy I32 var=default defs="" n_ctx=1 rc=0 cycles=28490 l1_hit=90.8% switches=1 codes=[1, 1] golden_fail=[] wall=10s
+  RESULT bsw I16 + bsw I16 var=default defs="" n_ctx=1 rc=0 cycles=38640 l1_hit=67.6% switches=1 codes=[0, 0] golden_fail=[] wall=14s
+  RESULT bsw I32 + bsw I32 var=default defs="" n_ctx=1 rc=0 cycles=36120 l1_hit=67.6% switches=1 codes=[0, 0] golden_fail=[] wall=13s
+  RESULT pairhmm + pairhmm var=default defs="" n_ctx=1 rc=0 cycles=68250 l1_hit=46.6% switches=1 codes=[0, 0] golden_fail=[] wall=25s
+  RESULT chain + chain var=default defs="" n_ctx=1 rc=0 cycles=997360 l1_hit=91.8% switches=1 codes=[0, 0] golden_fail=[] wall=352s
+  RESULT poa + poa var=default defs="" n_ctx=1 rc=0 cycles=232190 l1_hit=99.7% switches=1 codes=[0, 0] golden_fail=[] wall=85s
+
+----- END RUN 0138: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 200
+end:      2026-12-01 19:47:40  (663 s)  [RUN 0138]
+exit:     0  [RUN 0138]
+--- last 15 lines of output (RUN 0138) ---
+  # RUN 0138: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 200
+  # start 2026-12-01 19:36:37   cwd /mnt/r/code/570/eval/mt
+  # command: cd /mnt/r/code/570/eval/mt && GMT_SAME_IMG=1 GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 2 self | tee self_fix_ctx2_lat200.md
+  
+  RESULT nussinov I16 + nussinov I16 var=default defs="" n_ctx=2 rc=0 cycles=82670 l1_hit=45.4% switches=8 codes=[0, 0] golden_fail=[] wall=33s
+  RESULT nussinov F16 + nussinov F16 var=default defs="" n_ctx=2 rc=0 cycles=82670 l1_hit=45.4% switches=8 codes=[0, 0] golden_fail=[] wall=33s
+  RESULT nussinov I32 254 + nussinov I32 254 var=default defs="" n_ctx=2 rc=0 cycles=142030 l1_hit=62.4% switches=8 codes=[0, 0] golden_fail=[] wall=56s
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=2 rc=0 cycles=36960 l1_hit=93.1% switches=25 codes=[1, 1] golden_fail=[] wall=14s
+  RESULT policy I16 + policy I16 var=default defs="" n_ctx=2 rc=0 cycles=36960 l1_hit=93.1% switches=25 codes=[1, 1] golden_fail=[] wall=14s
+  RESULT policy I32 + policy I32 var=default defs="" n_ctx=2 rc=0 cycles=25830 l1_hit=92.3% switches=22 codes=[1, 1] golden_fail=[] wall=10s
+  RESULT bsw I16 + bsw I16 var=default defs="" n_ctx=2 rc=0 cycles=37590 l1_hit=68.4% switches=8 codes=[0, 0] golden_fail=[] wall=15s
+  RESULT bsw I32 + bsw I32 var=default defs="" n_ctx=2 rc=0 cycles=35070 l1_hit=68.4% switches=8 codes=[0, 0] golden_fail=[] wall=13s
+  RESULT pairhmm + pairhmm var=default defs="" n_ctx=2 rc=0 cycles=67830 l1_hit=49.0% switches=8 codes=[0, 0] golden_fail=[] wall=27s
+  RESULT chain + chain var=default defs="" n_ctx=2 rc=0 cycles=939260 l1_hit=94.6% switches=505 codes=[0, 0] golden_fail=[] wall=356s
+  RESULT poa + poa var=default defs="" n_ctx=2 rc=0 cycles=229180 l1_hit=99.7% switches=12 codes=[0, 0] golden_fail=[] wall=90s
+
+----- END RUN 0136: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 800
+end:      2026-12-01 19:56:00  (1163 s)  [RUN 0136]
+exit:     0  [RUN 0136]
+--- last 15 lines of output (RUN 0136) ---
+  # RUN 0136: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=2, L2 latency 800
+  # start 2026-12-01 19:36:37   cwd /mnt/r/code/570/eval/mt
+  # command: cd /mnt/r/code/570/eval/mt && GMT_SAME_IMG=1 GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 2 self | tee self_fix_ctx2_lat800.md
+  
+  RESULT nussinov I16 + nussinov I16 var=default defs="" n_ctx=2 rc=0 cycles=217280 l1_hit=64.7% switches=136 codes=[0, 0] golden_fail=[] wall=84s
+  RESULT nussinov F16 + nussinov F16 var=default defs="" n_ctx=2 rc=0 cycles=217280 l1_hit=64.7% switches=136 codes=[0, 0] golden_fail=[] wall=86s
+  RESULT nussinov I32 254 + nussinov I32 254 var=default defs="" n_ctx=2 rc=0 cycles=393190 l1_hit=80.2% switches=249 codes=[0, 0] golden_fail=[] wall=155s
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=2 rc=0 cycles=54950 l1_hit=92.7% switches=28 codes=[1, 1] golden_fail=[] wall=21s
+  RESULT policy I16 + policy I16 var=default defs="" n_ctx=2 rc=0 cycles=54950 l1_hit=92.7% switches=28 codes=[1, 1] golden_fail=[] wall=21s
+  RESULT policy I32 + policy I32 var=default defs="" n_ctx=2 rc=0 cycles=39620 l1_hit=93.7% switches=23 codes=[1, 1] golden_fail=[] wall=15s
+  RESULT bsw I16 + bsw I16 var=default defs="" n_ctx=2 rc=0 cycles=42840 l1_hit=67.1% switches=8 codes=[0, 0] golden_fail=[] wall=16s
+  RESULT bsw I32 + bsw I32 var=default defs="" n_ctx=2 rc=0 cycles=40320 l1_hit=67.1% switches=8 codes=[0, 0] golden_fail=[] wall=16s
+  RESULT pairhmm + pairhmm var=default defs="" n_ctx=2 rc=0 cycles=74620 l1_hit=47.8% switches=8 codes=[0, 0] golden_fail=[] wall=29s
+  RESULT chain + chain var=default defs="" n_ctx=2 rc=0 cycles=976850 l1_hit=94.4% switches=507 codes=[0, 0] golden_fail=[] wall=373s
+  RESULT poa + poa var=default defs="" n_ctx=2 rc=0 cycles=902720 l1_hit=99.7% switches=20 codes=[0, 0] golden_fail=[] wall=346s
+
+----- END RUN 0135: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 800
+end:      2026-12-01 19:56:29  (1193 s)  [RUN 0135]
+exit:     0  [RUN 0135]
+--- last 15 lines of output (RUN 0135) ---
+  # RUN 0135: MT per workload, image-address fix: 11 self-pairs, 64 PEs, N_CTX=1, L2 latency 800
+  # start 2026-12-01 19:36:36   cwd /mnt/r/code/570/eval/mt
+  # command: cd /mnt/r/code/570/eval/mt && GMT_SAME_IMG=1 GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 1 self | tee self_fix_ctx1_lat800.md
+  
+  RESULT nussinov I16 + nussinov I16 var=default defs="" n_ctx=1 rc=0 cycles=225470 l1_hit=44.2% switches=1 codes=[0, 0] golden_fail=[] wall=82s
+  RESULT nussinov F16 + nussinov F16 var=default defs="" n_ctx=1 rc=0 cycles=225470 l1_hit=44.2% switches=1 codes=[0, 0] golden_fail=[] wall=84s
+  RESULT nussinov I32 254 + nussinov I32 254 var=default defs="" n_ctx=1 rc=0 cycles=402780 l1_hit=58.5% switches=1 codes=[0, 0] golden_fail=[] wall=149s
+  RESULT policy F16 + policy F16 var=default defs="" n_ctx=1 rc=0 cycles=51800 l1_hit=92.1% switches=1 codes=[1, 1] golden_fail=[] wall=19s
+  RESULT policy I16 + policy I16 var=default defs="" n_ctx=1 rc=0 cycles=51800 l1_hit=92.1% switches=1 codes=[1, 1] golden_fail=[] wall=19s
+  RESULT policy I32 + policy I32 var=default defs="" n_ctx=1 rc=0 cycles=40740 l1_hit=90.6% switches=1 codes=[1, 1] golden_fail=[] wall=15s
+  RESULT bsw I16 + bsw I16 var=default defs="" n_ctx=1 rc=0 cycles=47810 l1_hit=67.5% switches=1 codes=[0, 0] golden_fail=[] wall=17s
+  RESULT bsw I32 + bsw I32 var=default defs="" n_ctx=1 rc=0 cycles=45290 l1_hit=67.4% switches=1 codes=[0, 0] golden_fail=[] wall=16s
+  RESULT pairhmm + pairhmm var=default defs="" n_ctx=1 rc=0 cycles=78540 l1_hit=46.7% switches=1 codes=[0, 0] golden_fail=[] wall=29s
+  RESULT chain + chain var=default defs="" n_ctx=1 rc=0 cycles=1303400 l1_hit=91.0% switches=1 codes=[0, 0] golden_fail=[] wall=457s
+  RESULT poa + poa var=default defs="" n_ctx=1 rc=0 cycles=865340 l1_hit=99.7% switches=1 codes=[0, 0] golden_fail=[] wall=307s
+
+===== RUN 0139: GenDP's BSW workload on GenDP-MT with a kernel computing GenDP's BSW exactly (first 2,048 pairs, 4/16/64 PEs, checked vs GenDP golden) =====
+start:    2026-12-01 20:33:28
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/Nextcloud/School/EECS570/final_project
+command:  cd /mnt/r/code/570/eval/baseline_on_mt && python3 bsw_gendp_kernel.py | tee bsw_gendp_kernel.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0139_GenDP_s_BSW_workload_on_GenDP_MT_with_a.log
+===== RUN 0140: Build GenDP PairHMM row-0 helper (functions copied verbatim from GenDP phmm.cpp), with GenDP's -O3 flags =====
+start:    2026-12-01 20:35:50
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/baseline_on_mt
+command:  cd /mnt/r/code/570/eval/baseline_on_mt && g++ -std=c++11 -O3 gendp_phmm_init.cpp -o gendp_phmm_init && ./gendp_phmm_init 104
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0140_Build_GenDP_PairHMM_row_0_helper_functio.log
+----- END RUN 0140: Build GenDP PairHMM row-0 helper (functions copied verbatim from GenDP phmm.cpp), with GenDP's -O3 flags
+end:      2026-12-01 20:35:50  (0 s)  [RUN 0140]
+exit:     0  [RUN 0140]
+--- last 15 lines of output (RUN 0140) ---
+  # RUN 0140: Build GenDP PairHMM row-0 helper (functions copied verbatim from GenDP phmm.cpp), with GenDP's -O3 flags
+  # start 2026-12-01 20:35:50   cwd /mnt/r/code/570/eval/baseline_on_mt
+  # command: cd /mnt/r/code/570/eval/baseline_on_mt && g++ -std=c++11 -O3 gendp_phmm_init.cpp -o gendp_phmm_init && ./gendp_phmm_init 104
+  
+  7883952
+
+===== RUN 0141: Python model of GenDP's PairHMM vs GenDP golden output, first 300 records =====
+start:    2026-12-01 20:35:50
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/baseline_on_mt
+command:  cd /mnt/r/code/570/eval/baseline_on_mt && python3 phmm_gendp_model.py 300
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0141_Python_model_of_GenDP_s_PairHMM_vs_GenDP.log
+----- END RUN 0141: Python model of GenDP's PairHMM vs GenDP golden output, first 300 records
+end:      2026-12-01 20:35:55  (4 s)  [RUN 0141]
+exit:     0  [RUN 0141]
+--- last 15 lines of output (RUN 0141) ---
+  # RUN 0141: Python model of GenDP's PairHMM vs GenDP golden output, first 300 records
+  # start 2026-12-01 20:35:50   cwd /mnt/r/code/570/eval/baseline_on_mt
+  # command: cd /mnt/r/code/570/eval/baseline_on_mt && python3 phmm_gendp_model.py 300
+  
+  300 records: 0 differ from GenDP golden output; tables: 256 prob, 256 err, 17 logsum; XX -217705 GM -9961
+
+===== RUN 0142: GenDP's PairHMM workload on GenDP-MT with a kernel computing GenDP's PairHMM bit-exactly (first 1,024 pairs, 4/16/64 PEs, checked vs GenDP golden) =====
+start:    2026-12-01 20:41:36
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/Nextcloud/School/EECS570/final_project
+command:  cd /mnt/r/code/570/eval/baseline_on_mt && python3 phmm_gendp_kernel.py | tee phmm_gendp_kernel.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0142_GenDP_s_PairHMM_workload_on_GenDP_MT_wit.log
+----- END RUN 0139: GenDP's BSW workload on GenDP-MT with a kernel computing GenDP's BSW exactly (first 2,048 pairs, 4/16/64 PEs, checked vs GenDP golden)
+end:      2026-12-01 20:49:08  (940 s)  [RUN 0139]
+exit:     0  [RUN 0139]
+--- last 15 lines of output (RUN 0139) ---
+  # RUN 0139: GenDP's BSW workload on GenDP-MT with a kernel computing GenDP's BSW exactly (first 2,048 pairs, 4/16/64 PEs, checked vs GenDP golden)
+  # start 2026-12-01 20:33:28   cwd /mnt/r/Nextcloud/School/EECS570/final_project
+  # command: cd /mnt/r/code/570/eval/baseline_on_mt && python3 bsw_gendp_kernel.py | tee bsw_gendp_kernel.md
+  
+  First 2048 pairs of GenDP BSW data, GenDP-MT running a kernel that computes GenDP's BSW (score and gscore checked against GenDP's golden file, fields 0 and 4, as GenDP's own check does). L2 latency 200. Tasks with a wrong result or failure: 0
+  
+  | design | PEs | pairs | cells (no padding) | cycles (one array, tasks in sequence) | cells/cycle/PE | cycles/pair |
+  |---|---|---|---|---|---|---|
+  | GenDP (its simulator) | 4 (one array) | 2048 | 2634223 | 2932313 | 0.225 | 1432 |
+  | GenDP-MT (RTL, GenDP's BSW) | 4 | 2048 | 5183717 | 13074060 | 0.099 | 6384 |
+  | GenDP-MT (RTL, GenDP's BSW) | 16 | 2048 | 5183717 | 4917894 | 0.066 | 2401 |
+  | GenDP-MT (RTL, GenDP's BSW) | 64 | 2048 | 5183717 | 3232007 | 0.025 | 1578 |
+  
+  Whole chip, same 2048 pairs: GenDP = 16 arrays in parallel -> ~183270 cycles; GenDP-MT 64 PEs = one array -> 3232007 cycles.
+
+===== RUN 0143: Python model of GenDP's POA vs GenDP's golden POA output (every move, best score/position), tasks 1-4 =====
+start:    2026-12-01 20:51:27
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/baseline_on_mt
+command:  cd /mnt/r/code/570/eval/baseline_on_mt && python3 poa_gendp_model.py 1 2 3 4
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0143_Python_model_of_GenDP_s_POA_vs_GenDP_s_g.log
+----- END RUN 0143: Python model of GenDP's POA vs GenDP's golden POA output (every move, best score/position), tasks 1-4
+end:      2026-12-01 20:51:38  (11 s)  [RUN 0143]
+exit:     0  [RUN 0143]
+--- last 15 lines of output (RUN 0143) ---
+  # RUN 0143: Python model of GenDP's POA vs GenDP's golden POA output (every move, best score/position), tasks 1-4
+  # start 2026-12-01 20:51:27   cwd /mnt/r/code/570/eval/baseline_on_mt
+  # command: cd /mnt/r/code/570/eval/baseline_on_mt && python3 poa_gendp_model.py 1 2 3 4
+  
+  tasks [1, 2, 3, 4]: 27 records, 7810747 golden moves compared, 0 differ; best (x, y, score) differs in 0 records
+
+===== RUN 0144: GenDP's POA workload on GenDP-MT with a kernel computing GenDP's POA exactly (tasks 1-4, 4/16/64 PEs, every move + best checked vs GenDP) =====
+start:    2026-12-01 20:51:38
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/baseline_on_mt
+command:  cd /mnt/r/code/570/eval/baseline_on_mt && GMT_JOBS=6 python3 poa_gendp_kernel.py | tee poa_gendp_kernel.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0144_GenDP_s_POA_workload_on_GenDP_MT_with_a.log
+===== RUN 0146: Negative controls (redo with BSW added): BSW, PairHMM and POA GenDP-matched kernels with one deliberate error must fail their checks (ISS) =====
+start:    2026-12-01 20:52:23
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/Nextcloud/School/EECS570/final_project
+command:  cd /mnt/r/code/570/eval/baseline_on_mt && python3 negative_controls.py
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0146_Negative_controls_redo_with_BSW_added_BS.log
+----- END RUN 0146: Negative controls (redo with BSW added): BSW, PairHMM and POA GenDP-matched kernels with one deliberate error must fail their checks (ISS)
+end:      2026-12-01 20:52:26  (3 s)  [RUN 0146]
+exit:     0  [RUN 0146]
+--- last 15 lines of output (RUN 0146) ---
+  # RUN 0146: Negative controls (redo with BSW added): BSW, PairHMM and POA GenDP-matched kernels with one deliberate error must fail their checks (ISS)
+  # start 2026-12-01 20:52:23   cwd /mnt/r/Nextcloud/School/EECS570/final_project
+  # command: cd /mnt/r/code/570/eval/baseline_on_mt && python3 negative_controls.py
+  
+  PairHMM correct kernel: result 5631718, GenDP model 5631718: PASS
+  PairHMM every log-sum entry +1: result 5628845, GenDP model 5631718: FAIL
+  POA correct kernel: PASS
+  POA gap open 11: FAIL: 11 moves differ, first (2, 33, '0x1', '0x10001'); best 119 at (x 13, y 12), GenDP (13, 12, 118)
+  BSW correct kernel: 0 of 16 pairs differ from GenDP golden: PASS
+  BSW mismatch -3: 1 of 16 pairs differ from GenDP golden: FAIL
+
+===== RUN 0147: Area comparison redo: BSW work per mm2 now from the GenDP-matched BSW kernel (RUN 0139) instead of the design's own BSW kernel =====
+start:    2026-12-01 20:53:01
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/Nextcloud/School/EECS570/final_project
+command:  cd /mnt/r/code/570/eval/area && python3 area_compare.py | tee area_compare.md
+versions: GenDP 6aab293 | GenDP-MT fc76142 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0147_Area_comparison_redo_BSW_work_per_mm2_no.log
+----- END RUN 0147: Area comparison redo: BSW work per mm2 now from the GenDP-matched BSW kernel (RUN 0139) instead of the design's own BSW kernel
+end:      2026-12-01 20:53:01  (0 s)  [RUN 0147]
+exit:     0  [RUN 0147]
+--- last 15 lines of output (RUN 0147) ---
+  | GenDP-MT | 64 | 22 nm | 5.6-6.7 | design doc line 258 (also S1, the doc densities) | 0.087-0.105 |
+  
+  Area ratio at 64 PEs, 22 nm: GenDP-MT / GenDP = 1.77x (ours), 1.68-2.01x (doc range).
+  Caveats: cells only (no wiring, no clock tree); GenDP-MT logic at 64 PEs is 4x the 16-PE logic (a guess); ideal scaling.
+  
+  scale factor 0.617: GenDP 3.33 mm2, GenDP-MT 64 PEs 5.88 mm2, ratio 1.77x
+  scale factor 0.810: GenDP 4.37 mm2, GenDP-MT 64 PEs 6.56 mm2, ratio 1.50x
+  scale factor 0.900: GenDP 4.85 mm2, GenDP-MT 64 PEs 6.88 mm2, ratio 1.42x
+  second-context state after S2: 1.83 Mbit at 64 PEs -> 0.48 mm2 = 8% of the 64-PE estimate (doc: 2.88 Mbit, before S2)
+  BSW on GenDP's data (2048 pairs), per cycle per mm2 (EQUAL CLOCKS ASSUMED; clocks unknown):
+  | design | cycles for all pairs | area (mm2, 22 nm) | pairs per 1000 cycles per mm2 |
+  |---|---|---|---|
+  | GenDP, 64 PEs (16 arrays) | 183270 | 3.33 | 3.36 |
+  | GenDP-MT, 64 PEs (one array) | 3232007 | 5.88 | 0.108 |
+  GenDP-MT / GenDP, per cycle per mm2: 0.032x
+
+----- END RUN 0144: GenDP's POA workload on GenDP-MT with a kernel computing GenDP's POA exactly (tasks 1-4, 4/16/64 PEs, every move + best checked vs GenDP)
+end:      2026-12-01 21:18:54  (1636 s)  [RUN 0144]
+exit:     0  [RUN 0144]
+--- last 15 lines of output (RUN 0144) ---
+  # RUN 0144: GenDP's POA workload on GenDP-MT with a kernel computing GenDP's POA exactly (tasks 1-4, 4/16/64 PEs, every move + best checked vs GenDP)
+  # start 2026-12-01 20:51:38   cwd /mnt/r/code/570/eval/baseline_on_mt
+  # command: cd /mnt/r/code/570/eval/baseline_on_mt && GMT_JOBS=6 python3 poa_gendp_kernel.py | tee poa_gendp_kernel.md
+  
+  GenDP POA tasks [1, 2, 3, 4]: 23 alignments (each task's last record skipped, as GenDP's simulator does). GenDP-MT running a kernel that computes GenDP's POA; every cell's move and the best score and position checked against GenDP's (golden moves reproduced exactly by poa_gendp_model.py). L2 latency 200. Alignments with a wrong result or failure: 0
+  
+  | design | PEs | alignments | cells | cycles (one array, in sequence) | cells/cycle/PE | cycles/alignment |
+  |---|---|---|---|---|---|---|
+  | GenDP (its simulator) | 4 (one array) | 23 | 6571092 | 82357164 | 0.020 | 3580746 |
+  | GenDP-MT (RTL, GenDP's POA) | 4 | 23 | 6571092 | 142722951 | 0.012 | 6205346 |
+  | GenDP-MT (RTL, GenDP's POA) | 16 | 23 | 6571092 | 36516625 | 0.011 | 1587679 |
+  | GenDP-MT (RTL, GenDP's POA) | 64 | 23 | 6571092 | 9913268 | 0.010 | 431012 |
+  
+  Whole chip, same alignments: GenDP = 16 arrays in parallel -> ~5147323 cycles (perfect balance); GenDP-MT 64 PEs = one array -> 9913268 cycles.
+
+===== RUN 0149: BSW early stop: rows GenDP's zero-row stop skips on the 2,048 section-9 pairs (estimate, GenDP recurrence, batches of 4) =====
+start:    2026-12-01 21:38:53
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/baseline_on_mt
+command:  cd /mnt/r/code/570/eval/baseline_on_mt && python3 bsw_early_stop.py | tee bsw_early_stop.txt
+versions: GenDP 6aab293 | GenDP-MT 2b6051c | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0149_BSW_early_stop_rows_GenDP_s_zero_row_sto.log
+----- END RUN 0149: BSW early stop: rows GenDP's zero-row stop skips on the 2,048 section-9 pairs (estimate, GenDP recurrence, batches of 4)
+end:      2026-12-01 21:38:54  (1 s)  [RUN 0149]
+exit:     0  [RUN 0149]
+--- last 15 lines of output (RUN 0149) ---
+  # RUN 0149: BSW early stop: rows GenDP's zero-row stop skips on the 2,048 section-9 pairs (estimate, GenDP recurrence, batches of 4)
+  # start 2026-12-01 21:38:53   cwd /mnt/r/code/570/eval/baseline_on_mt
+  # command: cd /mnt/r/code/570/eval/baseline_on_mt && python3 bsw_early_stop.py | tee bsw_early_stop.txt
+  
+  2048 pairs; pairs that reach a row with best H = 0 before their last row: 765
+  GenDP batches of 4: rows run without the stop 30400, with it 28404: 6.6% fewer rows
+
+===== RUN 0151: Policy Evaluation CPU baseline (redo: fixed-point checked exactly against a model of the same integer arithmetic) =====
+start:    2026-12-01 22:05:06
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/policy
+command:  cd /mnt/r/code/570/eval/policy && python3 cpu_policy.py
+versions: GenDP 6aab293 | GenDP-MT 6564cfb | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0151_Policy_Evaluation_CPU_baseline_redo_fixe.log
+----- END RUN 0151: Policy Evaluation CPU baseline (redo: fixed-point checked exactly against a model of the same integer arithmetic)
+end:      2026-12-01 22:05:18  (12 s)  [RUN 0151]
+exit:     0  [RUN 0151]
+--- last 15 lines of output (RUN 0151) ---
+  | 1024 states, 4 nonzeros/row | 16 | 1417 | 1453 | OK (float sum V 5042.187 vs 5042.189; fixed 5040.188797 vs 5040.188797) |
+  | 1024 states, 4 nonzeros/row | 32 | 2236 | 2013 | OK (float sum V 5042.187 vs 5042.189; fixed 5040.188797 vs 5040.188797) |
+  | 1024 states, 8 nonzeros/row | 1 | 2643 | 5038 | OK (float sum V 5154.312 vs 5154.313; fixed 5149.131744 vs 5149.131744) |
+  | 1024 states, 8 nonzeros/row | 4 | 1099 | 1752 | OK (float sum V 5154.312 vs 5154.313; fixed 5149.131744 vs 5149.131744) |
+  | 1024 states, 8 nonzeros/row | 16 | 1357 | 1620 | OK (float sum V 5154.312 vs 5154.313; fixed 5149.131744 vs 5149.131744) |
+  | 1024 states, 8 nonzeros/row | 32 | 2134 | 2187 | OK (float sum V 5154.312 vs 5154.313; fixed 5149.131744 vs 5149.131744) |
+  
+  Best CPU time vs accelerators (ns per sweep; accelerators at an assumed 2 GHz):
+  
+  | problem | CPU best float32 | CPU best fixed32 | GenDP-MT 64 PEs (F16 / I32 as measured) | GenDP chip lower bound |
+  |---|---|---|---|---|
+  | 256 states, 4 nonzeros/row | 450 | 505 | F16 232 | 168 |
+  | 512 states, 4 nonzeros/row | 539 | 752 | I32 584 | 336 |
+  | 1024 states, 4 nonzeros/row | 851 | 1258 | F16 602 | n/a (does not fit) |
+  | 1024 states, 8 nonzeros/row | 1099 | 1620 | F16 618 | n/a (does not fit) |
+
+===== RUN 0152: Batched design, NO multithreading: 1 context per slice, 64 PEs as 4x16 split vs 1x64 joined, 8 independent items per kernel, golden-checked (rtl/batched 9d93b54 worktree) =====
+start:    2026-12-03 17:41:20
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/wt_batched
+command:  echo "GenDP-MT worktree: $(git rev-parse --short HEAD) $(git rev-parse --abbrev-ref HEAD) (rtl/batched)"; GMT_CTX=1 GMT_EVAL_PE=64 nice python3 sw/eval_batched.py 8 | tee /mnt/r/code/570/eval/batched/batched_ctx1_8items.md
+versions: GenDP 6aab293 | GenDP-MT 00df571 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0152_Batched_design_NO_multithreading_1_conte.log
+===== RUN 0153: Batched design WITH multithreading (as built): 2 contexts per slice, 64 PEs as 4x16 split vs 1x64 joined (= today's design), 8 independent items per kernel, golden-checked (rtl/batched 9d93b54 worktree) =====
+start:    2026-12-03 17:41:41
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/wt_batched
+command:  echo "GenDP-MT worktree: $(git rev-parse --short HEAD) (rtl/batched)"; GMT_CTX=2 GMT_EVAL_PE=64 nice python3 sw/eval_batched.py 8 | tee /mnt/r/code/570/eval/batched/batched_ctx2_8items.md
+versions: GenDP 6aab293 | GenDP-MT 00df571 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0153_Batched_design_WITH_multithreading_as_bu.log
+----- END RUN 0152: Batched design, NO multithreading: 1 context per slice, 64 PEs as 4x16 split vs 1x64 joined, 8 independent items per kernel, golden-checked (rtl/batched 9d93b54 worktree)
+end:      2026-12-03 18:11:02  (1782 s)  [RUN 0152]
+exit:     0  [RUN 0152]
+--- last 15 lines of output (RUN 0152) ---
+  <!-- nussinov: 967 s -->
+  <!-- policy F16: 177 s -->
+  <!-- policy I32: 113 s -->
+  <!-- bsw: 60 s -->
+  <!-- pairhmm: 104 s -->
+  <!-- poa: 359 s -->
+  | Kernel | One item, 1 x 64 | One item, 4 x 16 | 8 items, 1 x 64 | 8 items, 4 x 16 | Throughput gain | Ceiling |
+  |---|---|---|---|---|---|---|
+  | nussinov | 45290 | 84420 | 354900 | 355320 | 1.00x | 2.15x |
+  | policy F16 | 20510 | 21000 | 158550 | 125930 | 1.26x | 3.91x |
+  | policy I32 | 14770 | 14210 | 114730 | 61460 | 1.87x | 4.16x |
+  | bsw | 6300 | 16660 | 44380 | 43120 | 1.03x | 1.51x |
+  | pairhmm | 10920 | 30660 | 80780 | 69300 | 1.17x | 1.42x |
+  | poa | 32340 | 110250 | 252840 | 234710 | 1.08x | 1.17x |
+  
+
+----- END RUN 0153: Batched design WITH multithreading (as built): 2 contexts per slice, 64 PEs as 4x16 split vs 1x64 joined (= today's design), 8 independent items per kernel, golden-checked (rtl/batched 9d93b54 worktree)
+end:      2026-12-03 18:19:06  (2245 s)  [RUN 0153]
+exit:     0  [RUN 0153]
+--- last 15 lines of output (RUN 0153) ---
+  <!-- nussinov: 1089 s -->
+  <!-- policy F16: 423 s -->
+  <!-- policy I32: 197 s -->
+  <!-- bsw: 78 s -->
+  <!-- pairhmm: 103 s -->
+  <!-- poa: 355 s -->
+  | Kernel | One item, 1 x 64 | One item, 4 x 16 | 8 items, 1 x 64 | 8 items, 4 x 16 | Throughput gain | Ceiling |
+  |---|---|---|---|---|---|---|
+  | nussinov | 44800 | 83860 | 345240 | 375620 | 0.92x | 2.14x |
+  | policy F16 | 20510 | 21000 | 174230 | 466900 | 0.37x | 3.91x |
+  | policy I32 | 14770 | 14210 | 110530 | 169330 | 0.65x | 4.16x |
+  | bsw | 6300 | 16660 | 61320 | 47460 | 1.29x | 1.51x |
+  | pairhmm | 10920 | 30660 | 81690 | 69160 | 1.18x | 1.42x |
+  | poa | 32340 | 110250 | 243740 | 233450 | 1.04x | 1.17x |
+  
+
+===== RUN 0155: GenDP's bsw workload (same pairs/tasks as section 9) on batched design rtl/batched 9d93b54, 1 context/slice: 4x16 split vs 1x64 joined vs GenDP chip, golden-checked =====
+start:    2026-12-04 18:05:39
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/batched
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=8; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; nice python3 gendp_workloads_batched.py bsw | tee gendp_bsw_batched.md
+versions: GenDP 6aab293 | GenDP-MT 00df571 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0155_GenDP_s_bsw_workload_same_pairs_tasks_as.log
+----- END RUN 0155: GenDP's bsw workload (same pairs/tasks as section 9) on batched design rtl/batched 9d93b54, 1 context/slice: 4x16 split vs 1x64 joined vs GenDP chip, golden-checked
+end:      2026-12-04 18:12:33  (414 s)  [RUN 0155]
+exit:     0  [RUN 0155]
+--- last 15 lines of output (RUN 0155) ---
+  # RUN 0155: GenDP's bsw workload (same pairs/tasks as section 9) on batched design rtl/batched 9d93b54, 1 context/slice: 4x16 split vs 1x64 joined vs GenDP chip, golden-checked
+  # start 2026-12-04 18:05:39   cwd /mnt/r/code/570/eval/batched
+  # command: export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=8; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; nice python3 gendp_workloads_batched.py bsw | tee gendp_bsw_batched.md
+  
+  worktree 9d93b54
+  GenDP's BSW (2048 pairs) on the batched design (GMT_ROOT /mnt/r/code/570/wt_batched), N_CTX = 1, L2 latency 200. 128 groups of at most 8 tasks. Every result checked against GenDP's golden output. Groups with a wrong result or failure: 0
+  
+  | design | mode | PEs | cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|
+  | GenDP (its simulator) | one 4-PE array | 4 | 2932313 | 0.062x |
+  | GenDP (its simulator) | chip: perfect split over 16 arrays | 64 | 183270 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split) | 64 | 2033360 | 0.090x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined) | 64 | 3963680 | 0.046x |
+
+===== RUN 0156: GenDP's phmm workload (same pairs/tasks as section 9) on batched design rtl/batched 9d93b54, 1 context/slice: 4x16 split vs 1x64 joined vs GenDP chip, golden-checked =====
+start:    2026-12-04 18:12:33
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/batched
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=8; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; nice python3 gendp_workloads_batched.py phmm | tee gendp_phmm_batched.md
+versions: GenDP 6aab293 | GenDP-MT 00df571 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0156_GenDP_s_phmm_workload_same_pairs_tasks_a.log
+----- END RUN 0156: GenDP's phmm workload (same pairs/tasks as section 9) on batched design rtl/batched 9d93b54, 1 context/slice: 4x16 split vs 1x64 joined vs GenDP chip, golden-checked
+end:      2026-12-04 18:30:50  (1097 s)  [RUN 0156]
+exit:     0  [RUN 0156]
+--- last 15 lines of output (RUN 0156) ---
+  # RUN 0156: GenDP's phmm workload (same pairs/tasks as section 9) on batched design rtl/batched 9d93b54, 1 context/slice: 4x16 split vs 1x64 joined vs GenDP chip, golden-checked
+  # start 2026-12-04 18:12:33   cwd /mnt/r/code/570/eval/batched
+  # command: export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=8; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; nice python3 gendp_workloads_batched.py phmm | tee gendp_phmm_batched.md
+  
+  worktree 9d93b54
+  GenDP's PairHMM (1024 pairs) on the batched design (GMT_ROOT /mnt/r/code/570/wt_batched), N_CTX = 1, L2 latency 200. 128 groups of at most 8 tasks. Every result checked against GenDP's golden output. Groups with a wrong result or failure: 0
+  
+  | design | mode | PEs | cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|
+  | GenDP (its simulator) | one 4-PE array | 4 | 24827172 | 0.062x |
+  | GenDP (its simulator) | chip: perfect split over 16 arrays | 64 | 1551698 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split) | 64 | 6233850 | 0.249x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined) | 64 | 10040870 | 0.155x |
+
+===== RUN 0163: Matched method: GenDP's bsw workload on batched design (rtl/batched 9d93b54), 4x16 split and 1x64 joined, 1 context/array, L2 latency 200, per-task run counters (setup excluded), chip = sum/arrays as GenDP's one array/16; golden-checked =====
+start:    2026-12-05 21:43:31
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/batched
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; nice python3 gendp_workloads_batched.py bsw | tee gendp_bsw_matched_lat200.md
+versions: GenDP 6aab293 | GenDP-MT ac46053 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0163_Matched_method_GenDP_s_bsw_workload_on_b.log
+----- END RUN 0163: Matched method: GenDP's bsw workload on batched design (rtl/batched 9d93b54), 4x16 split and 1x64 joined, 1 context/array, L2 latency 200, per-task run counters (setup excluded), chip = sum/arrays as GenDP's one array/16; golden-checked
+end:      2026-12-05 21:47:14  (223 s)  [RUN 0163]
+exit:     0  [RUN 0163]
+--- last 15 lines of output (RUN 0163) ---
+  
+  | design | mode | PEs | cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|
+  | GenDP (its simulator) | one 4-PE array | 4 | 2932313 | 0.062x |
+  | GenDP (its simulator) | chip: perfect split over 16 arrays | 64 | 183270 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split) | 64 | 2033360 | 0.090x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined) | 64 | 3963680 | 0.046x |
+  
+  Matched method: per-task run counters (setup excluded), chip = sum / number of arrays, as GenDP's chip = one array / 16.
+  
+  | design | mode | arrays | sum of task run counters | chip cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|---|
+  | GenDP (its simulator) | 16 x 4 | 16 | 2932313 | 183270 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split) | 4 | 5650372 | 1412593 | 0.130x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined) | 1 | 3455588 | 3455588 | 0.053x |
+
+===== RUN 0164: Matched method: GenDP's phmm workload on batched design (rtl/batched 9d93b54), 4x16 split and 1x64 joined, 1 context/array, L2 latency 200, per-task run counters (setup excluded), chip = sum/arrays as GenDP's one array/16; golden-checked =====
+start:    2026-12-05 21:47:14
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/batched
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; nice python3 gendp_workloads_batched.py phmm | tee gendp_phmm_matched_lat200.md
+versions: GenDP 6aab293 | GenDP-MT ac46053 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0164_Matched_method_GenDP_s_phmm_workload_on.log
+===== RUN 0166: Matched method: GenDP's poa workload on batched design (rtl/batched 9d93b54), 4x16 split and 1x64 joined, 1 context/array, L2 latency 200, per-task run counters (setup excluded), chip = sum/arrays as GenDP's one array/16; golden-checked =====
+start:    2026-12-05 21:58:32
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/batched
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; nice python3 gendp_workloads_batched.py poa | tee gendp_poa_matched_lat200.md
+versions: GenDP 6aab293 | GenDP-MT ac46053 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0166_Matched_method_GenDP_s_poa_workload_on_b.log
+----- END RUN 0166: Matched method: GenDP's poa workload on batched design (rtl/batched 9d93b54), 4x16 split and 1x64 joined, 1 context/array, L2 latency 200, per-task run counters (setup excluded), chip = sum/arrays as GenDP's one array/16; golden-checked
+end:      2026-12-05 22:18:40  (1208 s)  [RUN 0166]
+exit:     0  [RUN 0166]
+--- last 15 lines of output (RUN 0166) ---
+  Matched method: per-task run counters (setup excluded), chip = sum / number of arrays, as GenDP's chip = one array / 16.
+  
+  | design | mode | arrays | sum of task run counters | chip cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|---|
+  | GenDP (its simulator) | 16 x 4 | 16 | 82357164 | 5147323 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split) | 4 | 38183111 | 9545778 | 0.539x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined) | 1 | 9923249 | 9923249 | 0.519x |
+  
+  POA if only these 4 dependent tasks exist: chip time = the longest task (each task's alignments in order, one array each).
+  
+  | design | mode | chip cycles (longest task) | vs GenDP (higher = faster) |
+  |---|---|---|---|
+  | GenDP (its simulator) | 4 of 16 arrays | 22296008 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split), one task per array | 10223846 | 2.181x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined), all tasks on one array, in sequence | 9923249 | 2.247x |
+
+===== RUN 0167: Matched method: GenDP's bsw workload on batched design built with 8 slices of 8 PEs (-DGMT_N_SLICE=8), split only, L2 latency 200, per-task run counters; golden-checked =====
+start:    2026-12-05 22:18:40
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/batched
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; export GMT_VAR=s8 GMT_DEFS=-DGMT_N_SLICE=8 GMT_SL=8 GMT_MODES=split; nice python3 gendp_workloads_batched.py bsw | tee gendp_bsw_matched_8x8_lat200.md
+versions: GenDP 6aab293 | GenDP-MT 92894d0 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0167_Matched_method_GenDP_s_bsw_workload_on_b.log
+----- END RUN 0167: Matched method: GenDP's bsw workload on batched design built with 8 slices of 8 PEs (-DGMT_N_SLICE=8), split only, L2 latency 200, per-task run counters; golden-checked
+end:      2026-12-05 22:20:15  (95 s)  [RUN 0167]
+exit:     0  [RUN 0167]
+--- last 15 lines of output (RUN 0167) ---
+  worktree 9d93b54
+  GenDP's BSW (2048 pairs) on the batched design (GMT_ROOT /mnt/r/code/570/wt_batched), N_CTX = 1, L2 latency 200. 128 groups of at most 8 tasks. Every result checked against GenDP's golden output. Groups with a wrong result or failure: 0
+  
+  | design | mode | PEs | cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|
+  | GenDP (its simulator) | one 4-PE array | 4 | 2932313 | 0.062x |
+  | GenDP (its simulator) | chip: perfect split over 16 arrays | 64 | 183270 | 1.000x |
+  | GenDP-MT batched (RTL) | 8 x 8 slices (split) | 64 | 2184980 | 0.084x |
+  
+  Matched method: per-task run counters (setup excluded), chip = sum / number of arrays, as GenDP's chip = one array / 16.
+  
+  | design | mode | arrays | sum of task run counters | chip cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|---|
+  | GenDP (its simulator) | 16 x 4 | 16 | 2932313 | 183270 | 1.000x |
+  | GenDP-MT batched (RTL) | 8 x 8 slices (split) | 8 | 9131912 | 1141489 | 0.161x |
+
+===== RUN 0168: Matched method: GenDP's phmm workload on batched design built with 8 slices of 8 PEs (-DGMT_N_SLICE=8), split only, L2 latency 200, per-task run counters; golden-checked =====
+start:    2026-12-05 22:20:15
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/batched
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; export GMT_VAR=s8 GMT_DEFS=-DGMT_N_SLICE=8 GMT_SL=8 GMT_MODES=split; nice python3 gendp_workloads_batched.py phmm | tee gendp_phmm_matched_8x8_lat200.md
+versions: GenDP 6aab293 | GenDP-MT 92894d0 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0168_Matched_method_GenDP_s_phmm_workload_on.log
+----- END RUN 0168: Matched method: GenDP's phmm workload on batched design built with 8 slices of 8 PEs (-DGMT_N_SLICE=8), split only, L2 latency 200, per-task run counters; golden-checked
+end:      2026-12-05 22:24:37  (262 s)  [RUN 0168]
+exit:     0  [RUN 0168]
+--- last 15 lines of output (RUN 0168) ---
+  worktree 9d93b54
+  GenDP's PairHMM (1024 pairs) on the batched design (GMT_ROOT /mnt/r/code/570/wt_batched), N_CTX = 1, L2 latency 200. 128 groups of at most 8 tasks. Every result checked against GenDP's golden output. Groups with a wrong result or failure: 0
+  
+  | design | mode | PEs | cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|
+  | GenDP (its simulator) | one 4-PE array | 4 | 24827172 | 0.062x |
+  | GenDP (its simulator) | chip: perfect split over 16 arrays | 64 | 1551698 | 1.000x |
+  | GenDP-MT batched (RTL) | 8 x 8 slices (split) | 64 | 6336050 | 0.245x |
+  
+  Matched method: per-task run counters (setup excluded), chip = sum / number of arrays, as GenDP's chip = one array / 16.
+  
+  | design | mode | arrays | sum of task run counters | chip cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|---|
+  | GenDP (its simulator) | 16 x 4 | 16 | 24827172 | 1551698 | 1.000x |
+  | GenDP-MT batched (RTL) | 8 x 8 slices (split) | 8 | 39421055 | 4927632 | 0.315x |
+
+===== RUN 0169: Matched method, ideal memory (L2 latency 1, closest to GenDP's simulator which has no memory latency): GenDP's bsw workload on batched design, 4x16 split and 1x64 joined, 1 context/array, per-task run counters; golden-checked =====
+start:    2026-12-05 22:24:37
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/batched
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; export GMT_LAT=1; nice python3 gendp_workloads_batched.py bsw | tee gendp_bsw_matched_lat1.md
+versions: GenDP 6aab293 | GenDP-MT fb22677 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0169_Matched_method_ideal_memory_L2_latency_1.log
+----- END RUN 0165: Download GenDP dataset archive (genomicsbench.eecs.umich.edu, with the InCommon intermediate added to a CA bundle) and extract only the Chain input c_elegans_40x.10k.in into GenDP/gendp-datasets; archive deleted after
+end:      2026-12-05 22:27:10  (2191 s)  [RUN 0165]
+exit:     0  [RUN 0165]
+--- last 15 lines of output (RUN 0165) ---
+  # RUN 0165: Download GenDP dataset archive (genomicsbench.eecs.umich.edu, with the InCommon intermediate added to a CA bundle) and extract only the Chain input c_elegans_40x.10k.in into GenDP/gendp-datasets; archive deleted after
+  # start 2026-12-05 21:50:39   cwd /mnt/r/code/570/downloads
+  # command: echo | openssl s_client -connect genomicsbench.eecs.umich.edu:443 -servername genomicsbench.eecs.umich.edu 2>/dev/null | openssl x509 > leaf.pem && AIA=$(openssl x509 -in leaf.pem -noout -text | grep -o "CA Issuers - URI:[^ ]*" | sed "s/CA Issuers - URI://") && curl -sS "$AIA" | openssl x509 -inform der > inter.pem && cat /etc/ssl/certs/ca-certificates.crt inter.pem > bundle.pem && nice curl -sS --cacert bundle.pem -o gendp-datasets.tar.gz https://genomicsbench.eecs.umich.edu/gendp-datasets.tar.gz && ls -la gendp-datasets.tar.gz && tar -tzf gendp-datasets.tar.gz | grep -i -E "chain|elegans" ; nice ionice -c3 tar -xzf gendp-datasets.tar.gz --no-same-owner -C /mnt/r/code/570/GenDP gendp-datasets/c_elegans_40x.10k.in && ls -la /mnt/r/code/570/GenDP/gendp-datasets/c_elegans_40x.10k.in && md5sum /mnt/r/code/570/GenDP/gendp-datasets/c_elegans_40x.10k.in && rm -f gendp-datasets.tar.gz leaf.pem inter.pem bundle.pem
+  
+  -rwxrwxrwx 1 carlknox carlknox 7281891633 Dec  5 22:06 gendp-datasets.tar.gz
+  gendp-datasets/chain_in-10k.txt
+  gendp-datasets/c_elegans_40x.10k.in
+  -rwxrwxrwx 1 carlknox carlknox 11657317850 Mar 16  2023 /mnt/r/code/570/GenDP/gendp-datasets/c_elegans_40x.10k.in
+  afcd3bc7541c04f8cd3c63d0baa07b59  /mnt/r/code/570/GenDP/gendp-datasets/c_elegans_40x.10k.in
+
+----- END RUN 0169: Matched method, ideal memory (L2 latency 1, closest to GenDP's simulator which has no memory latency): GenDP's bsw workload on batched design, 4x16 split and 1x64 joined, 1 context/array, per-task run counters; golden-checked
+end:      2026-12-05 22:27:36  (179 s)  [RUN 0169]
+exit:     0  [RUN 0169]
+--- last 15 lines of output (RUN 0169) ---
+  
+  | design | mode | PEs | cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|
+  | GenDP (its simulator) | one 4-PE array | 4 | 2932313 | 0.062x |
+  | GenDP (its simulator) | chip: perfect split over 16 arrays | 64 | 183270 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split) | 64 | 1360380 | 0.135x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined) | 64 | 3202780 | 0.057x |
+  
+  Matched method: per-task run counters (setup excluded), chip = sum / number of arrays, as GenDP's chip = one array / 16.
+  
+  | design | mode | arrays | sum of task run counters | chip cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|---|
+  | GenDP (its simulator) | 16 x 4 | 16 | 2932313 | 183270 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split) | 4 | 4245180 | 1061295 | 0.173x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined) | 1 | 3103250 | 3103250 | 0.059x |
+
+===== RUN 0170: Matched method, ideal memory (L2 latency 1, closest to GenDP's simulator which has no memory latency): GenDP's phmm workload on batched design, 4x16 split and 1x64 joined, 1 context/array, per-task run counters; golden-checked =====
+start:    2026-12-05 22:27:36
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/batched
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24; echo "worktree $(git -C $GMT_ROOT rev-parse --short HEAD)"; export GMT_LAT=1; nice python3 gendp_workloads_batched.py phmm | tee gendp_phmm_matched_lat1.md
+versions: GenDP 6aab293 | GenDP-MT fb22677 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0170_Matched_method_ideal_memory_L2_latency_1.log
+----- END RUN 0170: Matched method, ideal memory (L2 latency 1, closest to GenDP's simulator which has no memory latency): GenDP's phmm workload on batched design, 4x16 split and 1x64 joined, 1 context/array, per-task run counters; golden-checked
+end:      2026-12-05 22:36:24  (528 s)  [RUN 0170]
+exit:     0  [RUN 0170]
+--- last 15 lines of output (RUN 0170) ---
+  
+  | design | mode | PEs | cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|
+  | GenDP (its simulator) | one 4-PE array | 4 | 24827172 | 0.062x |
+  | GenDP (its simulator) | chip: perfect split over 16 arrays | 64 | 1551698 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split) | 64 | 5198340 | 0.298x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined) | 64 | 9157260 | 0.169x |
+  
+  Matched method: per-task run counters (setup excluded), chip = sum / number of arrays, as GenDP's chip = one array / 16.
+  
+  | design | mode | arrays | sum of task run counters | chip cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|---|
+  | GenDP (its simulator) | 16 x 4 | 16 | 24827172 | 1551698 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split) | 4 | 19381160 | 4845290 | 0.320x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined) | 1 | 9050328 | 9050328 | 0.171x |
+
+===== RUN 0176: GenDP's own Chain on its dataset cut to the first 20 reads x first 500 anchors each (10,000 anchors): golden (chain_dp_accelerator -s 4) + GenDP simulator (64-PE setting) cycles + its correctness check =====
+start:    2026-12-05 23:48:58
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/chain
+command:  nice bash gendp_chain.sh first20x500 20
+versions: GenDP 6aab293 | GenDP-MT 106f9c8 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0176_GenDP_s_own_Chain_on_its_dataset_cut_to.log
+----- END RUN 0176: GenDP's own Chain on its dataset cut to the first 20 reads x first 500 anchors each (10,000 anchors): golden (chain_dp_accelerator -s 4) + GenDP simulator (64-PE setting) cycles + its correctness check
+end:      2026-12-05 23:49:01  (3 s)  [RUN 0176]
+exit:     0  [RUN 0176]
+--- last 15 lines of output (RUN 0176) ---
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+  32000	8305
+
+===== RUN 0177: GenDP's Chain workload (first 20 reads x 500 anchors) on GenDP-MT (rtl/batched 9d93b54, 1 context, one array of 4/16/64 PEs) with a kernel computing GenDP's Chain exactly, every score checked vs GenDP golden, L2 latency 200 =====
+start:    2026-12-05 23:49:37
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/baseline_on_mt
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24 GMT_CHAIN_TAG=first20x500; nice python3 chain_gendp_kernel.py | tee chain_gendp_kernel.md
+versions: GenDP 6aab293 | GenDP-MT 106f9c8 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0177_GenDP_s_Chain_workload_first_20_reads_x.log
+----- END RUN 0177: GenDP's Chain workload (first 20 reads x 500 anchors) on GenDP-MT (rtl/batched 9d93b54, 1 context, one array of 4/16/64 PEs) with a kernel computing GenDP's Chain exactly, every score checked vs GenDP golden, L2 latency 200
+end:      2026-12-05 23:53:29  (232 s)  [RUN 0177]
+exit:     0  [RUN 0177]
+--- last 15 lines of output (RUN 0177) ---
+  # RUN 0177: GenDP's Chain workload (first 20 reads x 500 anchors) on GenDP-MT (rtl/batched 9d93b54, 1 context, one array of 4/16/64 PEs) with a kernel computing GenDP's Chain exactly, every score checked vs GenDP golden, L2 latency 200
+  # start 2026-12-05 23:49:37   cwd /mnt/r/code/570/eval/baseline_on_mt
+  # command: export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24 GMT_CHAIN_TAG=first20x500; nice python3 chain_gendp_kernel.py | tee chain_gendp_kernel.md
+  
+  First 20 reads of GenDP's Chain data (10000 anchors), GenDP-MT (/mnt/r/code/570/wt_batched, 1 context) running a kernel that computes GenDP's Chain; every anchor's score checked against GenDP's golden output. L2 latency 200. Reads with a wrong result or failure: 0
+  
+  | design | PEs | reads | cells | cycles (one array, reads in sequence) | cells/cycle/PE | cycles/anchor |
+  |---|---|---|---|---|---|---|
+  | GenDP (its simulator) | 64 (one array) | 20 | 640000 | 166100 | 0.060 | 16.6 |
+  | GenDP-MT (RTL, GenDP's Chain) | 4 | 20 | 640000 | 6919460 | 0.023 | 691.9 |
+  | GenDP-MT (RTL, GenDP's Chain) | 16 | 20 | 640000 | 3487580 | 0.011 | 348.8 |
+  | GenDP-MT (RTL, GenDP's Chain) | 64 | 20 | 640000 | 4888540 | 0.002 | 488.9 |
+  
+  GenDP runs Chain on its whole 64-PE array, one read at a time, so its chip time is 166100 cycles.
+
+===== RUN 0178: Matched method: GenDP's chain workload (first 20 reads x 500 anchors) on batched design (rtl/batched 9d93b54), 4x16 split and 1x64 joined, 1 context/array, L2 latency 200, per-task run counters; golden-checked =====
+start:    2026-12-05 23:53:29
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/batched
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24 GMT_CHAIN_TAG=first20x500; nice python3 gendp_workloads_batched.py chain | tee gendp_chain_matched_lat200.md
+versions: GenDP 6aab293 | GenDP-MT 106f9c8 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0178_Matched_method_GenDP_s_chain_workload_fi.log
+----- END RUN 0178: Matched method: GenDP's chain workload (first 20 reads x 500 anchors) on batched design (rtl/batched 9d93b54), 4x16 split and 1x64 joined, 1 context/array, L2 latency 200, per-task run counters; golden-checked
+end:      2026-12-06 00:09:37  (968 s)  [RUN 0178]
+exit:     0  [RUN 0178]
+--- last 15 lines of output (RUN 0178) ---
+  
+  | design | mode | PEs | cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|
+  | GenDP (its simulator) | one 4-PE array | 4 | 166100 | 1.000x |
+  | GenDP (its simulator) | chip: one 64-PE array (GenDP runs Chain on all 64 PEs) | 64 | 166100 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split) | 64 | 904540 | 0.184x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined) | 64 | 4899230 | 0.034x |
+  
+  Matched method: per-task run counters (setup excluded), chip = sum / number of arrays, as GenDP's chip = one array / 16.
+  
+  | design | mode | arrays | sum of task run counters | chip cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|---|
+  | GenDP (its simulator) | 1 x 64 | 1 | 166100 | 166100 | 1.000x |
+  | GenDP-MT batched (RTL) | 4 x 16 slices (split) | 4 | 3557580 | 889395 | 0.187x |
+  | GenDP-MT batched (RTL) | 1 x 64 (joined) | 1 | 4888796 | 4888796 | 0.034x |
+
+===== RUN 0179: Matched method: GenDP's chain workload (first 20 reads x 500 anchors) on batched design built with 8 slices of 8 PEs (-DGMT_N_SLICE=8), split only, L2 latency 200; golden-checked =====
+start:    2026-12-06 00:09:37
+host:     DEXTOP | AMD Ryzen 9 5900XT 16-Core Processor | 32 threads
+cwd:      /mnt/r/code/570/eval/batched
+command:  export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24 GMT_CHAIN_TAG=first20x500; export GMT_VAR=s8 GMT_DEFS=-DGMT_N_SLICE=8 GMT_SL=8 GMT_MODES=split; nice python3 gendp_workloads_batched.py chain | tee gendp_chain_matched_8x8_lat200.md
+versions: GenDP 6aab293 | GenDP-MT 106f9c8 | gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 | Python 3.14.4 | Verilator 5.032
+output:   /mnt/r/code/570/eval/logs/0179_Matched_method_GenDP_s_chain_workload_fi.log
+----- END RUN 0179: Matched method: GenDP's chain workload (first 20 reads x 500 anchors) on batched design built with 8 slices of 8 PEs (-DGMT_N_SLICE=8), split only, L2 latency 200; golden-checked
+end:      2026-12-06 00:11:54  (137 s)  [RUN 0179]
+exit:     0  [RUN 0179]
+--- last 15 lines of output (RUN 0179) ---
+  
+  GenDP's Chain (20 reads, 10000 anchors (first20x500)) on the batched design (GMT_ROOT /mnt/r/code/570/wt_batched), N_CTX = 1, L2 latency 200. 3 groups of at most 8 tasks. Every result checked against GenDP's golden output. Groups with a wrong result or failure: 0
+  
+  | design | mode | PEs | cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|
+  | GenDP (its simulator) | one 4-PE array | 4 | 166100 | 1.000x |
+  | GenDP (its simulator) | chip: one 64-PE array (GenDP runs Chain on all 64 PEs) | 64 | 166100 | 1.000x |
+  | GenDP-MT batched (RTL) | 8 x 8 slices (split) | 64 | 747670 | 0.222x |
+  
+  Matched method: per-task run counters (setup excluded), chip = sum / number of arrays, as GenDP's chip = one array / 16.
+  
+  | design | mode | arrays | sum of task run counters | chip cycles | vs GenDP chip (higher = faster) |
+  |---|---|---|---|---|---|
+  | GenDP (its simulator) | 1 x 64 | 1 | 166100 | 166100 | 1.000x |
+  | GenDP-MT batched (RTL) | 8 x 8 slices (split) | 8 | 4918054 | 614757 | 0.270x |
+

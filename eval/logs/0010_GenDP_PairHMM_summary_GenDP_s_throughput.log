@@ -1,0 +1,7 @@
+# RUN 0010: GenDP PairHMM: summary (GenDP's throughput formula + cell/cycle sums)
+# start 2026-11-12 13:12:04   cwd /mnt/r/code/570/GenDP/gendp
+# command: cd /mnt/r/code/570/eval/gendp_baseline && python3 /mnt/r/code/570/GenDP/gendp/scripts/phmm_throughput.py phmm_100000_sim_result.txt phmm_100000_correctness.txt | tee phmm_100000_summary.txt && awk '/^cells/{c+=$2; y+=$4; n++} END{printf "pairs %d  cells %d  cycles %d  cells/cycle (one 4-PE array) %.3f  cells/cycle/PE %.3f\n", n, c, y, c/y, c/y/4}' phmm_100000_sim_result.txt | tee -a phmm_100000_summary.txt
+
+PairHMM Simulation results verified.
+PairHMM Throughput: 17361.598 MCUPS/mm2
+pairs 100001  cells 853296016  cycles 2326273674  cells/cycle (one 4-PE array) 0.367  cells/cycle/PE 0.092

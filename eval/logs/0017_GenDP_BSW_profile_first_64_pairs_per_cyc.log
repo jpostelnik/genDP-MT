@@ -1,0 +1,6 @@
+# RUN 0017: GenDP BSW profile: first 64 pairs, per-cycle trace
+# start 2026-11-18 16:46:04   cwd /mnt/r/code/570/GenDP/gendp
+# command: /mnt/r/code/570/eval/gendp_profile/sim_profile -k 1 -i /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt -o /mnt/r/code/570/eval/gendp_profile/bsw64_out.txt -s -n 64 > /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt; ls -la /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt
+
+read input /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt
+-rwxrwxrwx 1 carlknox carlknox 42015287 Nov 18 16:47 /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt

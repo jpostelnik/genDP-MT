@@ -1,0 +1,64 @@
+# RUN 0127: GenDP Nussinov microbenchmarks (one PE), all four variants, K = 8..252, seeds 1-3, negative controls (redo of RUN 0125)
+# start 2026-12-01 19:19:10   cwd /mnt/r/code/570/eval/nussinov
+# command: cd /mnt/r/code/570/eval/nussinov && export ASAN_OPTIONS=detect_leaks=0; for b in gendp_microbench gendp_microbench_simd gendp_microbench_2row gendp_microbench_2row_simd; do echo "== $b"; for k in 8 64 128 252; do for s in 1 2 3; do ./$b $k $s | head -1; done; done; echo "-- negative control:"; ./$b 64 1 conflict | head -1; done
+
+== gendp_microbench
+K=8 words  total_cycles=41  acc=1986 want=1986 OK  forwarded_in_order=8/8
+K=8 words  total_cycles=41  acc=1996 want=1996 OK  forwarded_in_order=8/8
+K=8 words  total_cycles=41  acc=1731 want=1731 OK  forwarded_in_order=8/8
+K=64 words  total_cycles=153  acc=2253 want=2253 OK  forwarded_in_order=64/64
+K=64 words  total_cycles=153  acc=2225 want=2225 OK  forwarded_in_order=64/64
+K=64 words  total_cycles=153  acc=2401 want=2401 OK  forwarded_in_order=64/64
+K=128 words  total_cycles=281  acc=2746 want=2746 OK  forwarded_in_order=128/128
+K=128 words  total_cycles=281  acc=2692 want=2692 OK  forwarded_in_order=128/128
+K=128 words  total_cycles=281  acc=2769 want=2769 OK  forwarded_in_order=128/128
+K=252 words  total_cycles=529  acc=3678 want=3678 OK  forwarded_in_order=252/252
+K=252 words  total_cycles=529  acc=3614 want=3614 OK  forwarded_in_order=252/252
+K=252 words  total_cycles=529  acc=3698 want=3698 OK  forwarded_in_order=252/252
+-- negative control:
+PE[0] PC[5 5] dest position confliction.
+== gendp_microbench_simd
+K=8 words  total_cycles=41  lanes acc=[65 69 98 63] want=[65 69 98 63] OK  forwarded_in_order=8/8  add-max done=32
+K=8 words  total_cycles=41  lanes acc=[62 76 101 63] want=[62 76 101 63] OK  forwarded_in_order=8/8  add-max done=32
+K=8 words  total_cycles=41  lanes acc=[60 95 98 63] want=[60 95 98 63] OK  forwarded_in_order=8/8  add-max done=32
+K=64 words  total_cycles=153  lanes acc=[97 71 89 63] want=[97 71 89 63] OK  forwarded_in_order=64/64  add-max done=256
+K=64 words  total_cycles=153  lanes acc=[107 79 75 63] want=[107 79 75 63] OK  forwarded_in_order=64/64  add-max done=256
+K=64 words  total_cycles=153  lanes acc=[102 82 75 63] want=[102 82 75 63] OK  forwarded_in_order=64/64  add-max done=256
+K=128 words  total_cycles=281  lanes acc=[97 71 88 63] want=[97 71 88 63] OK  forwarded_in_order=128/128  add-max done=512
+K=128 words  total_cycles=281  lanes acc=[100 91 75 64] want=[100 91 75 64] OK  forwarded_in_order=128/128  add-max done=512
+K=128 words  total_cycles=281  lanes acc=[100 77 77 63] want=[100 77 77 63] OK  forwarded_in_order=128/128  add-max done=512
+K=252 words  total_cycles=529  lanes acc=[97 87 98 66] want=[97 87 98 66] OK  forwarded_in_order=252/252  add-max done=1008
+K=252 words  total_cycles=529  lanes acc=[116 77 101 64] want=[116 77 101 64] OK  forwarded_in_order=252/252  add-max done=1008
+K=252 words  total_cycles=529  lanes acc=[100 100 78 64] want=[100 100 78 64] OK  forwarded_in_order=252/252  add-max done=1008
+-- negative control:
+PE[0] PC[5 5] dest position confliction.
+== gendp_microbench_2row
+K=8 words  total_cycles=61  accA=51023 want=51023  accB=41029 want=41029 OK  forwarded_in_order=8/8  add-max done=16
+K=8 words  total_cycles=61  accA=51022 want=51022  accB=41043 want=41043 OK  forwarded_in_order=8/8  add-max done=16
+K=8 words  total_cycles=61  accA=51001 want=51001  accB=41014 want=41014 OK  forwarded_in_order=8/8  add-max done=16
+K=64 words  total_cycles=229  accA=51052 want=51052  accB=41273 want=41273 OK  forwarded_in_order=64/64  add-max done=128
+K=64 words  total_cycles=229  accA=51226 want=51226  accB=41387 want=41387 OK  forwarded_in_order=64/64  add-max done=128
+K=64 words  total_cycles=229  accA=51186 want=51186  accB=41350 want=41350 OK  forwarded_in_order=64/64  add-max done=128
+K=128 words  total_cycles=421  accA=51865 want=51865  accB=41476 want=41476 OK  forwarded_in_order=128/128  add-max done=256
+K=128 words  total_cycles=421  accA=51112 want=51112  accB=41032 want=41032 OK  forwarded_in_order=128/128  add-max done=256
+K=128 words  total_cycles=421  accA=51659 want=51659  accB=41149 want=41149 OK  forwarded_in_order=128/128  add-max done=256
+K=252 words  total_cycles=793  accA=52596 want=52596  accB=41119 want=41119 OK  forwarded_in_order=252/252  add-max done=504
+K=252 words  total_cycles=793  accA=51203 want=51203  accB=42345 want=42345 OK  forwarded_in_order=252/252  add-max done=504
+K=252 words  total_cycles=793  accA=51857 want=51857  accB=41567 want=41567 OK  forwarded_in_order=252/252  add-max done=504
+-- negative control:
+PE[0] PC[4 4] dest position confliction.
+== gendp_microbench_2row_simd
+K=8 words  total_cycles=61  A=[87 106 83 83] want [87 106 83 83]  B=[75 101 74 73] want [75 101 74 73] OK  forwarded_in_order=8/8  add-max done=64
+K=8 words  total_cycles=61  A=[86 106 120 83] want [86 106 120 83]  B=[75 96 110 73] want [75 96 110 73] OK  forwarded_in_order=8/8  add-max done=64
+K=8 words  total_cycles=61  A=[87 92 100 83] want [87 92 100 83]  B=[70 103 81 73] want [70 103 81 73] OK  forwarded_in_order=8/8  add-max done=64
+K=64 words  total_cycles=229  A=[118 95 87 83] want [118 95 87 83]  B=[81 85 74 73] want [81 85 74 73] OK  forwarded_in_order=64/64  add-max done=512
+K=64 words  total_cycles=229  A=[99 116 112 84] want [99 116 112 84]  B=[107 89 77 73] want [107 89 77 73] OK  forwarded_in_order=64/64  add-max done=512
+K=64 words  total_cycles=229  A=[110 115 100 84] want [110 115 100 84]  B=[72 77 110 74] want [72 77 110 74] OK  forwarded_in_order=64/64  add-max done=512
+K=128 words  total_cycles=421  A=[101 90 87 83] want [101 90 87 83]  B=[90 76 83 74] want [90 76 83 74] OK  forwarded_in_order=128/128  add-max done=1024
+K=128 words  total_cycles=421  A=[113 89 104 83] want [113 89 104 83]  B=[90 75 80 73] want [90 75 80 73] OK  forwarded_in_order=128/128  add-max done=1024
+K=128 words  total_cycles=421  A=[91 101 88 83] want [91 101 88 83]  B=[84 96 107 74] want [84 96 107 74] OK  forwarded_in_order=128/128  add-max done=1024
+K=252 words  total_cycles=793  A=[88 105 114 85] want [88 105 114 85]  B=[76 89 76 73] want [76 89 76 73] OK  forwarded_in_order=252/252  add-max done=2016
+K=252 words  total_cycles=793  A=[114 118 82 89] want [114 118 82 89]  B=[90 92 107 77] want [90 92 107 77] OK  forwarded_in_order=252/252  add-max done=2016
+K=252 words  total_cycles=793  A=[94 95 103 87] want [94 95 103 87]  B=[94 87 101 77] want [94 87 101 77] OK  forwarded_in_order=252/252  add-max done=2016
+-- negative control:
+PE[0] PC[4 4] dest position confliction.

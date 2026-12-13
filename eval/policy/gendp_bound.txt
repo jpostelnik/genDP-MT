@@ -1,0 +1,5 @@
+# fmt  S  D | GenDP 4-PE array lower bound (packed..separate) | fits GenDP? | GenDP-MT 4 PEs | GenDP-MT 16 PEs | ratio (4 PEs)
+I32 512 4 | 3072..5120 | yes | 2101 | 1401 | 1.5-2.4x
+F16 256 4 | 1536..2560 | only as 32-bit (no F16) | 765 | 437 | 2.0-3.3x
+F16 1024 4 | 6144..10240 | NO: V (S words) > 512-word scratchpad | 2877 | 1583 | -
+F16 1024 8 | 10240..18432 | NO: V (S words) > 512-word scratchpad | 3901 | 1850 | -

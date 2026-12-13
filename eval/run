@@ -1,0 +1,46 @@
+#!/bin/bash
+# Run one command and log it. Usage (from any directory):
+#   eval/run "<short description>" '<command string>'
+# Appends a block to eval/runs.log (plain text) and saves the run's full stdout+stderr to
+# eval/logs/NNNN_<slug>.log. Nothing in either file is written by hand.
+set -u
+EVAL=/mnt/r/code/570/eval
+LOG=$EVAL/runs.log
+mkdir -p "$EVAL/logs"
+desc=$1; cmd=$2
+exec 9>"$EVAL/.run.lock"; flock 9   # number + header atomically, so overlapping runs get distinct numbers
+n=$(( $(grep -c '^===== RUN ' "$LOG" 2>/dev/null || echo 0) + 1 ))
+id=$(printf '%04d' "$n")
+slug=$(echo "$desc" | tr -c 'A-Za-z0-9' '_' | tr -s '_' | cut -c1-40 | sed 's/_$//')
+out="$EVAL/logs/${id}_${slug}.log"
+ver() { git -C "$1" rev-parse --short HEAD 2>/dev/null || echo "n/a"; }
+start=$(date '+%F %T'); t0=$(date +%s)
+{
+  echo "===== RUN $id: $desc ====="
+  echo "start:    $start"
+  echo "host:     $(hostname) | $(grep -m1 'model name' /proc/cpuinfo | cut -d: -f2 | sed 's/^ //') | $(nproc) threads"
+  echo "cwd:      $(pwd)"
+  echo "command:  $cmd"
+  echo "versions: GenDP $(ver /mnt/r/code/570/GenDP) | GenDP-MT $(ver /mnt/r/code/570/570_gendb_addition) | $(gcc --version | head -1) | $(python3 --version 2>&1) | $(verilator --version 2>/dev/null | cut -d' ' -f1-2)"
+  echo "output:   $out"
+} >> "$LOG"
+{
+  echo "# RUN $id: $desc"
+  echo "# start $start   cwd $(pwd)"
+  echo "# command: $cmd"
+  echo
+} > "$out"
+flock -u 9
+bash -o pipefail -c "$cmd" >> "$out" 2>&1   # pipefail: a failure anywhere in a pipeline (e.g. before | tee) counts
+rc=$?
+t1=$(date +%s)
+{
+  echo "----- END RUN $id: $desc"
+  echo "end:      $(date '+%F %T')  ($((t1 - t0)) s)  [RUN $id]"
+  echo "exit:     $rc  [RUN $id]"
+  echo "--- last 15 lines of output (RUN $id) ---"
+  tail -n 15 "$out" | sed 's/^/  /'
+  echo
+} >> "$LOG"
+echo "RUN $id exit $rc ($((t1 - t0)) s): $desc -> $out"
+exit $rc

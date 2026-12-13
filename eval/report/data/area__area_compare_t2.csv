@@ -1,0 +1,3 @@
+design,cycles for all pairs,"area (mm2, 22 nm)",pairs per 1000 cycles per mm2
+"GenDP, 64 PEs (16 arrays)",183270,3.33,3.36
+"GenDP-MT, 64 PEs (one array)",3232007,5.88,0.108

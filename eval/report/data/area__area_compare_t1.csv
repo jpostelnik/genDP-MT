@@ -1,0 +1,7 @@
+design,PEs,process,area (mm2),how,per PE (mm2)
+GenDP,64 int + 4 FP,28 nm,5.39,paper Table 7,0.079
+GenDP,64 int + 4 FP,22 nm (ideal scaling),3.33,5.39 x 0.617,0.049
+GenDP-MT,16,22 nm,15.39 (11.46 cells),"synthesized, memories as flops",0.716 (cells)
+GenDP-MT,16,22 nm,2.07,estimate: logic 0.92 + 4.39 Mbit x 0.261,0.129
+GenDP-MT,64,22 nm,5.88,"estimate: 4 x logic + 8.35 Mbit (S2, S3) x 0.261",0.092
+GenDP-MT,64,22 nm,5.6-6.7,"design doc line 258 (also S1, the doc densities)",0.087-0.105

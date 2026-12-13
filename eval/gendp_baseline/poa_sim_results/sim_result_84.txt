@@ -1,0 +1,6 @@
+Start Simulation: Wed Nov 18 16:41:27 2026
+
+DRAM load 746
+DRAM store 278363
+End Simulation: Wed Nov 18 16:41:27 2026
+

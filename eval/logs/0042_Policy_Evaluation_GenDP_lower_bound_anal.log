@@ -1,0 +1,9 @@
+# RUN 0042: Policy Evaluation: GenDP lower bound (analysis) vs GenDP-MT RTL
+# start 2026-11-18 17:17:38   cwd /mnt/r/code/570/eval/policy
+# command: python3 gendp_bound.py
+
+# fmt  S  D | GenDP 4-PE array lower bound (packed..separate) | fits GenDP? | GenDP-MT 4 PEs | GenDP-MT 16 PEs | ratio (4 PEs)
+I32 512 4 | 2560..4608 | yes | 2101 | 1401 | 1.2-2.2x
+F16 256 4 | 1280..2304 | only as 32-bit (no F16) | 765 | 437 | 1.7-3.0x
+F16 1024 4 | 5120..9216 | NO: V (S words) > 512-word scratchpad | 2877 | 1583 | -
+F16 1024 8 | 9216..17408 | NO: V (S words) > 512-word scratchpad | 3901 | 1850 | -

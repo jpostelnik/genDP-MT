@@ -1,0 +1,5 @@
+Format,States,D,Cycles per sweep,Spec model,Ratio,Nonzeros per cycle
+F16,256,4,465,388,1.20x,2.2
+F16,1024,4,1203,880,1.37x,3.4
+F16,1024,8,1236,944,1.31x,6.6
+I32,512,4,1167,816,1.43x,1.8

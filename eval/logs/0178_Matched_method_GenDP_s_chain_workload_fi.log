@@ -1,0 +1,20 @@
+# RUN 0178: Matched method: GenDP's chain workload (first 20 reads x 500 anchors) on batched design (rtl/batched 9d93b54), 4x16 split and 1x64 joined, 1 context/array, L2 latency 200, per-task run counters; golden-checked
+# start 2026-12-05 23:53:29   cwd /mnt/r/code/570/eval/batched
+# command: export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24 GMT_CHAIN_TAG=first20x500; nice python3 gendp_workloads_batched.py chain | tee gendp_chain_matched_lat200.md
+
+GenDP's Chain (20 reads, 10000 anchors (first20x500)) on the batched design (GMT_ROOT /mnt/r/code/570/wt_batched), N_CTX = 1, L2 latency 200. 3 groups of at most 8 tasks. Every result checked against GenDP's golden output. Groups with a wrong result or failure: 0
+
+| design | mode | PEs | cycles | vs GenDP chip (higher = faster) |
+|---|---|---|---|---|
+| GenDP (its simulator) | one 4-PE array | 4 | 166100 | 1.000x |
+| GenDP (its simulator) | chip: one 64-PE array (GenDP runs Chain on all 64 PEs) | 64 | 166100 | 1.000x |
+| GenDP-MT batched (RTL) | 4 x 16 slices (split) | 64 | 904540 | 0.184x |
+| GenDP-MT batched (RTL) | 1 x 64 (joined) | 64 | 4899230 | 0.034x |
+
+Matched method: per-task run counters (setup excluded), chip = sum / number of arrays, as GenDP's chip = one array / 16.
+
+| design | mode | arrays | sum of task run counters | chip cycles | vs GenDP chip (higher = faster) |
+|---|---|---|---|---|---|
+| GenDP (its simulator) | 1 x 64 | 1 | 166100 | 166100 | 1.000x |
+| GenDP-MT batched (RTL) | 4 x 16 slices (split) | 4 | 3557580 | 889395 | 0.187x |
+| GenDP-MT batched (RTL) | 1 x 64 (joined) | 1 | 4888796 | 4888796 | 0.034x |

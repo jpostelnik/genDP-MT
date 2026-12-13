@@ -1,0 +1,16 @@
+# RUN 0023: GenDP-MT: design RTL tests at 64 PEs (Nussinov, Policy Eval, BSW, PairHMM, Chain, POA)
+# start 2026-11-18 16:53:51   cwd /mnt/r/code/570/570_gendb_addition
+# command: python3 sw/test_rtl.py --pe 64 --part nus,pol,bsw,ph,chain,poa
+
+nussinov I16 vectors done, fails so far 0
+nussinov F16 vectors done, fails so far 0
+nussinov I32 vectors done, fails so far 0
+ok   policy F16 sweeps 101 delta 0x0 code 0 run 40286 []
+ok   policy I32 sweeps 131 delta 0x40 code 0 run 60287 []
+ok   policy I16 sweeps 98 delta 0x0 code 0 run 39137 []
+bsw done, fails 0
+bsw I32 done, fails 0
+pairhmm done, fails 0
+chain done, fails 0
+poa done, fails 0
+rtl failures 0

@@ -1,0 +1,104 @@
++ W=/mnt/r/code/570
++ G=/mnt/r/code/570/GenDP/gendp
++ D=/mnt/r/code/570/GenDP/gendp-datasets
++ O=/mnt/r/code/570/eval/gendp_baseline
++ export ASAN_OPTIONS=max_malloc_fill_size=0:detect_leaks=0
++ ASAN_OPTIONS=max_malloc_fill_size=0:detect_leaks=0
++ cd /mnt/r/code/570/GenDP/gendp
++ t 'BSW start'
+++ date +%H:%M:%S
++ echo '### BSW start: 03:04:38'
+### BSW start: 03:04:38
++ '[' -f /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt ']'
++ python3 scripts/preprocess_bsw_datasets.py /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input.txt /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_character.txt
++ '[' -f /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_output.txt ']'
++ cd kernel/bwa-mem
++ ./ksw-test -i /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_character.txt -o /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_output.txt -x -n 2000000
+Time in kernel: 7.34 sec
+/mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_character.txt /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_output.txt
+Update 2431855834 cells
++ python3 scripts/bsw_instruction_generator.py
++ N=51200
++ ./sim -k 1 -i /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt -o /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_output.txt -s -n 51200
+read input /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_input_512.txt
++ python3 scripts/bsw_check_correctness.py /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_output.txt /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_output.txt
++ t 'BSW done'
+++ date +%H:%M:%S
++ echo '### BSW done: 03:09:51'
+### BSW done: 03:09:51
++ t 'PairHMM start'
+++ date +%H:%M:%S
++ echo '### PairHMM start: 03:09:51'
+### PairHMM start: 03:09:51
++ make -C kernel/PairHMM
++ NP=100000
++ '[' -f /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_app_100000.txt ']'
++ kernel/PairHMM/pairhmm /mnt/r/code/570/GenDP/gendp-datasets/large.in 100000
++ t 'PairHMM reference done'
+++ date +%H:%M:%S
++ echo '### PairHMM reference done: 03:09:51'
+### PairHMM reference done: 03:09:51
++ python3 scripts/phmm_instruction_generator.py
++ ./sim -k 2 -i /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_app_100000.txt -n 100000 -o /mnt/r/code/570/eval/gendp_baseline/phmm_100000_sim_output.txt -s
+read input /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_app_100000.txt
+=================================================================
+==1450855==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x6e2f3854f7c0 at pc 0x60cdbdfef286 bp 0x7ffca5dbc100 sp 0x7ffca5dbc0f0
+WRITE of size 4 at 0x6e2f3854f7c0 thread T0
+    #0 0x60cdbdfef285 in phmm_read_input(phmm_input*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned long (*) [2], unsigned long (*) [2], unsigned long (*) [512][2]) /mnt/r/code/570/GenDP/gendp/phmm.cpp:32
+    #1 0x60cdbdff0006 in phmm_simulation(char*, char*, _IO_FILE*, int, int) /mnt/r/code/570/GenDP/gendp/phmm.cpp:199
+    #2 0x60cdbdfcc2ee in main /mnt/r/code/570/GenDP/gendp/main.cpp:57
+    #3 0x722f4062a600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 066527e430a32768d82741e00b81eebb1a872294)
+    #4 0x722f4062a717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 066527e430a32768d82741e00b81eebb1a872294)
+    #5 0x60cdbdfcc694 in _start (/mnt/r/code/570/GenDP/gendp/sim+0xb694) (BuildId: a27461be1f16a84dd2b52e47f1b628128e23f32d)
+
+0x6e2f3854f7c0 is located 64 bytes before 90897024-byte region [0x6e2f3854f800,0x6e2f3dbff280)
+allocated by thread T0 here:
+    #0 0x722f40f2b60f in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:67
+    #1 0x60cdbdfefdda in phmm_simulation(char*, char*, _IO_FILE*, int, int) /mnt/r/code/570/GenDP/gendp/phmm.cpp:197
+    #2 0x60cdbdfcc2ee in main /mnt/r/code/570/GenDP/gendp/main.cpp:57
+    #3 0x722f4062a600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 066527e430a32768d82741e00b81eebb1a872294)
+    #4 0x722f4062a717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 066527e430a32768d82741e00b81eebb1a872294)
+    #5 0x60cdbdfcc694 in _start (/mnt/r/code/570/GenDP/gendp/sim+0xb694) (BuildId: a27461be1f16a84dd2b52e47f1b628128e23f32d)
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow /mnt/r/code/570/GenDP/gendp/phmm.cpp:32 in phmm_read_input(phmm_input*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned long (*) [2], unsigned long (*) [2], unsigned long (*) [512][2])
+Shadow bytes around the buggy address:
+  0x6e2f3854f500: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x6e2f3854f580: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x6e2f3854f600: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x6e2f3854f680: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x6e2f3854f700: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+=>0x6e2f3854f780: fa fa fa fa fa fa fa fa[fa]fa fa fa fa fa fa fa
+  0x6e2f3854f800: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x6e2f3854f880: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x6e2f3854f900: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x6e2f3854f980: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x6e2f3854fa00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==1450855==ABORTING
++ python3 scripts/phmm_check_correctness.py /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_output_100000.txt /mnt/r/code/570/eval/gendp_baseline/phmm_100000_sim_output.txt
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/phmm_check_correctness.py", line 7, in <module>
+    f_sim = open(filename_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/r/code/570/eval/gendp_baseline/phmm_100000_sim_output.txt'
++ t 'PairHMM done'
+++ date +%H:%M:%S
++ echo '### PairHMM done: 03:09:52'
+### PairHMM done: 03:09:52

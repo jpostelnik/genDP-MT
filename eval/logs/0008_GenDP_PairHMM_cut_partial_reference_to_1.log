@@ -1,0 +1,43 @@
+# RUN 0008: GenDP PairHMM: cut partial reference to 100,001 pairs, instruction generator, simulate, check
+# start 2026-11-12 12:28:17   cwd /mnt/r/code/570/GenDP/gendp
+# command: bash /mnt/r/code/570/eval/gendp_baseline/run_phmm_sim.sh
+
++ W=/mnt/r/code/570
++ G=/mnt/r/code/570/GenDP/gendp
++ D=/mnt/r/code/570/GenDP/gendp-datasets
++ O=/mnt/r/code/570/eval/gendp_baseline
++ export ASAN_OPTIONS=max_malloc_fill_size=0:detect_leaks=0
++ ASAN_OPTIONS=max_malloc_fill_size=0:detect_leaks=0
++ NP=100000
++ K=100001
++ t 'PairHMM cut start'
+++ date +%H:%M:%S
++ echo '### PairHMM cut start: 12:28:18'
+### PairHMM cut start: 12:28:18
++ awk -v k=100001 '/^>/{n++; if(n>k) exit} {print}' /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_app_100000.txt
++ head -n 100001 /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_output_100000.txt
+++ grep -c '^>' /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_app_100000_cut.txt
+++ wc -l
++ echo 'pairs in cut app file: 100001  lines in cut output: 100001'
+pairs in cut app file: 100001  lines in cut output: 100001
++ cd /mnt/r/code/570/GenDP/gendp
++ python3 scripts/phmm_instruction_generator.py
++ t 'PairHMM sim start'
+++ date +%H:%M:%S
++ echo '### PairHMM sim start: 12:31:14'
+### PairHMM sim start: 12:31:14
++ ./sim -k 2 -i /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_app_100000_cut.txt -n 100000 -o /mnt/r/code/570/eval/gendp_baseline/phmm_100000_sim_output.txt -s
+read input /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_app_100000_cut.txt
++ t 'PairHMM sim end'
+++ date +%H:%M:%S
++ echo '### PairHMM sim end: 13:12:04'
+### PairHMM sim end: 13:12:04
++ python3 scripts/phmm_check_correctness.py /mnt/r/code/570/GenDP/gendp-datasets/phmm_large_output_100000_cut.txt /mnt/r/code/570/eval/gendp_baseline/phmm_100000_sim_output.txt
+++ wc -l
+++ wc -l
++ echo 'sim output lines: 100001  mismatching lines: 0'
+sim output lines: 100001  mismatching lines: 0
++ t 'PairHMM done'
+++ date +%H:%M:%S
++ echo '### PairHMM done: 13:12:04'
+### PairHMM done: 13:12:04

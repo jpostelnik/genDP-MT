@@ -1,0 +1,3 @@
+PairHMM Simulation results verified.
+PairHMM Throughput: 17361.598 MCUPS/mm2
+pairs 100001  cells 853296016  cycles 2326273674  cells/cycle (one 4-PE array) 0.367  cells/cycle/PE 0.092

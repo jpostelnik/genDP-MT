@@ -1,0 +1,8 @@
+kernel,cycles,idle (no bundle issued),compute util,switches
+nussinov,79159,0.7%,67.0%,1
+policy F16,22214,7.4%,25.4%,1
+policy I32,13813,11.1%,14.9%,1
+bsw,14501,0.8%,56.5%,1
+pairhmm,28056,0.7%,65.9%,1
+chain,256046,2.9%,23.8%,1
+poa,106058,0.1%,15.8%,1

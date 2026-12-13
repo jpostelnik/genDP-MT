@@ -1,0 +1,56 @@
+Start Simulation: Wed Nov 18 16:16:01 2026
+
+DRAM load 37131
+DRAM store 11384405
+cycle 2689410
+len_y 486 len_x 486
+cycle 3362347
+len_y 498 len_x 543
+cycle 3635710
+len_y 507 len_x 563
+cycle 3808366
+len_y 501 len_x 590
+cycle 4545810
+len_y 501 len_x 676
+cycle 4734950
+len_y 491 len_x 703
+cycle 3670714
+len_y 365 len_x 725
+cycle 5145562
+len_y 499 len_x 737
+cycle 5200784
+len_y 498 len_x 746
+cycle 5171022
+len_y 490 len_x 751
+cycle 5422247
+len_y 498 len_x 768
+cycle 2198063
+len_y 196 len_x 789
+cycle 5707415
+len_y 503 len_x 790
+cycle 6014390
+len_y 523 len_x 798
+cycle 6064746
+len_y 501 len_x 835
+cycle 6131534
+len_y 494 len_x 851
+cycle 6378807
+len_y 487 len_x 886
+cycle 6548620
+len_y 488 len_x 909
+cycle 6914846
+len_y 504 len_x 924
+cycle 6996810
+len_y 500 len_x 940
+cycle 7194300
+len_y 501 len_x 952
+cycle 7040976
+len_y 486 len_x 961
+cycle 7272014
+len_y 486 len_x 984
+cycle 7306735
+len_y 482 len_x 993
+cycle 7545323
+len_y 487 len_x 1005
+End Simulation: Wed Nov 18 16:18:59 2026
+

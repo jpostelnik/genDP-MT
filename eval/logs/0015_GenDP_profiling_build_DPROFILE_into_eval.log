@@ -1,0 +1,5 @@
+# RUN 0015: GenDP profiling build (-DPROFILE, into eval/gendp_profile)
+# start 2026-11-18 16:45:57   cwd /mnt/r/code/570/GenDP/gendp
+# command: cd /mnt/r/code/570/eval/gendp_profile && rm -f *.o && for f in /mnt/r/code/570/GenDP/gendp/*.cpp; do [ $(basename $f) = test.cpp ] && continue; g++ -c -O2 -std=c++11 -w -DPROFILE -I/mnt/r/code/570/GenDP/gendp $f -o $(basename $f .cpp).o || exit 1; done && g++ -O2 *.o -o sim_profile && ls -la sim_profile
+
+-rwxrwxrwx 1 carlknox carlknox 124648 Nov 18 16:46 sim_profile

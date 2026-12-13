@@ -1,0 +1,18 @@
+# RUN 0001: Inputs not regenerated: checksums of reference/input files used below
+# start 2026-11-12 12:25:07   cwd /mnt/r/code/570/GenDP/gendp-datasets
+# command: ls -la bsw_147_1m_8bit_input_512.txt bsw_147_1m_8bit_output.txt phmm_large_app_100000.txt phmm_large_output_100000.txt large.in poa_input.fasta; md5sum bsw_147_1m_8bit_output.txt large.in poa_input.fasta phmm_large_app_100000.txt phmm_large_output_100000.txt; echo; echo "bsw_147_1m_8bit_output.txt = GenDP golden BSW output from kernel/bwa-mem ksw-test (setup_gendp.sh step 4)."; echo "phmm_large_*_100000.txt = PARTIAL PairHMM reference output (reference program stopped at ~450k of 1.42M pairs on Nov 11 because writing all of it to R: takes ~6.5 h; only the first 100,001 pairs are used). See eval/gendp_baseline/run_phmm_sim.sh header."
+
+-rwxrwxrwx 1 carlknox carlknox 205908679 Nov 11 03:04 bsw_147_1m_8bit_input_512.txt
+-rwxrwxrwx 1 carlknox carlknox  30885705 Nov 11 03:07 bsw_147_1m_8bit_output.txt
+-rwxrwxrwx 1 carlknox carlknox  33767045 Mar 19  2023 large.in
+-rwxrwxrwx 1 carlknox carlknox 880530923 Nov 11 05:32 phmm_large_app_100000.txt
+-rwxrwxrwx 1 carlknox carlknox   3833856 Nov 11 05:32 phmm_large_output_100000.txt
+-rwxrwxrwx 1 carlknox carlknox 240567660 Mar 18  2023 poa_input.fasta
+2d5f98be56156632c4c4385a43f49027  bsw_147_1m_8bit_output.txt
+39bd241fa836247c7a19461c2716e491  large.in
+fc4463b84381d735886f46287af9a5fd  poa_input.fasta
+901c7af9ebe18b7a325d57aa647005f2  phmm_large_app_100000.txt
+b73596bd8a27a09281f8cd05ffd98254  phmm_large_output_100000.txt
+
+bsw_147_1m_8bit_output.txt = GenDP golden BSW output from kernel/bwa-mem ksw-test (setup_gendp.sh step 4).
+phmm_large_*_100000.txt = PARTIAL PairHMM reference output (reference program stopped at ~450k of 1.42M pairs on Nov 11 because writing all of it to R: takes ~6.5 h; only the first 100,001 pairs are used). See eval/gendp_baseline/run_phmm_sim.sh header.

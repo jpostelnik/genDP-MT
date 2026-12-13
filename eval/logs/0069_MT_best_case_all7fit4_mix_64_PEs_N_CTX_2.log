@@ -1,0 +1,5 @@
+# RUN 0069: MT best case: all7fit4 mix, 64 PEs, N_CTX=2, L2 latency 800
+# start 2026-11-30 17:56:31   cwd /mnt/r/code/570/eval/mt
+# command: GMT_L2LAT=800 python3 eval_mix_lat.py '' '' 2 all7fit4 | tee mix_all7fit4_ctx2_lat800.md
+
+RESULT all7fit4 var=default defs="" n_ctx=2 rc=0 cycles=1301090 l1_hit=95.7% switches=25 codes=[0, 1, 1, 0, 0, 0, 0] golden_fail=[] wall=498s

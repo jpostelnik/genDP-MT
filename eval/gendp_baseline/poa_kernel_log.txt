@@ -1,0 +1,3488 @@
+...Read 8 sequences from sequence file ../../../gendp-datasets/poa/poa_2...
+...Read 8 sequences from sequence file ../../../gendp-datasets/poa/poa_1...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (492 nodes, 491 edges) to (501 nodes, 500 edges): best local score = 3467 @ (491 500)
+aligned (500 nodes, 499 edges) to (515 nodes, 514 edges): best local score = 3605 @ (499 514)
+aligned (548 nodes, 591 edges) to (500 nodes, 499 edges): best local score = 4043 @ (547 499)
+aligned (562 nodes, 602 edges) to (512 nodes, 511 edges): best local score = 4094 @ (561 511)
+aligned (565 nodes, 628 edges) to (505 nodes, 504 edges): best local score = 4049 @ (564 504)
+aligned (594 nodes, 661 edges) to (491 nodes, 490 edges): best local score = 4037 @ (593 490)
+aligned (588 nodes, 667 edges) to (501 nodes, 500 edges): best local score = 3935 @ (586 498)
+aligned (609 nodes, 697 edges) to (491 nodes, 490 edges): best local score = 4045 @ (608 490)
+aligned (619 nodes, 719 edges) to (495 nodes, 494 edges): best local score = 4009 @ (616 494)
+aligned (627 nodes, 740 edges) to (506 nodes, 505 edges): best local score = 3992 @ (626 505)
+aligned (632 nodes, 748 edges) to (498 nodes, 497 edges): best local score = 4080 @ (629 497)
+aligned (658 nodes, 802 edges) to (471 nodes, 470 edges): best local score = 3938 @ (657 470)
+aligned (651 nodes, 788 edges) to (502 nodes, 501 edges): best local score = 3637 @ (648 501)
+aligned (671 nodes, 834 edges) to (449 nodes, 448 edges): best local score = 3198 @ (670 448)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 8 sequences incuding consensus were bundled.
+
+...Wrote 10 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_2
+acc 246492
+acc 274000
+acc 285325
+acc 294588
+acc 306405
+acc 314736
+acc 326802
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 8 sequences incuding consensus were bundled.
+
+...Wrote 10 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_1
+acc 257500
+acc 287744
+acc 291654
+acc 299019
+acc 317262
+acc 309918
+acc 301279
+...Read 7 sequences from sequence file ../../../gendp-datasets/poa/poa_4...
+...Read 8 sequences from sequence file ../../../gendp-datasets/poa/poa_3...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (486 nodes, 485 edges) to (506 nodes, 505 edges): best local score = 3608 @ (485 505)
+aligned (494 nodes, 493 edges) to (491 nodes, 490 edges): best local score = 3509 @ (492 490)
+aligned (539 nodes, 574 edges) to (505 nodes, 504 edges): best local score = 3777 @ (538 504)
+aligned (529 nodes, 558 edges) to (513 nodes, 512 edges): best local score = 3722 @ (528 512)
+aligned (574 nodes, 634 edges) to (494 nodes, 493 edges): best local score = 3785 @ (573 493)
+aligned (570 nodes, 631 edges) to (491 nodes, 490 edges): best local score = 3788 @ (569 490)
+aligned (607 nodes, 699 edges) to (489 nodes, 488 edges): best local score = 4057 @ (606 488)
+aligned (587 nodes, 669 edges) to (494 nodes, 493 edges): best local score = 4040 @ (586 493)
+aligned (592 nodes, 682 edges) to (497 nodes, 496 edges): best local score = 3853 @ (591 496)
+aligned (616 nodes, 722 edges) to (491 nodes, 490 edges): best local score = 4146 @ (615 490)
+aligned (610 nodes, 721 edges) to (483 nodes, 482 edges): best local score = 3706 @ (609 482)
+aligned (625 nodes, 741 edges) to (492 nodes, 491 edges): best local score = 4073 @ (624 491)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 7 sequences incuding consensus were bundled.
+
+...Wrote 8 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_4
+acc 245916
+acc 271377
+acc 279870
+acc 289978
+acc 294224
+acc 294630
+aligned (639 nodes, 772 edges) to (496 nodes, 495 edges): best local score = 3517 @ (638 495)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 8 sequences incuding consensus were bundled.
+
+...Wrote 10 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_3
+acc 242554
+acc 272195
+acc 283556
+acc 296823
+acc 302456
+acc 307500
+acc 316944
+...Read 8 sequences from sequence file ../../../gendp-datasets/poa/poa_5...
+...Read 8 sequences from sequence file ../../../gendp-datasets/poa/poa_6...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (496 nodes, 495 edges) to (506 nodes, 505 edges): best local score = 3350 @ (495 505)
+aligned (504 nodes, 503 edges) to (506 nodes, 505 edges): best local score = 3697 @ (503 505)
+aligned (547 nodes, 585 edges) to (506 nodes, 505 edges): best local score = 3919 @ (546 505)
+aligned (543 nodes, 582 edges) to (507 nodes, 506 edges): best local score = 4003 @ (542 506)
+aligned (572 nodes, 634 edges) to (505 nodes, 504 edges): best local score = 4028 @ (571 504)
+aligned (566 nodes, 628 edges) to (501 nodes, 500 edges): best local score = 4028 @ (565 500)
+aligned (585 nodes, 666 edges) to (498 nodes, 497 edges): best local score = 3933 @ (584 497)
+aligned (589 nodes, 668 edges) to (491 nodes, 490 edges): best local score = 3942 @ (588 490)
+aligned (604 nodes, 703 edges) to (497 nodes, 496 edges): best local score = 4095 @ (603 496)
+aligned (606 nodes, 708 edges) to (509 nodes, 508 edges): best local score = 4199 @ (605 508)
+aligned (612 nodes, 724 edges) to (495 nodes, 494 edges): best local score = 4056 @ (611 494)
+aligned (622 nodes, 741 edges) to (495 nodes, 494 edges): best local score = 4078 @ (621 494)
+aligned (624 nodes, 752 edges) to (495 nodes, 494 edges): best local score = 3918 @ (623 494)
+aligned (636 nodes, 773 edges) to (483 nodes, 482 edges): best local score = 3758 @ (635 482)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 8 sequences incuding consensus were bundled.
+
+...Wrote 9 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_5
+acc 250976
+acc 276782
+acc 288860
+acc 289199
+acc 300188
+acc 302940
+acc 308880
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 8 sequences incuding consensus were bundled.
+
+...Wrote 9 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_6
+acc 255024
+acc 275301
+acc 283566
+acc 291330
+acc 308454
+acc 307890
+acc 307188
+...Read 10 sequences from sequence file ../../../gendp-datasets/poa/poa_8...
+...Read 10 sequences from sequence file ../../../gendp-datasets/poa/poa_7...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (499 nodes, 498 edges) to (494 nodes, 493 edges): best local score = 3372 @ (498 493)
+aligned (503 nodes, 502 edges) to (511 nodes, 510 edges): best local score = 3683 @ (500 509)
+aligned (556 nodes, 600 edges) to (500 nodes, 499 edges): best local score = 3898 @ (555 499)
+aligned (553 nodes, 592 edges) to (489 nodes, 488 edges): best local score = 3724 @ (551 488)
+aligned (584 nodes, 655 edges) to (506 nodes, 505 edges): best local score = 3951 @ (583 505)
+aligned (584 nodes, 657 edges) to (517 nodes, 516 edges): best local score = 4123 @ (581 516)
+aligned (612 nodes, 706 edges) to (499 nodes, 498 edges): best local score = 3970 @ (611 498)
+aligned (613 nodes, 703 edges) to (492 nodes, 491 edges): best local score = 3813 @ (611 491)
+aligned (630 nodes, 747 edges) to (492 nodes, 491 edges): best local score = 4055 @ (629 490)
+aligned (643 nodes, 763 edges) to (482 nodes, 481 edges): best local score = 4009 @ (641 481)
+aligned (641 nodes, 773 edges) to (485 nodes, 484 edges): best local score = 3963 @ (639 484)
+aligned (650 nodes, 785 edges) to (502 nodes, 501 edges): best local score = 4243 @ (648 501)
+aligned (650 nodes, 802 edges) to (485 nodes, 484 edges): best local score = 4003 @ (648 484)
+aligned (662 nodes, 810 edges) to (495 nodes, 494 edges): best local score = 4125 @ (660 494)
+aligned (659 nodes, 825 edges) to (353 nodes, 352 edges): best local score = 2680 @ (657 352)
+aligned (672 nodes, 835 edges) to (496 nodes, 495 edges): best local score = 4202 @ (670 495)
+cpu.
+aligned (693 nodes, 887 edges) to (272 nodes, 271 edges): best local score = 2377 @ (691 271)
+aligned (685 nodes, 862 edges) to (480 nodes, 479 edges): best local score = 3657 @ (683 479)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 10 sequences incuding consensus were bundled.
+
+...Wrote 12 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_7
+acc 246506
+acc 278000
+acc 295504
+acc 305388
+acc 309960
+acc 310885
+acc 315250
+acc 232627
+cpu 188496
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 10 sequences incuding consensus were bundled.
+
+...Wrote 11 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_8
+acc 257033
+acc 270417
+acc 301928
+acc 301596
+acc 309926
+acc 326300
+acc 327690
+acc 333312
+acc 328800
+...Read 10 sequences from sequence file ../../../gendp-datasets/poa/poa_10...
+...Read 10 sequences from sequence file ../../../gendp-datasets/poa/poa_9...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (491 nodes, 490 edges) to (500 nodes, 499 edges): best local score = 3747 @ (489 498)
+aligned (497 nodes, 496 edges) to (514 nodes, 513 edges): best local score = 3565 @ (496 513)
+aligned (536 nodes, 574 edges) to (501 nodes, 500 edges): best local score = 3722 @ (534 500)
+aligned (565 nodes, 615 edges) to (515 nodes, 514 edges): best local score = 3812 @ (564 514)
+aligned (585 nodes, 661 edges) to (510 nodes, 509 edges): best local score = 4027 @ (583 509)
+aligned (622 nodes, 713 edges) to (510 nodes, 509 edges): best local score = 4263 @ (621 509)
+aligned (618 nodes, 721 edges) to (492 nodes, 491 edges): best local score = 3865 @ (616 491)
+aligned (642 nodes, 752 edges) to (495 nodes, 494 edges): best local score = 4381 @ (641 494)
+aligned (653 nodes, 786 edges) to (495 nodes, 494 edges): best local score = 4334 @ (651 494)
+aligned (648 nodes, 766 edges) to (511 nodes, 510 edges): best local score = 4306 @ (647 510)
+aligned (663 nodes, 809 edges) to (501 nodes, 500 edges): best local score = 4263 @ (661 500)
+aligned (670 nodes, 808 edges) to (504 nodes, 503 edges): best local score = 4357 @ (669 503)
+aligned (677 nodes, 838 edges) to (496 nodes, 495 edges): best local score = 4233 @ (675 495)
+aligned (682 nodes, 834 edges) to (502 nodes, 501 edges): best local score = 4300 @ (681 501)
+aligned (691 nodes, 866 edges) to (480 nodes, 479 edges): best local score = 3896 @ (689 479)
+aligned (697 nodes, 865 edges) to (498 nodes, 497 edges): best local score = 4293 @ (696 497)
+aligned (715 nodes, 921 edges) to (499 nodes, 498 edges): best local score = 4375 @ (713 498)
+aligned (708 nodes, 891 edges) to (517 nodes, 516 edges): best local score = 4424 @ (707 516)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 10 sequences incuding consensus were bundled.
+
+...Wrote 11 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_10
+acc 245500
+acc 268536
+acc 298350
+acc 304056
+acc 323235
+acc 332163
+acc 335792
+acc 331680
+acc 356785
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 10 sequences incuding consensus were bundled.
+
+...Wrote 12 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_9
+acc 255458
+acc 290975
+acc 317220
+acc 317790
+acc 331128
+acc 337680
+acc 342364
+acc 347106
+acc 366036
+...Read 10 sequences from sequence file ../../../gendp-datasets/poa/poa_11...
+...Read 12 sequences from sequence file ../../../gendp-datasets/poa/poa_12...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (487 nodes, 486 edges) to (500 nodes, 499 edges): best local score = 3372 @ (485 496)
+aligned (494 nodes, 493 edges) to (528 nodes, 527 edges): best local score = 3191 @ (493 527)
+aligned (556 nodes, 603 edges) to (504 nodes, 503 edges): best local score = 3875 @ (555 503)
+aligned (591 nodes, 658 edges) to (503 nodes, 502 edges): best local score = 3687 @ (589 498)
+aligned (593 nodes, 675 edges) to (504 nodes, 503 edges): best local score = 4321 @ (592 503)
+aligned (641 nodes, 756 edges) to (503 nodes, 502 edges): best local score = 4219 @ (636 502)
+aligned (604 nodes, 699 edges) to (505 nodes, 504 edges): best local score = 4040 @ (603 504)
+aligned (660 nodes, 794 edges) to (498 nodes, 497 edges): best local score = 4080 @ (659 497)
+aligned (636 nodes, 756 edges) to (498 nodes, 497 edges): best local score = 4295 @ (635 497)
+aligned (680 nodes, 835 edges) to (504 nodes, 503 edges): best local score = 4261 @ (679 503)
+aligned (648 nodes, 779 edges) to (497 nodes, 496 edges): best local score = 4071 @ (647 496)
+aligned (696 nodes, 870 edges) to (495 nodes, 494 edges): best local score = 4173 @ (689 493)
+aligned (670 nodes, 825 edges) to (510 nodes, 509 edges): best local score = 4281 @ (669 509)
+aligned (713 nodes, 902 edges) to (501 nodes, 500 edges): best local score = 4230 @ (707 500)
+aligned (688 nodes, 858 edges) to (500 nodes, 499 edges): best local score = 4055 @ (683 499)
+aligned (728 nodes, 933 edges) to (491 nodes, 490 edges): best local score = 4102 @ (722 490)
+aligned (715 nodes, 912 edges) to (477 nodes, 476 edges): best local score = 3566 @ (707 474)
+aligned (742 nodes, 967 edges) to (483 nodes, 482 edges): best local score = 4138 @ (736 482)
+aligned (761 nodes, 998 edges) to (470 nodes, 469 edges): best local score = 3737 @ (758 469)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 10 sequences incuding consensus were bundled.
+
+...Wrote 12 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_11
+acc 260832
+acc 297273
+acc 322423
+acc 328680
+acc 342720
+acc 344520
+acc 357213
+acc 357448
+acc 358386
+aligned (801 nodes, 1077 edges) to (320 nodes, 319 edges): best local score = 2454 @ (797 316)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 12 sequences incuding consensus were bundled.
+
+...Wrote 15 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_12
+acc 243500
+acc 280224
+acc 298872
+acc 305020
+acc 316728
+acc 322056
+acc 341700
+acc 344000
+acc 341055
+acc 357670
+acc 256320
+...Read 14 sequences from sequence file ../../../gendp-datasets/poa/poa_13...
+...Read 16 sequences from sequence file ../../../gendp-datasets/poa/poa_14...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (482 nodes, 481 edges) to (501 nodes, 500 edges): best local score = 3392 @ (479 500)
+aligned (475 nodes, 474 edges) to (486 nodes, 485 edges): best local score = 3219 @ (474 485)
+aligned (552 nodes, 606 edges) to (501 nodes, 500 edges): best local score = 3966 @ (551 500)
+aligned (544 nodes, 592 edges) to (499 nodes, 498 edges): best local score = 3758 @ (538 496)
+aligned (589 nodes, 672 edges) to (503 nodes, 502 edges): best local score = 3831 @ (588 501)
+aligned (583 nodes, 663 edges) to (491 nodes, 490 edges): best local score = 3726 @ (582 490)
+aligned (624 nodes, 740 edges) to (479 nodes, 478 edges): best local score = 3420 @ (612 477)
+aligned (631 nodes, 747 edges) to (504 nodes, 503 edges): best local score = 3828 @ (630 501)
+aligned (691 nodes, 859 edges) to (492 nodes, 491 edges): best local score = 4081 @ (689 491)
+aligned (671 nodes, 825 edges) to (493 nodes, 492 edges): best local score = 3895 @ (661 492)
+aligned (704 nodes, 890 edges) to (491 nodes, 490 edges): best local score = 4058 @ (702 490)
+aligned (710 nodes, 894 edges) to (505 nodes, 504 edges): best local score = 4023 @ (700 504)
+aligned (719 nodes, 920 edges) to (497 nodes, 496 edges): best local score = 4108 @ (717 496)
+aligned (737 nodes, 946 edges) to (497 nodes, 496 edges): best local score = 4020 @ (728 496)
+aligned (734 nodes, 951 edges) to (485 nodes, 484 edges): best local score = 4099 @ (732 484)
+aligned (756 nodes, 987 edges) to (492 nodes, 491 edges): best local score = 4109 @ (747 491)
+aligned (747 nodes, 978 edges) to (514 nodes, 513 edges): best local score = 4271 @ (745 513)
+aligned (769 nodes, 1019 edges) to (494 nodes, 493 edges): best local score = 4048 @ (760 493)
+aligned (769 nodes, 1017 edges) to (491 nodes, 490 edges): best local score = 4093 @ (767 490)
+aligned (784 nodes, 1053 edges) to (506 nodes, 505 edges): best local score = 4264 @ (775 505)
+aligned (783 nodes, 1052 edges) to (471 nodes, 470 edges): best local score = 3786 @ (781 470)
+aligned (796 nodes, 1076 edges) to (490 nodes, 489 edges): best local score = 3912 @ (787 489)
+aligned (809 nodes, 1109 edges) to (65 nodes, 64 edges): best local score = 550 @ (807 64)
+cpu.
+aligned (811 nodes, 1113 edges) to (20 nodes, 19 edges): best local score = 144 @ (805 18)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 14 sequences incuding consensus were bundled.
+
+...Wrote 16 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_13
+acc 230850
+acc 276552
+acc 286253
+acc 298896
+acc 339972
+acc 345664
+acc 357343
+acc 355990
+acc 383958
+acc 377579
+acc 368793
+acc 52585
+cpu 16220
+aligned (824 nodes, 1133 edges) to (488 nodes, 487 edges): best local score = 4055 @ (815 487)
+aligned (837 nodes, 1165 edges) to (488 nodes, 487 edges): best local score = 3986 @ (828 487)
+aligned (864 nodes, 1212 edges) to (245 nodes, 244 edges): best local score = 2128 @ (855 244)
+cpu.
+aligned (869 nodes, 1222 edges) to (58 nodes, 57 edges): best local score = 513 @ (860 57)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 16 sequences incuding consensus were bundled.
+
+...Wrote 18 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_14
+acc 241482
+acc 271456
+acc 296267
+acc 318024
+acc 330803
+acc 358550
+acc 366289
+acc 371952
+acc 379886
+acc 396704
+acc 390040
+acc 402112
+acc 408456
+acc 211680
+cpu 50402
+...Read 16 sequences from sequence file ../../../gendp-datasets/poa/poa_15...
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_16...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (497 nodes, 496 edges) to (471 nodes, 470 edges): best local score = 3248 @ (490 469)
+aligned (489 nodes, 488 edges) to (497 nodes, 496 edges): best local score = 3765 @ (488 496)
+aligned (546 nodes, 594 edges) to (486 nodes, 485 edges): best local score = 3526 @ (544 485)
+aligned (527 nodes, 562 edges) to (494 nodes, 493 edges): best local score = 3846 @ (525 493)
+aligned (585 nodes, 672 edges) to (482 nodes, 481 edges): best local score = 3838 @ (582 481)
+aligned (556 nodes, 623 edges) to (507 nodes, 506 edges): best local score = 3933 @ (555 506)
+aligned (602 nodes, 712 edges) to (488 nodes, 487 edges): best local score = 3937 @ (599 487)
+aligned (592 nodes, 695 edges) to (503 nodes, 502 edges): best local score = 3765 @ (591 502)
+aligned (619 nodes, 749 edges) to (498 nodes, 497 edges): best local score = 4142 @ (617 497)
+aligned (637 nodes, 779 edges) to (472 nodes, 471 edges): best local score = 3204 @ (631 471)
+aligned (629 nodes, 770 edges) to (492 nodes, 491 edges): best local score = 3982 @ (627 491)
+aligned (703 nodes, 908 edges) to (510 nodes, 509 edges): best local score = 4005 @ (702 509)
+aligned (646 nodes, 805 edges) to (502 nodes, 501 edges): best local score = 4219 @ (644 501)
+aligned (738 nodes, 970 edges) to (498 nodes, 497 edges): best local score = 4205 @ (737 497)
+aligned (657 nodes, 825 edges) to (499 nodes, 498 edges): best local score = 4099 @ (655 498)
+aligned (750 nodes, 998 edges) to (502 nodes, 501 edges): best local score = 4200 @ (749 501)
+aligned (672 nodes, 853 edges) to (510 nodes, 509 edges): best local score = 4127 @ (670 509)
+aligned (767 nodes, 1032 edges) to (501 nodes, 500 edges): best local score = 4176 @ (766 499)
+aligned (696 nodes, 895 edges) to (494 nodes, 493 edges): best local score = 4133 @ (694 493)
+aligned (787 nodes, 1069 edges) to (504 nodes, 503 edges): best local score = 4175 @ (785 503)
+aligned (704 nodes, 914 edges) to (483 nodes, 482 edges): best local score = 3769 @ (702 482)
+aligned (807 nodes, 1104 edges) to (475 nodes, 474 edges): best local score = 3608 @ (805 474)
+aligned (732 nodes, 969 edges) to (506 nodes, 505 edges): best local score = 4132 @ (730 505)
+aligned (849 nodes, 1185 edges) to (503 nodes, 502 edges): best local score = 4120 @ (847 502)
+aligned (751 nodes, 1005 edges) to (501 nodes, 500 edges): best local score = 4012 @ (749 500)
+aligned (868 nodes, 1230 edges) to (491 nodes, 490 edges): best local score = 4058 @ (866 490)
+aligned (780 nodes, 1061 edges) to (498 nodes, 497 edges): best local score = 4222 @ (778 497)
+aligned (795 nodes, 1086 edges) to (341 nodes, 340 edges): best local score = 1623 @ (688 340)
+aligned (890 nodes, 1274 edges) to (466 nodes, 465 edges): best local score = 3853 @ (887 465)
+aligned (902 nodes, 1284 edges) to (261 nodes, 260 edges): best local score = 2275 @ (899 260)
+aligned (902 nodes, 1304 edges) to (488 nodes, 487 edges): best local score = 4099 @ (900 487)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 17 sequences incuding consensus were bundled.
+
+...Wrote 19 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_16
+acc 234087
+acc 265356
+acc 281970
+acc 293776
+acc 308262
+acc 309468
+acc 324292
+acc 327843
+acc 342720
+acc 343824
+acc 340032
+acc 370392
+acc 376251
+acc 388440
+acc 271095
+acc 235422
+*** WARNING: bundling ended prematurely after 4 bundles.
+No sequences fit inside this last bundle.
+A total of 16 sequences incuding consensus were bundled.
+
+...Wrote 20 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_15
+acc 243033
+acc 260338
+acc 281892
+acc 297776
+acc 300664
+acc 358530
+acc 367524
+acc 376500
+acc 384267
+acc 396648
+acc 383325
+acc 427047
+acc 426188
+acc 414740
+acc 440176
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_17...
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_18...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (505 nodes, 504 edges) to (460 nodes, 459 edges): best local score = 3280 @ (503 459)
+aligned (469 nodes, 468 edges) to (497 nodes, 496 edges): best local score = 2561 @ (466 490)
+aligned (552 nodes, 597 edges) to (493 nodes, 492 edges): best local score = 3875 @ (551 492)
+aligned (598 nodes, 661 edges) to (474 nodes, 473 edges): best local score = 2980 @ (597 473)
+aligned (578 nodes, 650 edges) to (504 nodes, 503 edges): best local score = 4085 @ (577 503)
+aligned (663 nodes, 787 edges) to (492 nodes, 491 edges): best local score = 3815 @ (662 491)
+aligned (601 nodes, 695 edges) to (499 nodes, 498 edges): best local score = 4196 @ (600 498)
+aligned (683 nodes, 832 edges) to (491 nodes, 490 edges): best local score = 3913 @ (682 490)
+aligned (618 nodes, 727 edges) to (494 nodes, 493 edges): best local score = 4199 @ (617 493)
+aligned (695 nodes, 862 edges) to (498 nodes, 497 edges): best local score = 3908 @ (694 497)
+aligned (628 nodes, 750 edges) to (508 nodes, 507 edges): best local score = 4168 @ (627 507)
+aligned (714 nodes, 902 edges) to (498 nodes, 497 edges): best local score = 4072 @ (713 497)
+aligned (653 nodes, 793 edges) to (494 nodes, 493 edges): best local score = 4118 @ (652 493)
+aligned (732 nodes, 934 edges) to (491 nodes, 490 edges): best local score = 3896 @ (726 488)
+aligned (669 nodes, 827 edges) to (501 nodes, 500 edges): best local score = 4224 @ (668 500)
+aligned (749 nodes, 968 edges) to (492 nodes, 491 edges): best local score = 3967 @ (746 491)
+aligned (680 nodes, 850 edges) to (488 nodes, 487 edges): best local score = 3994 @ (675 487)
+aligned (762 nodes, 998 edges) to (486 nodes, 485 edges): best local score = 3963 @ (759 485)
+aligned (707 nodes, 903 edges) to (501 nodes, 500 edges): best local score = 4190 @ (706 500)
+aligned (772 nodes, 1021 edges) to (495 nodes, 494 edges): best local score = 4117 @ (769 494)
+aligned (730 nodes, 945 edges) to (487 nodes, 486 edges): best local score = 3826 @ (728 486)
+aligned (780 nodes, 1036 edges) to (511 nodes, 510 edges): best local score = 3712 @ (774 509)
+aligned (779 nodes, 1031 edges) to (501 nodes, 500 edges): best local score = 4141 @ (775 500)
+aligned (825 nodes, 1118 edges) to (489 nodes, 488 edges): best local score = 4003 @ (821 488)
+aligned (798 nodes, 1070 edges) to (498 nodes, 497 edges): best local score = 4176 @ (797 497)
+aligned (839 nodes, 1147 edges) to (498 nodes, 497 edges): best local score = 4155 @ (835 497)
+aligned (816 nodes, 1101 edges) to (496 nodes, 495 edges): best local score = 3876 @ (815 495)
+aligned (843 nodes, 1158 edges) to (498 nodes, 497 edges): best local score = 3757 @ (839 497)
+aligned (860 nodes, 1181 edges) to (500 nodes, 499 edges): best local score = 4282 @ (859 499)
+aligned (877 nodes, 1222 edges) to (508 nodes, 507 edges): best local score = 4019 @ (871 506)
+aligned (873 nodes, 1208 edges) to (494 nodes, 493 edges): best local score = 3740 @ (866 492)
+aligned (904 nodes, 1269 edges) to (247 nodes, 246 edges): best local score = 1197 @ (902 246)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 14 sequences incuding consensus were bundled.
+
+...Wrote 19 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_18
+acc 232300
+acc 272136
+acc 291312
+acc 299899
+acc 305292
+acc 319024
+acc 322582
+acc 335169
+acc 331840
+acc 354207
+acc 355510
+acc 390279
+acc 397404
+acc 404736
+acc 430000
+acc 431262
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 13 sequences incuding consensus were bundled.
+
+...Wrote 20 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_17
+acc 233093
+acc 283452
+acc 326196
+acc 335353
+acc 346110
+acc 355572
+acc 359412
+acc 368508
+acc 370332
+acc 382140
+acc 398580
+acc 403425
+acc 417822
+acc 419814
+acc 445516
+acc 223288
+...Read 16 sequences from sequence file ../../../gendp-datasets/poa/poa_20...
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_19...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (493 nodes, 492 edges) to (467 nodes, 466 edges): best local score = 3075 @ (492 466)
+aligned (489 nodes, 488 edges) to (494 nodes, 493 edges): best local score = 3869 @ (488 493)
+aligned (542 nodes, 594 edges) to (472 nodes, 471 edges): best local score = 3557 @ (541 471)
+aligned (516 nodes, 539 edges) to (504 nodes, 503 edges): best local score = 4099 @ (515 503)
+aligned (568 nodes, 655 edges) to (497 nodes, 496 edges): best local score = 3967 @ (567 496)
+aligned (536 nodes, 573 edges) to (501 nodes, 500 edges): best local score = 3687 @ (535 500)
+aligned (596 nodes, 708 edges) to (498 nodes, 497 edges): best local score = 4251 @ (595 497)
+aligned (573 nodes, 644 edges) to (496 nodes, 495 edges): best local score = 3568 @ (572 495)
+aligned (621 nodes, 733 edges) to (493 nodes, 492 edges): best local score = 3922 @ (620 492)
+aligned (608 nodes, 731 edges) to (496 nodes, 495 edges): best local score = 4245 @ (607 495)
+aligned (616 nodes, 749 edges) to (490 nodes, 489 edges): best local score = 4158 @ (615 489)
+aligned (643 nodes, 779 edges) to (486 nodes, 485 edges): best local score = 3806 @ (638 485)
+aligned (626 nodes, 775 edges) to (503 nodes, 502 edges): best local score = 4144 @ (625 502)
+aligned (666 nodes, 824 edges) to (499 nodes, 498 edges): best local score = 4068 @ (665 498)
+aligned (644 nodes, 809 edges) to (496 nodes, 495 edges): best local score = 4209 @ (643 495)
+aligned (683 nodes, 858 edges) to (507 nodes, 506 edges): best local score = 4123 @ (682 506)
+aligned (656 nodes, 834 edges) to (501 nodes, 500 edges): best local score = 4027 @ (655 500)
+aligned (700 nodes, 890 edges) to (493 nodes, 492 edges): best local score = 3956 @ (699 492)
+aligned (682 nodes, 884 edges) to (502 nodes, 501 edges): best local score = 4224 @ (681 501)
+aligned (716 nodes, 927 edges) to (486 nodes, 485 edges): best local score = 4010 @ (715 485)
+aligned (697 nodes, 912 edges) to (519 nodes, 518 edges): best local score = 3923 @ (696 518)
+aligned (724 nodes, 947 edges) to (501 nodes, 500 edges): best local score = 4193 @ (723 500)
+aligned (738 nodes, 989 edges) to (492 nodes, 491 edges): best local score = 3845 @ (737 491)
+aligned (735 nodes, 967 edges) to (506 nodes, 505 edges): best local score = 4224 @ (734 505)
+aligned (776 nodes, 1058 edges) to (492 nodes, 491 edges): best local score = 4286 @ (775 491)
+aligned (749 nodes, 990 edges) to (508 nodes, 507 edges): best local score = 4166 @ (748 507)
+aligned (781 nodes, 1069 edges) to (489 nodes, 488 edges): best local score = 3790 @ (780 488)
+aligned (765 nodes, 1022 edges) to (474 nodes, 473 edges): best local score = 3612 @ (764 473)
+aligned (821 nodes, 1145 edges) to (503 nodes, 502 edges): best local score = 4147 @ (820 500)
+aligned (797 nodes, 1087 edges) to (461 nodes, 460 edges): best local score = 3743 @ (796 460)
+aligned (839 nodes, 1181 edges) to (501 nodes, 500 edges): best local score = 4306 @ (836 500)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 16 sequences incuding consensus were bundled.
+
+...Wrote 18 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_20
+acc 241566
+acc 260064
+acc 268536
+acc 284208
+acc 306153
+acc 312498
+acc 332334
+acc 346281
+acc 345100
+acc 347976
+acc 362724
+acc 371910
+acc 380492
+acc 362610
+acc 367417
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 17 sequences incuding consensus were bundled.
+
+...Wrote 20 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_19
+acc 230231
+acc 255824
+acc 282296
+acc 296808
+acc 301568
+acc 301840
+acc 314878
+acc 319424
+acc 328656
+acc 342364
+acc 361743
+acc 363096
+acc 381792
+acc 381909
+acc 412963
+acc 420339
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_21...
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_22...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (495 nodes, 494 edges) to (478 nodes, 477 edges): best local score = 3498 @ (494 476)
+aligned (628 nodes, 627 edges) to (480 nodes, 479 edges): best local score = 2548 @ (503 477)
+aligned (535 nodes, 584 edges) to (478 nodes, 477 edges): best local score = 3505 @ (534 477)
+aligned (753 nodes, 843 edges) to (497 nodes, 496 edges): best local score = 3772 @ (752 496)
+aligned (570 nodes, 661 edges) to (500 nodes, 499 edges): best local score = 3935 @ (569 499)
+aligned (787 nodes, 912 edges) to (503 nodes, 502 edges): best local score = 4001 @ (786 502)
+aligned (596 nodes, 714 edges) to (496 nodes, 495 edges): best local score = 4046 @ (595 495)
+aligned (620 nodes, 759 edges) to (482 nodes, 481 edges): best local score = 3875 @ (619 481)
+aligned (816 nodes, 961 edges) to (512 nodes, 511 edges): best local score = 4213 @ (815 511)
+aligned (639 nodes, 804 edges) to (507 nodes, 506 edges): best local score = 4291 @ (638 506)
+aligned (837 nodes, 1002 edges) to (506 nodes, 505 edges): best local score = 4219 @ (836 505)
+aligned (653 nodes, 831 edges) to (499 nodes, 498 edges): best local score = 3898 @ (652 498)
+aligned (853 nodes, 1032 edges) to (493 nodes, 492 edges): best local score = 4139 @ (852 492)
+aligned (683 nodes, 894 edges) to (501 nodes, 500 edges): best local score = 4155 @ (682 500)
+aligned (864 nodes, 1055 edges) to (492 nodes, 491 edges): best local score = 4187 @ (863 491)
+aligned (700 nodes, 926 edges) to (499 nodes, 498 edges): best local score = 4090 @ (699 498)
+aligned (720 nodes, 965 edges) to (503 nodes, 502 edges): best local score = 4233 @ (719 502)
+aligned (874 nodes, 1075 edges) to (498 nodes, 497 edges): best local score = 4288 @ (745 496)
+aligned (738 nodes, 998 edges) to (487 nodes, 486 edges): best local score = 3965 @ (737 486)
+cpu.
+aligned (884 nodes, 1097 edges) to (487 nodes, 486 edges): best local score = 4084 @ (882 486)
+aligned (761 nodes, 1046 edges) to (506 nodes, 505 edges): best local score = 4442 @ (760 505)
+cpu.
+aligned (897 nodes, 1127 edges) to (501 nodes, 500 edges): best local score = 3899 @ (895 500)
+aligned (765 nodes, 1055 edges) to (504 nodes, 503 edges): best local score = 4022 @ (764 503)
+cpu.
+aligned (936 nodes, 1200 edges) to (521 nodes, 520 edges): best local score = 4188 @ (934 520)
+aligned (792 nodes, 1107 edges) to (490 nodes, 489 edges): best local score = 4200 @ (791 489)
+cpu.
+aligned (965 nodes, 1253 edges) to (515 nodes, 514 edges): best local score = 4024 @ (962 514)
+aligned (800 nodes, 1126 edges) to (500 nodes, 499 edges): best local score = 4159 @ (799 499)
+aligned (818 nodes, 1161 edges) to (494 nodes, 493 edges): best local score = 3816 @ (817 493)
+cpu.
+aligned (1008 nodes, 1325 edges) to (509 nodes, 508 edges): best local score = 4178 @ (1006 508)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 17 sequences incuding consensus were bundled.
+
+...Wrote 19 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_22
+acc 236610
+acc 255730
+acc 285000
+acc 295616
+acc 298840
+acc 323973
+acc 325847
+acc 342183
+acc 349300
+acc 362160
+acc 359406
+acc 385066
+acc 385560
+acc 388080
+acc 400000
+acc 404092
+cpu.
+aligned (1036 nodes, 1376 edges) to (499 nodes, 498 edges): best local score = 4360 @ (1034 498)
+cpu.
+aligned (1040 nodes, 1387 edges) to (458 nodes, 457 edges): best local score = 3189 @ (1038 457)
+cpu.
+aligned (1104 nodes, 1509 edges) to (501 nodes, 500 edges): best local score = 4341 @ (1102 500)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 14 sequences incuding consensus were bundled.
+
+...Wrote 20 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_21
+acc 301440
+acc 374241
+acc 395861
+acc 417792
+acc 423522
+acc 420529
+acc 425088
+acc 435252
+cpu 430508
+cpu 449397
+cpu 487656
+cpu 496975
+cpu 513072
+cpu 516964
+cpu 476320
+cpu 553104
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_24...
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_23...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (511 nodes, 510 edges) to (473 nodes, 472 edges): best local score = 3165 @ (510 470)
+aligned (506 nodes, 505 edges) to (478 nodes, 477 edges): best local score = 3488 @ (505 477)
+aligned (544 nodes, 586 edges) to (490 nodes, 489 edges): best local score = 3510 @ (542 488)
+aligned (559 nodes, 612 edges) to (499 nodes, 498 edges): best local score = 3957 @ (558 497)
+aligned (598 nodes, 692 edges) to (494 nodes, 493 edges): best local score = 3989 @ (596 493)
+aligned (580 nodes, 659 edges) to (509 nodes, 508 edges): best local score = 3898 @ (579 508)
+aligned (618 nodes, 727 edges) to (503 nodes, 502 edges): best local score = 4111 @ (616 502)
+aligned (609 nodes, 718 edges) to (504 nodes, 503 edges): best local score = 4054 @ (608 503)
+aligned (638 nodes, 766 edges) to (501 nodes, 500 edges): best local score = 4210 @ (636 500)
+aligned (630 nodes, 759 edges) to (494 nodes, 493 edges): best local score = 4114 @ (629 493)
+aligned (640 nodes, 783 edges) to (491 nodes, 490 edges): best local score = 4008 @ (639 490)
+aligned (650 nodes, 790 edges) to (503 nodes, 502 edges): best local score = 4157 @ (648 502)
+aligned (653 nodes, 812 edges) to (499 nodes, 498 edges): best local score = 4225 @ (652 498)
+aligned (668 nodes, 823 edges) to (505 nodes, 504 edges): best local score = 4163 @ (666 504)
+aligned (662 nodes, 830 edges) to (510 nodes, 509 edges): best local score = 4264 @ (661 509)
+aligned (689 nodes, 864 edges) to (505 nodes, 504 edges): best local score = 4294 @ (687 504)
+aligned (678 nodes, 860 edges) to (45 nodes, 44 edges): best local score = 373 @ (61 44)
+aligned (681 nodes, 864 edges) to (496 nodes, 495 edges): best local score = 4095 @ (680 495)
+aligned (698 nodes, 882 edges) to (496 nodes, 495 edges): best local score = 3990 @ (696 495)
+aligned (693 nodes, 895 edges) to (505 nodes, 504 edges): best local score = 3952 @ (692 504)
+aligned (721 nodes, 925 edges) to (505 nodes, 504 edges): best local score = 4263 @ (719 502)
+aligned (726 nodes, 959 edges) to (504 nodes, 503 edges): best local score = 3863 @ (725 503)
+aligned (734 nodes, 952 edges) to (516 nodes, 515 edges): best local score = 4045 @ (730 515)
+aligned (760 nodes, 1029 edges) to (498 nodes, 497 edges): best local score = 4282 @ (756 497)
+aligned (767 nodes, 1012 edges) to (501 nodes, 500 edges): best local score = 3908 @ (763 500)
+aligned (765 nodes, 1040 edges) to (505 nodes, 504 edges): best local score = 4163 @ (761 504)
+aligned (805 nodes, 1082 edges) to (516 nodes, 515 edges): best local score = 4138 @ (801 515)
+aligned (782 nodes, 1073 edges) to (501 nodes, 500 edges): best local score = 4184 @ (780 500)
+aligned (834 nodes, 1134 edges) to (505 nodes, 504 edges): best local score = 4315 @ (829 504)
+aligned (800 nodes, 1106 edges) to (467 nodes, 466 edges): best local score = 3526 @ (796 466)
+aligned (847 nodes, 1161 edges) to (494 nodes, 493 edges): best local score = 3616 @ (843 493)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 17 sequences incuding consensus were bundled.
+
+...Wrote 19 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_24
+acc 241703
+acc 278941
+acc 295220
+acc 306936
+acc 311220
+acc 314240
+acc 325847
+acc 337620
+acc 30510
+acc 337776
+acc 349965
+acc 365904
+acc 378480
+acc 386325
+acc 391782
+acc 373600
+aligned (898 nodes, 1262 edges) to (499 nodes, 498 edges): best local score = 4330 @ (894 498)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 12 sequences incuding consensus were bundled.
+
+...Wrote 19 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_23
+acc 241868
+acc 266560
+acc 295412
+acc 310854
+acc 319638
+acc 326950
+acc 337340
+acc 347945
+acc 346208
+acc 364105
+acc 378744
+acc 384267
+acc 415380
+acc 421170
+acc 418418
+acc 448102
+...Read 16 sequences from sequence file ../../../gendp-datasets/poa/poa_26...
+...Read 16 sequences from sequence file ../../../gendp-datasets/poa/poa_25...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (484 nodes, 483 edges) to (504 nodes, 503 edges): best local score = 3679 @ (483 503)
+aligned (529 nodes, 528 edges) to (505 nodes, 504 edges): best local score = 3538 @ (528 504)
+aligned (527 nodes, 554 edges) to (502 nodes, 501 edges): best local score = 3705 @ (522 501)
+aligned (581 nodes, 632 edges) to (483 nodes, 482 edges): best local score = 3690 @ (580 482)
+aligned (571 nodes, 634 edges) to (446 nodes, 445 edges): best local score = 3087 @ (570 445)
+aligned (607 nodes, 694 edges) to (492 nodes, 491 edges): best local score = 4017 @ (606 491)
+aligned (617 nodes, 727 edges) to (511 nodes, 510 edges): best local score = 3767 @ (616 510)
+aligned (629 nodes, 740 edges) to (489 nodes, 488 edges): best local score = 3805 @ (628 488)
+aligned (658 nodes, 802 edges) to (518 nodes, 517 edges): best local score = 3726 @ (657 517)
+aligned (661 nodes, 806 edges) to (485 nodes, 484 edges): best local score = 3444 @ (660 484)
+aligned (714 nodes, 897 edges) to (490 nodes, 489 edges): best local score = 4033 @ (713 489)
+aligned (717 nodes, 911 edges) to (497 nodes, 496 edges): best local score = 4208 @ (716 496)
+aligned (723 nodes, 923 edges) to (489 nodes, 488 edges): best local score = 3883 @ (718 488)
+aligned (732 nodes, 941 edges) to (502 nodes, 501 edges): best local score = 4081 @ (731 501)
+aligned (749 nodes, 979 edges) to (497 nodes, 496 edges): best local score = 4050 @ (748 496)
+aligned (755 nodes, 987 edges) to (500 nodes, 499 edges): best local score = 4314 @ (754 499)
+aligned (763 nodes, 1012 edges) to (512 nodes, 511 edges): best local score = 4132 @ (758 511)
+aligned (767 nodes, 1012 edges) to (490 nodes, 489 edges): best local score = 4183 @ (766 489)
+aligned (784 nodes, 1052 edges) to (498 nodes, 497 edges): best local score = 4147 @ (783 497)
+aligned (779 nodes, 1038 edges) to (500 nodes, 499 edges): best local score = 4247 @ (778 499)
+aligned (791 nodes, 1071 edges) to (485 nodes, 484 edges): best local score = 4085 @ (790 484)
+aligned (794 nodes, 1066 edges) to (499 nodes, 498 edges): best local score = 4364 @ (793 498)
+aligned (795 nodes, 1084 edges) to (495 nodes, 494 edges): best local score = 3854 @ (794 494)
+aligned (800 nodes, 1079 edges) to (493 nodes, 492 edges): best local score = 3965 @ (799 492)
+aligned (821 nodes, 1137 edges) to (503 nodes, 502 edges): best local score = 4211 @ (820 502)
+aligned (834 nodes, 1141 edges) to (489 nodes, 488 edges): best local score = 4240 @ (833 488)
+aligned (832 nodes, 1159 edges) to (486 nodes, 485 edges): best local score = 3941 @ (831 485)
+aligned (844 nodes, 1162 edges) to (495 nodes, 494 edges): best local score = 4211 @ (843 494)
+aligned (852 nodes, 1197 edges) to (480 nodes, 479 edges): best local score = 3933 @ (851 479)
+aligned (861 nodes, 1195 edges) to (533 nodes, 532 edges): best local score = 3857 @ (860 532)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 16 sequences incuding consensus were bundled.
+
+...Wrote 19 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_25
+acc 243936
+acc 264554
+acc 254666
+acc 315287
+acc 340844
+acc 349860
+acc 353547
+acc 372253
+acc 390656
+acc 390432
+acc 383635
+acc 393525
+acc 412963
+acc 404352
+acc 408960
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 16 sequences incuding consensus were bundled.
+
+...Wrote 19 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_26
+acc 267145
+acc 280623
+acc 298644
+acc 307581
+acc 320585
+acc 356349
+acc 367464
+acc 377500
+acc 375830
+acc 389500
+acc 396206
+acc 394400
+acc 407826
+acc 417780
+acc 458913
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_28...
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_27...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (489 nodes, 488 edges) to (478 nodes, 477 edges): best local score = 3057 @ (488 477)
+aligned (487 nodes, 486 edges) to (505 nodes, 504 edges): best local score = 3472 @ (484 503)
+aligned (542 nodes, 594 edges) to (502 nodes, 501 edges): best local score = 3816 @ (541 501)
+aligned (540 nodes, 578 edges) to (479 nodes, 478 edges): best local score = 3391 @ (537 476)
+aligned (576 nodes, 650 edges) to (497 nodes, 496 edges): best local score = 3950 @ (572 496)
+aligned (569 nodes, 648 edges) to (502 nodes, 501 edges): best local score = 3606 @ (567 501)
+aligned (593 nodes, 687 edges) to (503 nodes, 502 edges): best local score = 3683 @ (589 502)
+aligned (614 nodes, 728 edges) to (504 nodes, 503 edges): best local score = 3841 @ (613 503)
+aligned (633 nodes, 765 edges) to (502 nodes, 501 edges): best local score = 4038 @ (629 501)
+aligned (642 nodes, 780 edges) to (503 nodes, 502 edges): best local score = 3989 @ (641 502)
+aligned (646 nodes, 794 edges) to (503 nodes, 502 edges): best local score = 4055 @ (642 502)
+aligned (660 nodes, 816 edges) to (495 nodes, 494 edges): best local score = 4025 @ (659 494)
+aligned (662 nodes, 825 edges) to (500 nodes, 499 edges): best local score = 3924 @ (658 499)
+aligned (668 nodes, 838 edges) to (494 nodes, 493 edges): best local score = 4008 @ (667 493)
+aligned (676 nodes, 852 edges) to (663 nodes, 662 edges): best local score = 3083 @ (672 662)
+aligned (675 nodes, 857 edges) to (499 nodes, 498 edges): best local score = 3985 @ (674 498)
+aligned (690 nodes, 889 edges) to (507 nodes, 506 edges): best local score = 3906 @ (689 506)
+aligned (849 nodes, 1052 edges) to (508 nodes, 507 edges): best local score = 3840 @ (845 507)
+aligned (719 nodes, 942 edges) to (489 nodes, 488 edges): best local score = 3894 @ (718 488)
+aligned (882 nodes, 1114 edges) to (489 nodes, 488 edges): best local score = 3862 @ (878 488)
+aligned (731 nodes, 973 edges) to (87 nodes, 86 edges): best local score = 686 @ (121 86)
+aligned (736 nodes, 982 edges) to (503 nodes, 502 edges): best local score = 4056 @ (735 502)
+aligned (898 nodes, 1147 edges) to (501 nodes, 500 edges): best local score = 3885 @ (894 500)
+aligned (752 nodes, 1011 edges) to (502 nodes, 501 edges): best local score = 4077 @ (751 501)
+aligned (928 nodes, 1202 edges) to (494 nodes, 493 edges): best local score = 3902 @ (924 493)
+aligned (768 nodes, 1041 edges) to (498 nodes, 497 edges): best local score = 3755 @ (767 497)
+aligned (956 nodes, 1253 edges) to (515 nodes, 514 edges): best local score = 4131 @ (952 514)
+aligned (805 nodes, 1118 edges) to (502 nodes, 501 edges): best local score = 3891 @ (804 501)
+aligned (832 nodes, 1165 edges) to (493 nodes, 492 edges): best local score = 3720 @ (831 492)
+aligned (977 nodes, 1294 edges) to (502 nodes, 501 edges): best local score = 4106 @ (973 501)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 17 sequences incuding consensus were bundled.
+
+...Wrote 19 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_28
+acc 233742
+acc 272084
+acc 285638
+acc 309456
+acc 322926
+acc 326700
+acc 329992
+acc 336825
+acc 349830
+acc 351591
+acc 63597
+acc 370208
+acc 377504
+acc 382464
+acc 404110
+acc 410176
+aligned (991 nodes, 1322 edges) to (503 nodes, 502 edges): best local score = 4065 @ (982 500)
+aligned (1012 nodes, 1360 edges) to (437 nodes, 436 edges): best local score = 3602 @ (1004 436)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 17 sequences incuding consensus were bundled.
+
+...Wrote 19 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_27
+acc 245935
+acc 258660
+acc 286272
+acc 298279
+acc 317766
+acc 324938
+acc 331000
+acc 448188
+acc 431292
+acc 431298
+acc 449898
+acc 458432
+acc 492340
+acc 490454
+acc 498473
+acc 442244
+...Read 18 sequences from sequence file ../../../gendp-datasets/poa/poa_30...
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_29...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (502 nodes, 501 edges) to (479 nodes, 478 edges): best local score = 3445 @ (501 478)
+aligned (505 nodes, 504 edges) to (493 nodes, 492 edges): best local score = 3467 @ (503 492)
+aligned (535 nodes, 571 edges) to (481 nodes, 480 edges): best local score = 3561 @ (533 480)
+aligned (552 nodes, 596 edges) to (485 nodes, 484 edges): best local score = 3591 @ (551 484)
+aligned (567 nodes, 644 edges) to (496 nodes, 495 edges): best local score = 3905 @ (565 495)
+aligned (577 nodes, 651 edges) to (499 nodes, 498 edges): best local score = 3786 @ (576 498)
+aligned (588 nodes, 687 edges) to (509 nodes, 508 edges): best local score = 3896 @ (587 506)
+aligned (605 nodes, 708 edges) to (489 nodes, 488 edges): best local score = 3780 @ (604 488)
+aligned (625 nodes, 751 edges) to (496 nodes, 495 edges): best local score = 3973 @ (621 495)
+aligned (625 nodes, 756 edges) to (508 nodes, 507 edges): best local score = 4131 @ (624 506)
+aligned (645 nodes, 790 edges) to (496 nodes, 495 edges): best local score = 4109 @ (644 495)
+aligned (636 nodes, 779 edges) to (499 nodes, 498 edges): best local score = 4059 @ (634 498)
+aligned (654 nodes, 812 edges) to (491 nodes, 490 edges): best local score = 4045 @ (651 490)
+aligned (645 nodes, 799 edges) to (500 nodes, 499 edges): best local score = 4047 @ (643 499)
+aligned (666 nodes, 839 edges) to (495 nodes, 494 edges): best local score = 4029 @ (665 489)
+aligned (658 nodes, 826 edges) to (494 nodes, 493 edges): best local score = 4028 @ (656 493)
+aligned (686 nodes, 873 edges) to (491 nodes, 490 edges): best local score = 3916 @ (685 490)
+aligned (665 nodes, 845 edges) to (490 nodes, 489 edges): best local score = 3735 @ (663 489)
+aligned (706 nodes, 912 edges) to (492 nodes, 491 edges): best local score = 4035 @ (699 491)
+aligned (695 nodes, 903 edges) to (516 nodes, 515 edges): best local score = 3844 @ (693 515)
+aligned (721 nodes, 944 edges) to (498 nodes, 497 edges): best local score = 4027 @ (712 497)
+aligned (734 nodes, 970 edges) to (498 nodes, 497 edges): best local score = 3947 @ (732 497)
+aligned (743 nodes, 981 edges) to (495 nodes, 494 edges): best local score = 4082 @ (734 494)
+aligned (755 nodes, 1007 edges) to (506 nodes, 505 edges): best local score = 3818 @ (753 505)
+aligned (761 nodes, 1016 edges) to (484 nodes, 483 edges): best local score = 3764 @ (752 483)
+aligned (789 nodes, 1065 edges) to (494 nodes, 493 edges): best local score = 3994 @ (787 493)
+aligned (792 nodes, 1075 edges) to (502 nodes, 501 edges): best local score = 4074 @ (784 501)
+aligned (803 nodes, 1093 edges) to (543 nodes, 542 edges): best local score = 3452 @ (802 540)
+aligned (811 nodes, 1109 edges) to (499 nodes, 498 edges): best local score = 4235 @ (804 498)
+aligned (895 nodes, 1241 edges) to (467 nodes, 466 edges): best local score = 3488 @ (885 466)
+aligned (820 nodes, 1127 edges) to (99 nodes, 98 edges): best local score = 816 @ (812 98)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 17 sequences incuding consensus were bundled.
+
+...Wrote 18 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_29
+acc 240458
+acc 257335
+acc 281232
+acc 299292
+acc 310000
+acc 319920
+acc 321114
+acc 329670
+acc 336826
+acc 347352
+acc 359058
+acc 367785
+acc 368324
+acc 397584
+acc 404689
+acc 81180
+aligned (921 nodes, 1296 edges) to (487 nodes, 486 edges): best local score = 3856 @ (913 486)
+aligned (945 nodes, 1344 edges) to (231 nodes, 230 edges): best local score = 1730 @ (942 230)
+*** WARNING: bundling ended prematurely after 4 bundles.
+No sequences fit inside this last bundle.
+A total of 18 sequences incuding consensus were bundled.
+
+...Wrote 22 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_30
+acc 248965
+acc 267720
+acc 287923
+acc 295845
+acc 317500
+acc 317364
+acc 322500
+acc 325052
+acc 325850
+acc 358620
+acc 365532
+acc 382030
+acc 389766
+acc 436029
+acc 417965
+acc 448527
+acc 218295
+...Read 19 sequences from sequence file ../../../gendp-datasets/poa/poa_31...
+...Read 20 sequences from sequence file ../../../gendp-datasets/poa/poa_32...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (482 nodes, 481 edges) to (503 nodes, 502 edges): best local score = 3243 @ (479 498)
+aligned (504 nodes, 503 edges) to (488 nodes, 487 edges): best local score = 3115 @ (503 486)
+aligned (550 nodes, 598 edges) to (470 nodes, 469 edges): best local score = 3327 @ (545 467)
+aligned (555 nodes, 596 edges) to (483 nodes, 482 edges): best local score = 3546 @ (554 482)
+aligned (579 nodes, 664 edges) to (488 nodes, 487 edges): best local score = 3568 @ (578 487)
+aligned (586 nodes, 655 edges) to (504 nodes, 503 edges): best local score = 3839 @ (585 501)
+aligned (617 nodes, 742 edges) to (510 nodes, 509 edges): best local score = 3904 @ (616 507)
+aligned (615 nodes, 708 edges) to (504 nodes, 503 edges): best local score = 3864 @ (612 503)
+aligned (641 nodes, 786 edges) to (481 nodes, 480 edges): best local score = 3734 @ (638 480)
+aligned (640 nodes, 754 edges) to (499 nodes, 498 edges): best local score = 3987 @ (638 498)
+aligned (665 nodes, 835 edges) to (497 nodes, 496 edges): best local score = 4052 @ (656 494)
+aligned (651 nodes, 778 edges) to (509 nodes, 508 edges): best local score = 3873 @ (648 508)
+aligned (676 nodes, 856 edges) to (502 nodes, 501 edges): best local score = 3982 @ (671 501)
+aligned (681 nodes, 833 edges) to (500 nodes, 499 edges): best local score = 3936 @ (678 499)
+aligned (698 nodes, 895 edges) to (498 nodes, 497 edges): best local score = 4028 @ (693 497)
+aligned (698 nodes, 868 edges) to (35 nodes, 34 edges): best local score = 295 @ (50 34)
+aligned (698 nodes, 868 edges) to (492 nodes, 491 edges): best local score = 3879 @ (696 491)
+aligned (715 nodes, 928 edges) to (496 nodes, 495 edges): best local score = 4113 @ (710 495)
+aligned (714 nodes, 899 edges) to (489 nodes, 488 edges): best local score = 3728 @ (711 488)
+aligned (721 nodes, 942 edges) to (519 nodes, 518 edges): best local score = 3853 @ (716 518)
+aligned (737 nodes, 949 edges) to (494 nodes, 493 edges): best local score = 4015 @ (734 493)
+aligned (762 nodes, 1009 edges) to (494 nodes, 493 edges): best local score = 4098 @ (757 493)
+aligned (747 nodes, 971 edges) to (444 nodes, 443 edges): best local score = 3627 @ (672 443)
+aligned (753 nodes, 985 edges) to (500 nodes, 499 edges): best local score = 4013 @ (751 499)
+aligned (770 nodes, 1026 edges) to (499 nodes, 498 edges): best local score = 3799 @ (765 498)
+aligned (764 nodes, 1007 edges) to (504 nodes, 503 edges): best local score = 4006 @ (760 503)
+aligned (805 nodes, 1088 edges) to (502 nodes, 501 edges): best local score = 4038 @ (800 501)
+aligned (778 nodes, 1037 edges) to (495 nodes, 494 edges): best local score = 4002 @ (775 494)
+aligned (825 nodes, 1124 edges) to (510 nodes, 509 edges): best local score = 4246 @ (820 509)
+aligned (789 nodes, 1061 edges) to (489 nodes, 488 edges): best local score = 3831 @ (785 488)
+aligned (833 nodes, 1139 edges) to (502 nodes, 501 edges): best local score = 4128 @ (828 501)
+aligned (804 nodes, 1094 edges) to (499 nodes, 498 edges): best local score = 3921 @ (801 498)
+aligned (848 nodes, 1165 edges) to (504 nodes, 503 edges): best local score = 3787 @ (843 503)
+aligned (824 nodes, 1133 edges) to (493 nodes, 492 edges): best local score = 3786 @ (821 492)
+aligned (887 nodes, 1236 edges) to (490 nodes, 489 edges): best local score = 3875 @ (882 489)
+aligned (852 nodes, 1189 edges) to (367 nodes, 366 edges): best local score = 2943 @ (849 366)
+aligned (908 nodes, 1274 edges) to (33 nodes, 32 edges): best local score = 260 @ (903 32)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 19 sequences incuding consensus were bundled.
+
+...Wrote 22 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_31
+acc 242446
+acc 258500
+acc 282552
+acc 314670
+acc 308321
+acc 330505
+acc 339352
+acc 347604
+acc 354640
+acc 374199
+acc 376428
+acc 384230
+acc 404110
+acc 420750
+acc 418166
+acc 427392
+acc 434630
+acc 29964
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 20 sequences incuding consensus were bundled.
+
+...Wrote 22 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_32
+acc 245952
+acc 268065
+acc 295344
+acc 309960
+acc 319360
+acc 331359
+acc 340500
+acc 24430
+acc 343416
+acc 349146
+acc 364078
+acc 331668
+acc 376500
+acc 385056
+acc 385110
+acc 385821
+acc 401196
+acc 406232
+acc 312684
+...Read 19 sequences from sequence file ../../../gendp-datasets/poa/poa_34...
+...Read 19 sequences from sequence file ../../../gendp-datasets/poa/poa_33...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (494 nodes, 493 edges) to (499 nodes, 498 edges): best local score = 3667 @ (491 497)
+aligned (504 nodes, 503 edges) to (500 nodes, 499 edges): best local score = 3818 @ (503 499)
+aligned (527 nodes, 555 edges) to (486 nodes, 485 edges): best local score = 3795 @ (525 485)
+aligned (522 nodes, 547 edges) to (500 nodes, 499 edges): best local score = 3776 @ (521 499)
+aligned (539 nodes, 584 edges) to (509 nodes, 508 edges): best local score = 3659 @ (537 508)
+aligned (547 nodes, 598 edges) to (495 nodes, 494 edges): best local score = 3663 @ (546 494)
+aligned (575 nodes, 650 edges) to (476 nodes, 475 edges): best local score = 3617 @ (573 475)
+aligned (580 nodes, 664 edges) to (483 nodes, 482 edges): best local score = 3860 @ (579 482)
+aligned (591 nodes, 689 edges) to (499 nodes, 498 edges): best local score = 3916 @ (589 498)
+aligned (591 nodes, 691 edges) to (499 nodes, 498 edges): best local score = 4121 @ (590 498)
+aligned (605 nodes, 718 edges) to (489 nodes, 488 edges): best local score = 3924 @ (603 488)
+aligned (599 nodes, 709 edges) to (508 nodes, 507 edges): best local score = 3926 @ (598 507)
+aligned (619 nodes, 744 edges) to (490 nodes, 489 edges): best local score = 3998 @ (617 489)
+aligned (622 nodes, 752 edges) to (505 nodes, 504 edges): best local score = 4083 @ (621 504)
+aligned (625 nodes, 759 edges) to (512 nodes, 511 edges): best local score = 4008 @ (622 509)
+aligned (637 nodes, 778 edges) to (490 nodes, 489 edges): best local score = 3903 @ (636 489)
+aligned (647 nodes, 798 edges) to (501 nodes, 500 edges): best local score = 3917 @ (643 500)
+aligned (651 nodes, 807 edges) to (492 nodes, 491 edges): best local score = 4075 @ (650 491)
+aligned (665 nodes, 834 edges) to (500 nodes, 499 edges): best local score = 3957 @ (661 499)
+aligned (658 nodes, 822 edges) to (506 nodes, 505 edges): best local score = 3647 @ (657 505)
+aligned (682 nodes, 863 edges) to (483 nodes, 482 edges): best local score = 3950 @ (678 482)
+aligned (703 nodes, 900 edges) to (492 nodes, 491 edges): best local score = 4059 @ (702 491)
+aligned (685 nodes, 875 edges) to (477 nodes, 476 edges): best local score = 3663 @ (681 476)
+aligned (710 nodes, 918 edges) to (496 nodes, 495 edges): best local score = 4017 @ (709 495)
+aligned (703 nodes, 915 edges) to (500 nodes, 499 edges): best local score = 4060 @ (699 499)
+aligned (728 nodes, 949 edges) to (513 nodes, 512 edges): best local score = 3945 @ (725 508)
+aligned (714 nodes, 934 edges) to (495 nodes, 494 edges): best local score = 3948 @ (709 494)
+aligned (756 nodes, 1000 edges) to (494 nodes, 493 edges): best local score = 4111 @ (751 493)
+aligned (730 nodes, 968 edges) to (494 nodes, 493 edges): best local score = 3862 @ (726 493)
+aligned (763 nodes, 1012 edges) to (497 nodes, 496 edges): best local score = 3788 @ (761 494)
+aligned (754 nodes, 1015 edges) to (500 nodes, 499 edges): best local score = 4069 @ (750 499)
+aligned (794 nodes, 1072 edges) to (482 nodes, 481 edges): best local score = 3837 @ (786 481)
+aligned (765 nodes, 1034 edges) to (488 nodes, 487 edges): best local score = 3920 @ (761 487)
+aligned (810 nodes, 1105 edges) to (495 nodes, 494 edges): best local score = 4135 @ (802 494)
+aligned (778 nodes, 1062 edges) to (473 nodes, 472 edges): best local score = 3877 @ (774 472)
+aligned (814 nodes, 1115 edges) to (483 nodes, 482 edges): best local score = 3645 @ (806 482)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 19 sequences incuding consensus were bundled.
+
+...Wrote 20 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_33
+acc 246506
+acc 256122
+acc 274351
+acc 273700
+acc 294909
+acc 295845
+acc 303310
+acc 320000
+acc 324147
+acc 332500
+acc 329406
+acc 326745
+acc 351500
+acc 353430
+acc 360620
+acc 377000
+acc 373320
+acc 367994
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 19 sequences incuding consensus were bundled.
+
+...Wrote 21 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_34
+acc 252000
+acc 261000
+acc 270765
+acc 280140
+acc 294909
+acc 304292
+acc 314110
+acc 312130
+acc 320292
+acc 332948
+acc 345876
+acc 352160
+acc 373464
+acc 373464
+acc 379211
+acc 382708
+acc 400950
+acc 393162
+...Read 20 sequences from sequence file ../../../gendp-datasets/poa/poa_35...
+...Read 21 sequences from sequence file ../../../gendp-datasets/poa/poa_36...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (495 nodes, 494 edges) to (495 nodes, 494 edges): best local score = 3442 @ (488 491)
+aligned (500 nodes, 499 edges) to (503 nodes, 502 edges): best local score = 3541 @ (499 502)
+aligned (543 nodes, 583 edges) to (489 nodes, 488 edges): best local score = 3494 @ (542 488)
+aligned (553 nodes, 588 edges) to (505 nodes, 504 edges): best local score = 3733 @ (552 504)
+aligned (582 nodes, 657 edges) to (492 nodes, 491 edges): best local score = 3891 @ (581 491)
+aligned (587 nodes, 654 edges) to (490 nodes, 489 edges): best local score = 3757 @ (586 489)
+aligned (600 nodes, 698 edges) to (501 nodes, 500 edges): best local score = 3751 @ (597 500)
+aligned (605 nodes, 693 edges) to (496 nodes, 495 edges): best local score = 3912 @ (604 495)
+aligned (631 nodes, 748 edges) to (496 nodes, 495 edges): best local score = 3954 @ (627 495)
+aligned (619 nodes, 724 edges) to (498 nodes, 497 edges): best local score = 3861 @ (618 497)
+aligned (645 nodes, 778 edges) to (490 nodes, 489 edges): best local score = 4065 @ (644 489)
+aligned (636 nodes, 762 edges) to (496 nodes, 495 edges): best local score = 3847 @ (635 492)
+aligned (649 nodes, 790 edges) to (503 nodes, 502 edges): best local score = 3940 @ (648 502)
+aligned (655 nodes, 800 edges) to (497 nodes, 496 edges): best local score = 4097 @ (651 496)
+aligned (669 nodes, 827 edges) to (488 nodes, 487 edges): best local score = 3888 @ (663 484)
+aligned (659 nodes, 809 edges) to (515 nodes, 514 edges): best local score = 3941 @ (655 514)
+aligned (685 nodes, 860 edges) to (500 nodes, 499 edges): best local score = 4007 @ (682 499)
+aligned (684 nodes, 854 edges) to (499 nodes, 498 edges): best local score = 3921 @ (673 498)
+aligned (705 nodes, 894 edges) to (504 nodes, 503 edges): best local score = 4034 @ (701 503)
+aligned (708 nodes, 896 edges) to (501 nodes, 500 edges): best local score = 4051 @ (704 500)
+aligned (720 nodes, 924 edges) to (500 nodes, 499 edges): best local score = 4079 @ (716 499)
+aligned (719 nodes, 916 edges) to (489 nodes, 488 edges): best local score = 3866 @ (712 487)
+aligned (732 nodes, 950 edges) to (495 nodes, 494 edges): best local score = 3852 @ (728 494)
+aligned (736 nodes, 947 edges) to (493 nodes, 492 edges): best local score = 4014 @ (731 492)
+aligned (755 nodes, 993 edges) to (494 nodes, 493 edges): best local score = 3896 @ (751 493)
+aligned (746 nodes, 969 edges) to (499 nodes, 498 edges): best local score = 4091 @ (741 498)
+aligned (779 nodes, 1035 edges) to (490 nodes, 489 edges): best local score = 4095 @ (775 489)
+aligned (753 nodes, 986 edges) to (500 nodes, 499 edges): best local score = 4062 @ (748 499)
+aligned (786 nodes, 1050 edges) to (500 nodes, 499 edges): best local score = 3961 @ (782 499)
+aligned (762 nodes, 1007 edges) to (487 nodes, 486 edges): best local score = 3911 @ (757 486)
+aligned (815 nodes, 1098 edges) to (500 nodes, 499 edges): best local score = 3941 @ (811 499)
+aligned (771 nodes, 1028 edges) to (519 nodes, 518 edges): best local score = 3915 @ (766 518)
+aligned (802 nodes, 1079 edges) to (508 nodes, 507 edges): best local score = 4017 @ (797 507)
+aligned (837 nodes, 1142 edges) to (493 nodes, 492 edges): best local score = 4118 @ (833 492)
+aligned (825 nodes, 1119 edges) to (503 nodes, 502 edges): best local score = 3875 @ (820 502)
+aligned (846 nodes, 1157 edges) to (473 nodes, 472 edges): best local score = 3682 @ (842 472)
+aligned (851 nodes, 1166 edges) to (263 nodes, 262 edges): best local score = 2081 @ (846 262)
+aligned (868 nodes, 1203 edges) to (474 nodes, 473 edges): best local score = 3899 @ (864 472)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 20 sequences incuding consensus were bundled.
+
+...Wrote 22 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_35
+acc 251500
+acc 279265
+acc 287630
+acc 300080
+acc 308262
+acc 315456
+acc 325535
+acc 339385
+acc 341316
+acc 354708
+acc 351591
+acc 362848
+acc 372254
+acc 376500
+acc 371094
+acc 400149
+acc 407416
+acc 414975
+acc 223813
+aligned (877 nodes, 1222 edges) to (388 nodes, 387 edges): best local score = 3120 @ (872 387)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 21 sequences incuding consensus were bundled.
+
+...Wrote 22 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_36
+acc 245025
+acc 265527
+acc 286344
+acc 300600
+acc 312976
+acc 316050
+acc 326447
+acc 326472
+acc 342500
+acc 355320
+acc 360000
+acc 362340
+acc 372970
+acc 381710
+acc 393000
+acc 407500
+acc 412641
+acc 400158
+acc 411432
+acc 340276
+...Read 22 sequences from sequence file ../../../gendp-datasets/poa/poa_37...
+...Read 21 sequences from sequence file ../../../gendp-datasets/poa/poa_38...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (485 nodes, 484 edges) to (492 nodes, 491 edges): best local score = 3762 @ (484 491)
+aligned (501 nodes, 500 edges) to (494 nodes, 493 edges): best local score = 3524 @ (500 493)
+aligned (522 nodes, 551 edges) to (495 nodes, 494 edges): best local score = 3521 @ (521 494)
+aligned (542 nodes, 588 edges) to (471 nodes, 470 edges): best local score = 3562 @ (541 470)
+aligned (572 nodes, 640 edges) to (487 nodes, 486 edges): best local score = 3683 @ (571 486)
+aligned (569 nodes, 647 edges) to (493 nodes, 492 edges): best local score = 3778 @ (568 492)
+aligned (610 nodes, 707 edges) to (489 nodes, 488 edges): best local score = 3773 @ (609 488)
+aligned (596 nodes, 706 edges) to (327 nodes, 326 edges): best local score = 2553 @ (377 326)
+aligned (616 nodes, 742 edges) to (498 nodes, 497 edges): best local score = 3995 @ (615 497)
+aligned (646 nodes, 774 edges) to (505 nodes, 504 edges): best local score = 4126 @ (644 504)
+aligned (637 nodes, 781 edges) to (491 nodes, 490 edges): best local score = 4145 @ (636 490)
+aligned (667 nodes, 811 edges) to (508 nodes, 507 edges): best local score = 4281 @ (666 507)
+aligned (647 nodes, 803 edges) to (484 nodes, 483 edges): best local score = 3888 @ (646 483)
+aligned (682 nodes, 836 edges) to (486 nodes, 485 edges): best local score = 4192 @ (680 485)
+aligned (670 nodes, 849 edges) to (492 nodes, 491 edges): best local score = 4173 @ (669 491)
+aligned (688 nodes, 850 edges) to (499 nodes, 498 edges): best local score = 4108 @ (687 498)
+aligned (678 nodes, 869 edges) to (500 nodes, 499 edges): best local score = 3998 @ (677 499)
+aligned (705 nodes, 887 edges) to (480 nodes, 479 edges): best local score = 3857 @ (704 479)
+aligned (698 nodes, 910 edges) to (424 nodes, 423 edges): best local score = 3490 @ (592 423)
+aligned (729 nodes, 934 edges) to (461 nodes, 460 edges): best local score = 3481 @ (728 460)
+aligned (717 nodes, 945 edges) to (502 nodes, 501 edges): best local score = 3984 @ (716 501)
+aligned (766 nodes, 1012 edges) to (482 nodes, 481 edges): best local score = 3630 @ (764 481)
+aligned (746 nodes, 994 edges) to (502 nodes, 501 edges): best local score = 4303 @ (745 501)
+aligned (812 nodes, 1094 edges) to (505 nodes, 504 edges): best local score = 4249 @ (811 504)
+aligned (754 nodes, 1010 edges) to (496 nodes, 495 edges): best local score = 4160 @ (753 495)
+aligned (828 nodes, 1124 edges) to (495 nodes, 494 edges): best local score = 4277 @ (827 494)
+aligned (765 nodes, 1035 edges) to (492 nodes, 491 edges): best local score = 4223 @ (764 491)
+aligned (834 nodes, 1138 edges) to (494 nodes, 493 edges): best local score = 4210 @ (833 493)
+aligned (770 nodes, 1048 edges) to (499 nodes, 498 edges): best local score = 4010 @ (769 498)
+aligned (848 nodes, 1164 edges) to (489 nodes, 488 edges): best local score = 4054 @ (847 486)
+aligned (793 nodes, 1093 edges) to (498 nodes, 497 edges): best local score = 4156 @ (792 497)
+aligned (863 nodes, 1197 edges) to (494 nodes, 493 edges): best local score = 4302 @ (861 493)
+aligned (808 nodes, 1124 edges) to (492 nodes, 491 edges): best local score = 4252 @ (807 491)
+aligned (811 nodes, 1134 edges) to (19 nodes, 18 edges): best local score = 138 @ (24 18)
+aligned (867 nodes, 1207 edges) to (497 nodes, 496 edges): best local score = 4275 @ (864 496)
+aligned (813 nodes, 1138 edges) to (519 nodes, 518 edges): best local score = 4326 @ (812 518)
+aligned (874 nodes, 1221 edges) to (493 nodes, 492 edges): best local score = 4226 @ (871 492)
+aligned (830 nodes, 1169 edges) to (481 nodes, 480 edges): best local score = 3616 @ (829 480)
+aligned (870 nodes, 1245 edges) to (38 nodes, 37 edges): best local score = 326 @ (869 37)
+aligned (883 nodes, 1242 edges) to (270 nodes, 269 edges): best local score = 2012 @ (880 269)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 22 sequences incuding consensus were bundled.
+
+...Wrote 25 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_37
+acc 247494
+acc 255282
+acc 280517
+acc 194892
+acc 306768
+acc 312767
+acc 313148
+acc 329640
+acc 339000
+acc 295952
+acc 359934
+acc 374492
+acc 373984
+acc 376380
+acc 384230
+acc 394914
+acc 397536
+acc 15409
+acc 421947
+acc 399230
+acc 33060
+cpu.
+aligned (914 nodes, 1299 edges) to (138 nodes, 137 edges): best local score = 1144 @ (912 137)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 21 sequences incuding consensus were bundled.
+
+...Wrote 24 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_38
+acc 238620
+acc 258390
+acc 278564
+acc 298290
+acc 326230
+acc 338836
+acc 331452
+acc 343312
+acc 338400
+acc 336069
+acc 369212
+acc 410060
+acc 409860
+acc 411996
+acc 414672
+acc 426322
+acc 430899
+acc 430882
+acc 238410
+cpu 126132
+...Read 23 sequences from sequence file ../../../gendp-datasets/poa/poa_39...
+...Read 23 sequences from sequence file ../../../gendp-datasets/poa/poa_40...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (500 nodes, 499 edges) to (496 nodes, 495 edges): best local score = 3559 @ (499 495)
+aligned (502 nodes, 501 edges) to (501 nodes, 500 edges): best local score = 3581 @ (501 500)
+aligned (543 nodes, 586 edges) to (497 nodes, 496 edges): best local score = 3168 @ (542 496)
+aligned (547 nodes, 587 edges) to (511 nodes, 510 edges): best local score = 3975 @ (546 510)
+aligned (623 nodes, 737 edges) to (485 nodes, 484 edges): best local score = 3517 @ (620 483)
+aligned (579 nodes, 643 edges) to (491 nodes, 490 edges): best local score = 3440 @ (577 487)
+aligned (629 nodes, 738 edges) to (504 nodes, 503 edges): best local score = 3752 @ (625 503)
+aligned (675 nodes, 834 edges) to (486 nodes, 485 edges): best local score = 4125 @ (673 485)
+aligned (673 nodes, 818 edges) to (482 nodes, 481 edges): best local score = 3829 @ (669 481)
+aligned (686 nodes, 857 edges) to (489 nodes, 488 edges): best local score = 3574 @ (683 484)
+aligned (694 nodes, 862 edges) to (489 nodes, 488 edges): best local score = 3765 @ (690 488)
+aligned (732 nodes, 950 edges) to (490 nodes, 489 edges): best local score = 4008 @ (727 489)
+aligned (728 nodes, 924 edges) to (494 nodes, 493 edges): best local score = 4070 @ (724 493)
+aligned (755 nodes, 993 edges) to (496 nodes, 495 edges): best local score = 4212 @ (749 495)
+aligned (739 nodes, 950 edges) to (484 nodes, 483 edges): best local score = 3937 @ (735 483)
+aligned (767 nodes, 1015 edges) to (506 nodes, 505 edges): best local score = 3990 @ (761 504)
+aligned (754 nodes, 985 edges) to (499 nodes, 498 edges): best local score = 3772 @ (749 498)
+aligned (801 nodes, 1074 edges) to (500 nodes, 499 edges): best local score = 4073 @ (794 499)
+aligned (788 nodes, 1050 edges) to (501 nodes, 500 edges): best local score = 4195 @ (783 500)
+aligned (820 nodes, 1112 edges) to (501 nodes, 500 edges): best local score = 4169 @ (813 500)
+aligned (805 nodes, 1078 edges) to (500 nodes, 499 edges): best local score = 4067 @ (801 499)
+aligned (839 nodes, 1145 edges) to (497 nodes, 496 edges): best local score = 4116 @ (832 496)
+aligned (826 nodes, 1121 edges) to (503 nodes, 502 edges): best local score = 4132 @ (822 502)
+aligned (860 nodes, 1181 edges) to (486 nodes, 485 edges): best local score = 3775 @ (854 485)
+aligned (844 nodes, 1154 edges) to (498 nodes, 497 edges): best local score = 3817 @ (840 497)
+aligned (894 nodes, 1250 edges) to (502 nodes, 501 edges): best local score = 4195 @ (892 501)
+aligned (889 nodes, 1234 edges) to (486 nodes, 485 edges): best local score = 4048 @ (884 485)
+aligned (910 nodes, 1281 edges) to (497 nodes, 496 edges): best local score = 4203 @ (902 495)
+aligned (897 nodes, 1254 edges) to (497 nodes, 496 edges): best local score = 4227 @ (887 496)
+aligned (924 nodes, 1308 edges) to (498 nodes, 497 edges): best local score = 4227 @ (916 497)
+aligned (906 nodes, 1272 edges) to (495 nodes, 494 edges): best local score = 4198 @ (902 494)
+aligned (936 nodes, 1330 edges) to (513 nodes, 512 edges): best local score = 4257 @ (928 512)
+aligned (914 nodes, 1289 edges) to (495 nodes, 494 edges): best local score = 4205 @ (906 494)
+aligned (956 nodes, 1365 edges) to (500 nodes, 499 edges): best local score = 4335 @ (949 499)
+aligned (920 nodes, 1304 edges) to (497 nodes, 496 edges): best local score = 4262 @ (916 496)
+aligned (962 nodes, 1379 edges) to (508 nodes, 507 edges): best local score = 4350 @ (956 506)
+aligned (924 nodes, 1314 edges) to (161 nodes, 160 edges): best local score = 1338 @ (283 160)
+aligned (925 nodes, 1317 edges) to (431 nodes, 430 edges): best local score = 3280 @ (753 430)
+aligned (972 nodes, 1396 edges) to (498 nodes, 497 edges): best local score = 4269 @ (964 497)
+aligned (957 nodes, 1370 edges) to (473 nodes, 472 edges): best local score = 3593 @ (953 472)
+aligned (983 nodes, 1418 edges) to (480 nodes, 479 edges): best local score = 3625 @ (975 476)
+aligned (994 nodes, 1442 edges) to (465 nodes, 464 edges): best local score = 3806 @ (990 464)
+aligned (1022 nodes, 1494 edges) to (402 nodes, 401 edges): best local score = 3274 @ (1008 401)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 18 sequences incuding consensus were bundled.
+
+...Wrote 26 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_40
+acc 251502
+acc 279517
+acc 284289
+acc 317016
+acc 324386
+acc 339366
+acc 359632
+acc 357676
+acc 376246
+acc 394788
+acc 402500
+acc 415478
+acc 420312
+acc 432054
+acc 445809
+acc 448470
+acc 452430
+acc 457240
+acc 148764
+acc 398675
+acc 452661
+acc 462210
+cpu.
+aligned (1044 nodes, 1534 edges) to (320 nodes, 319 edges): best local score = 2731 @ (1033 319)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 17 sequences incuding consensus were bundled.
+
+...Wrote 25 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_39
+acc 248000
+acc 269871
+acc 302155
+acc 328050
+acc 335454
+acc 358680
+acc 374480
+acc 388102
+acc 400500
+acc 410820
+acc 416983
+acc 417960
+acc 448788
+acc 452270
+acc 460152
+acc 480168
+acc 478000
+acc 488696
+acc 484056
+acc 471840
+acc 410844
+cpu 334080
+...Read 21 sequences from sequence file ../../../gendp-datasets/poa/poa_41...
+...Read 21 sequences from sequence file ../../../gendp-datasets/poa/poa_42...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (493 nodes, 492 edges) to (499 nodes, 498 edges): best local score = 3742 @ (492 498)
+aligned (489 nodes, 488 edges) to (492 nodes, 491 edges): best local score = 3446 @ (488 491)
+aligned (539 nodes, 578 edges) to (495 nodes, 494 edges): best local score = 3917 @ (535 494)
+aligned (532 nodes, 563 edges) to (498 nodes, 497 edges): best local score = 4101 @ (531 497)
+aligned (565 nodes, 625 edges) to (472 nodes, 471 edges): best local score = 3183 @ (564 470)
+aligned (550 nodes, 598 edges) to (491 nodes, 490 edges): best local score = 3049 @ (549 490)
+aligned (624 nodes, 735 edges) to (500 nodes, 499 edges): best local score = 4098 @ (623 498)
+aligned (636 nodes, 752 edges) to (508 nodes, 507 edges): best local score = 3689 @ (635 506)
+aligned (642 nodes, 772 edges) to (471 nodes, 470 edges): best local score = 3868 @ (640 470)
+aligned (685 nodes, 842 edges) to (483 nodes, 482 edges): best local score = 4011 @ (683 482)
+aligned (646 nodes, 791 edges) to (489 nodes, 488 edges): best local score = 3975 @ (644 488)
+aligned (698 nodes, 872 edges) to (487 nodes, 486 edges): best local score = 3661 @ (694 486)
+aligned (662 nodes, 826 edges) to (500 nodes, 499 edges): best local score = 4144 @ (661 499)
+aligned (736 nodes, 955 edges) to (492 nodes, 491 edges): best local score = 4112 @ (734 491)
+aligned (678 nodes, 851 edges) to (509 nodes, 508 edges): best local score = 4213 @ (676 508)
+aligned (750 nodes, 985 edges) to (494 nodes, 493 edges): best local score = 4241 @ (748 493)
+aligned (694 nodes, 879 edges) to (499 nodes, 498 edges): best local score = 3937 @ (692 498)
+aligned (760 nodes, 1006 edges) to (504 nodes, 503 edges): best local score = 4071 @ (758 503)
+aligned (721 nodes, 929 edges) to (501 nodes, 500 edges): best local score = 3982 @ (718 500)
+aligned (784 nodes, 1048 edges) to (505 nodes, 504 edges): best local score = 4039 @ (782 504)
+aligned (747 nodes, 979 edges) to (501 nodes, 500 edges): best local score = 4102 @ (744 500)
+aligned (810 nodes, 1099 edges) to (482 nodes, 481 edges): best local score = 3912 @ (808 481)
+aligned (764 nodes, 1011 edges) to (502 nodes, 501 edges): best local score = 4223 @ (762 501)
+aligned (830 nodes, 1137 edges) to (494 nodes, 493 edges): best local score = 4266 @ (828 493)
+aligned (774 nodes, 1031 edges) to (470 nodes, 469 edges): best local score = 3565 @ (772 469)
+aligned (839 nodes, 1155 edges) to (512 nodes, 511 edges): best local score = 4371 @ (837 511)
+aligned (811 nodes, 1104 edges) to (495 nodes, 494 edges): best local score = 4061 @ (808 494)
+aligned (848 nodes, 1176 edges) to (493 nodes, 492 edges): best local score = 3778 @ (844 492)
+aligned (828 nodes, 1137 edges) to (494 nodes, 493 edges): best local score = 4025 @ (826 493)
+aligned (893 nodes, 1257 edges) to (498 nodes, 497 edges): best local score = 4369 @ (891 497)
+aligned (846 nodes, 1174 edges) to (499 nodes, 498 edges): best local score = 4079 @ (844 498)
+aligned (897 nodes, 1266 edges) to (501 nodes, 500 edges): best local score = 4212 @ (895 500)
+aligned (864 nodes, 1213 edges) to (518 nodes, 517 edges): best local score = 3969 @ (862 517)
+aligned (910 nodes, 1295 edges) to (494 nodes, 493 edges): best local score = 4297 @ (908 493)
+aligned (907 nodes, 1276 edges) to (499 nodes, 498 edges): best local score = 4177 @ (906 498)
+aligned (918 nodes, 1312 edges) to (493 nodes, 492 edges): best local score = 4131 @ (916 492)
+aligned (915 nodes, 1296 edges) to (484 nodes, 483 edges): best local score = 3981 @ (913 483)
+aligned (935 nodes, 1343 edges) to (492 nodes, 491 edges): best local score = 4284 @ (933 491)
+aligned (932 nodes, 1330 edges) to (496 nodes, 495 edges): best local score = 3987 @ (929 495)
+aligned (940 nodes, 1355 edges) to (481 nodes, 480 edges): best local score = 3851 @ (938 480)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 18 sequences incuding consensus were bundled.
+
+...Wrote 24 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_42
+acc 240588
+acc 266805
+acc 266680
+acc 312000
+acc 302382
+acc 315894
+acc 331000
+acc 345102
+acc 346306
+acc 361221
+acc 374247
+acc 383528
+acc 363780
+acc 401445
+acc 409032
+acc 422154
+acc 447552
+acc 452593
+acc 442860
+acc 462272
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 17 sequences incuding consensus were bundled.
+
+...Wrote 24 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_41
+acc 246007
+acc 264936
+acc 270050
+acc 323088
+acc 330855
+acc 339926
+acc 362112
+acc 370500
+acc 383040
+acc 395920
+acc 390420
+acc 410020
+acc 429568
+acc 418064
+acc 444714
+acc 449397
+acc 449540
+acc 452574
+acc 460020
+acc 452140
+...Read 21 sequences from sequence file ../../../gendp-datasets/poa/poa_43...
+...Read 22 sequences from sequence file ../../../gendp-datasets/poa/poa_44...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (491 nodes, 490 edges) to (498 nodes, 497 edges): best local score = 3787 @ (490 497)
+aligned (495 nodes, 494 edges) to (503 nodes, 502 edges): best local score = 3722 @ (491 501)
+aligned (531 nodes, 562 edges) to (492 nodes, 491 edges): best local score = 4001 @ (530 491)
+aligned (544 nodes, 579 edges) to (491 nodes, 490 edges): best local score = 3981 @ (542 490)
+aligned (550 nodes, 602 edges) to (494 nodes, 493 edges): best local score = 3439 @ (549 493)
+aligned (568 nodes, 628 edges) to (500 nodes, 499 edges): best local score = 3374 @ (564 498)
+aligned (615 nodes, 722 edges) to (500 nodes, 499 edges): best local score = 3964 @ (614 497)
+aligned (636 nodes, 759 edges) to (518 nodes, 517 edges): best local score = 4049 @ (633 517)
+aligned (652 nodes, 787 edges) to (487 nodes, 486 edges): best local score = 4043 @ (649 486)
+aligned (671 nodes, 825 edges) to (483 nodes, 482 edges): best local score = 3965 @ (668 482)
+aligned (672 nodes, 826 edges) to (497 nodes, 496 edges): best local score = 3705 @ (669 496)
+aligned (692 nodes, 869 edges) to (497 nodes, 496 edges): best local score = 3898 @ (689 496)
+aligned (718 nodes, 918 edges) to (502 nodes, 501 edges): best local score = 4275 @ (715 501)
+aligned (730 nodes, 942 edges) to (508 nodes, 507 edges): best local score = 4412 @ (727 507)
+aligned (736 nodes, 948 edges) to (502 nodes, 501 edges): best local score = 4039 @ (733 501)
+aligned (740 nodes, 963 edges) to (499 nodes, 498 edges): best local score = 4255 @ (737 498)
+aligned (772 nodes, 1013 edges) to (494 nodes, 493 edges): best local score = 4128 @ (769 493)
+aligned (754 nodes, 993 edges) to (492 nodes, 491 edges): best local score = 4283 @ (751 491)
+aligned (793 nodes, 1051 edges) to (487 nodes, 486 edges): best local score = 4067 @ (790 486)
+aligned (760 nodes, 1011 edges) to (499 nodes, 498 edges): best local score = 4193 @ (757 498)
+aligned (816 nodes, 1099 edges) to (500 nodes, 499 edges): best local score = 4296 @ (813 499)
+aligned (777 nodes, 1046 edges) to (487 nodes, 486 edges): best local score = 4159 @ (774 486)
+aligned (827 nodes, 1122 edges) to (505 nodes, 504 edges): best local score = 4247 @ (824 504)
+aligned (791 nodes, 1073 edges) to (494 nodes, 493 edges): best local score = 4165 @ (788 493)
+aligned (810 nodes, 1111 edges) to (500 nodes, 499 edges): best local score = 4206 @ (807 499)
+aligned (846 nodes, 1156 edges) to (506 nodes, 505 edges): best local score = 4346 @ (843 505)
+aligned (829 nodes, 1149 edges) to (485 nodes, 484 edges): best local score = 3873 @ (826 484)
+aligned (861 nodes, 1181 edges) to (514 nodes, 513 edges): best local score = 3785 @ (858 513)
+aligned (859 nodes, 1215 edges) to (496 nodes, 495 edges): best local score = 4323 @ (856 495)
+aligned (916 nodes, 1278 edges) to (501 nodes, 500 edges): best local score = 4369 @ (913 500)
+aligned (864 nodes, 1229 edges) to (488 nodes, 487 edges): best local score = 4041 @ (860 487)
+aligned (923 nodes, 1293 edges) to (488 nodes, 487 edges): best local score = 4187 @ (920 487)
+aligned (886 nodes, 1271 edges) to (505 nodes, 504 edges): best local score = 4308 @ (883 504)
+aligned (934 nodes, 1317 edges) to (504 nodes, 503 edges): best local score = 4322 @ (931 503)
+aligned (898 nodes, 1299 edges) to (507 nodes, 506 edges): best local score = 4402 @ (895 506)
+aligned (951 nodes, 1347 edges) to (497 nodes, 496 edges): best local score = 4198 @ (948 496)
+aligned (910 nodes, 1322 edges) to (498 nodes, 497 edges): best local score = 4322 @ (907 497)
+aligned (974 nodes, 1389 edges) to (500 nodes, 499 edges): best local score = 4105 @ (971 499)
+aligned (920 nodes, 1343 edges) to (495 nodes, 494 edges): best local score = 4069 @ (917 494)
+aligned (1003 nodes, 1444 edges) to (494 nodes, 493 edges): best local score = 4253 @ (1000 493)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 21 sequences incuding consensus were bundled.
+
+...Wrote 24 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_43
+acc 248985
+acc 267104
+acc 284000
+acc 329448
+acc 324093
+acc 343924
+acc 370840
+acc 369260
+acc 370968
+acc 379240
+acc 378399
+acc 390754
+acc 405000
+acc 402065
+acc 426064
+acc 421632
+acc 447430
+acc 455286
+acc 453180
+acc 455400
+aligned (1012 nodes, 1464 edges) to (503 nodes, 502 edges): best local score = 4379 @ (1009 502)
+*** WARNING: bundling ended prematurely after 4 bundles.
+No sequences fit inside this last bundle.
+A total of 19 sequences incuding consensus were bundled.
+
+...Wrote 26 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_44
+acc 244518
+acc 261252
+acc 271700
+acc 307500
+acc 317524
+acc 333984
+acc 360436
+acc 369472
+acc 381368
+acc 386191
+acc 408000
+acc 417635
+acc 428076
+acc 442554
+acc 458916
+acc 450424
+acc 470736
+acc 472647
+acc 487000
+acc 495482
+acc 509036
+...Read 20 sequences from sequence file ../../../gendp-datasets/poa/poa_46...
+...Read 22 sequences from sequence file ../../../gendp-datasets/poa/poa_45...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (500 nodes, 499 edges) to (494 nodes, 493 edges): best local score = 3665 @ (499 493)
+aligned (496 nodes, 495 edges) to (510 nodes, 509 edges): best local score = 3721 @ (495 509)
+aligned (534 nodes, 574 edges) to (500 nodes, 499 edges): best local score = 4200 @ (533 499)
+aligned (545 nodes, 583 edges) to (495 nodes, 494 edges): best local score = 3974 @ (544 494)
+aligned (545 nodes, 599 edges) to (506 nodes, 505 edges): best local score = 4064 @ (544 505)
+aligned (565 nodes, 627 edges) to (492 nodes, 491 edges): best local score = 3140 @ (564 491)
+aligned (576 nodes, 657 edges) to (449 nodes, 448 edges): best local score = 3475 @ (575 448)
+aligned (643 nodes, 776 edges) to (520 nodes, 519 edges): best local score = 4001 @ (642 519)
+aligned (604 nodes, 718 edges) to (495 nodes, 494 edges): best local score = 3942 @ (603 494)
+aligned (684 nodes, 842 edges) to (463 nodes, 462 edges): best local score = 3790 @ (683 462)
+aligned (640 nodes, 785 edges) to (498 nodes, 497 edges): best local score = 4303 @ (639 497)
+aligned (693 nodes, 869 edges) to (482 nodes, 481 edges): best local score = 3737 @ (690 481)
+aligned (647 nodes, 803 edges) to (488 nodes, 487 edges): best local score = 4099 @ (646 487)
+aligned (720 nodes, 925 edges) to (500 nodes, 499 edges): best local score = 4183 @ (719 499)
+aligned (662 nodes, 838 edges) to (489 nodes, 488 edges): best local score = 4203 @ (661 488)
+aligned (738 nodes, 960 edges) to (491 nodes, 490 edges): best local score = 4041 @ (737 490)
+aligned (675 nodes, 865 edges) to (489 nodes, 488 edges): best local score = 4072 @ (674 488)
+aligned (757 nodes, 1000 edges) to (497 nodes, 496 edges): best local score = 4324 @ (756 496)
+aligned (689 nodes, 895 edges) to (484 nodes, 483 edges): best local score = 4017 @ (688 483)
+aligned (760 nodes, 1009 edges) to (481 nodes, 480 edges): best local score = 3761 @ (759 480)
+aligned (708 nodes, 934 edges) to (490 nodes, 489 edges): best local score = 4039 @ (707 489)
+aligned (786 nodes, 1064 edges) to (498 nodes, 497 edges): best local score = 4312 @ (785 497)
+aligned (729 nodes, 974 edges) to (501 nodes, 500 edges): best local score = 4392 @ (728 500)
+aligned (791 nodes, 1073 edges) to (491 nodes, 490 edges): best local score = 4127 @ (790 490)
+aligned (735 nodes, 986 edges) to (472 nodes, 471 edges): best local score = 3955 @ (734 471)
+aligned (804 nodes, 1102 edges) to (498 nodes, 497 edges): best local score = 4066 @ (803 497)
+aligned (753 nodes, 1022 edges) to (489 nodes, 488 edges): best local score = 4178 @ (752 488)
+aligned (766 nodes, 1051 edges) to (491 nodes, 490 edges): best local score = 4267 @ (765 490)
+aligned (826 nodes, 1145 edges) to (505 nodes, 504 edges): best local score = 4131 @ (823 503)
+aligned (772 nodes, 1067 edges) to (495 nodes, 494 edges): best local score = 4101 @ (771 494)
+aligned (846 nodes, 1182 edges) to (498 nodes, 497 edges): best local score = 4339 @ (844 497)
+aligned (797 nodes, 1111 edges) to (503 nodes, 502 edges): best local score = 4272 @ (796 502)
+aligned (852 nodes, 1194 edges) to (499 nodes, 498 edges): best local score = 4138 @ (850 498)
+aligned (813 nodes, 1141 edges) to (488 nodes, 487 edges): best local score = 3966 @ (812 487)
+aligned (867 nodes, 1227 edges) to (493 nodes, 492 edges): best local score = 4085 @ (865 492)
+aligned (839 nodes, 1192 edges) to (505 nodes, 504 edges): best local score = 4360 @ (838 504)
+aligned (883 nodes, 1260 edges) to (488 nodes, 487 edges): best local score = 4146 @ (881 485)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 20 sequences incuding consensus were bundled.
+
+...Wrote 21 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_46
+acc 247000
+acc 267000
+acc 275770
+acc 258624
+acc 298980
+acc 318720
+acc 315736
+acc 323718
+acc 330075
+acc 333476
+acc 346920
+acc 365229
+acc 346920
+acc 368217
+acc 376106
+acc 382140
+acc 400891
+acc 396744
+acc 423695
+aligned (892 nodes, 1280 edges) to (491 nodes, 490 edges): best local score = 4114 @ (889 487)
+aligned (908 nodes, 1311 edges) to (499 nodes, 498 edges): best local score = 4372 @ (901 498)
+aligned (913 nodes, 1320 edges) to (174 nodes, 173 edges): best local score = 1312 @ (325 173)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 22 sequences incuding consensus were bundled.
+
+...Wrote 24 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_45
+acc 252960
+acc 269775
+acc 277980
+acc 334360
+acc 316692
+acc 334026
+acc 360000
+acc 362358
+acc 376229
+acc 365560
+acc 391428
+acc 388381
+acc 400392
+acc 417130
+acc 421308
+acc 425148
+acc 427431
+acc 430904
+acc 437972
+acc 453092
+acc 158862
+...Read 25 sequences from sequence file ../../../gendp-datasets/poa/poa_48...
+...Read 24 sequences from sequence file ../../../gendp-datasets/poa/poa_47...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (505 nodes, 504 edges) to (498 nodes, 497 edges): best local score = 3526 @ (504 497)
+aligned (506 nodes, 505 edges) to (501 nodes, 500 edges): best local score = 3819 @ (505 500)
+aligned (556 nodes, 601 edges) to (495 nodes, 494 edges): best local score = 3943 @ (555 494)
+aligned (539 nodes, 573 edges) to (492 nodes, 491 edges): best local score = 3863 @ (538 491)
+aligned (562 nodes, 622 edges) to (505 nodes, 504 edges): best local score = 3159 @ (561 504)
+aligned (578 nodes, 644 edges) to (483 nodes, 482 edges): best local score = 3066 @ (576 479)
+aligned (657 nodes, 784 edges) to (497 nodes, 496 edges): best local score = 3983 @ (653 496)
+aligned (646 nodes, 782 edges) to (497 nodes, 496 edges): best local score = 4075 @ (645 496)
+aligned (666 nodes, 821 edges) to (474 nodes, 473 edges): best local score = 3833 @ (665 473)
+aligned (680 nodes, 828 edges) to (502 nodes, 501 edges): best local score = 4067 @ (676 501)
+aligned (680 nodes, 854 edges) to (496 nodes, 495 edges): best local score = 4080 @ (679 495)
+aligned (703 nodes, 871 edges) to (477 nodes, 476 edges): best local score = 3635 @ (699 476)
+aligned (697 nodes, 886 edges) to (500 nodes, 499 edges): best local score = 4103 @ (696 499)
+aligned (730 nodes, 926 edges) to (489 nodes, 488 edges): best local score = 4015 @ (726 488)
+aligned (718 nodes, 925 edges) to (511 nodes, 510 edges): best local score = 3964 @ (717 509)
+aligned (742 nodes, 954 edges) to (495 nodes, 494 edges): best local score = 4027 @ (738 494)
+aligned (752 nodes, 980 edges) to (495 nodes, 494 edges): best local score = 4209 @ (750 494)
+aligned (760 nodes, 990 edges) to (495 nodes, 494 edges): best local score = 4106 @ (756 494)
+aligned (757 nodes, 991 edges) to (489 nodes, 488 edges): best local score = 4036 @ (755 488)
+aligned (774 nodes, 1020 edges) to (498 nodes, 497 edges): best local score = 3809 @ (770 497)
+aligned (769 nodes, 1017 edges) to (487 nodes, 486 edges): best local score = 3873 @ (766 485)
+aligned (802 nodes, 1080 edges) to (505 nodes, 504 edges): best local score = 4240 @ (798 504)
+aligned (794 nodes, 1062 edges) to (504 nodes, 503 edges): best local score = 4122 @ (791 503)
+aligned (814 nodes, 1104 edges) to (499 nodes, 498 edges): best local score = 4200 @ (810 498)
+aligned (812 nodes, 1095 edges) to (500 nodes, 499 edges): best local score = 4233 @ (809 499)
+aligned (822 nodes, 1125 edges) to (498 nodes, 497 edges): best local score = 4104 @ (817 497)
+aligned (820 nodes, 1111 edges) to (499 nodes, 498 edges): best local score = 4120 @ (817 498)
+aligned (839 nodes, 1162 edges) to (499 nodes, 498 edges): best local score = 4113 @ (835 498)
+aligned (834 nodes, 1141 edges) to (477 nodes, 476 edges): best local score = 3816 @ (831 476)
+aligned (855 nodes, 1192 edges) to (494 nodes, 493 edges): best local score = 4007 @ (851 493)
+aligned (861 nodes, 1193 edges) to (499 nodes, 498 edges): best local score = 4286 @ (858 498)
+aligned (876 nodes, 1234 edges) to (503 nodes, 502 edges): best local score = 4129 @ (872 501)
+aligned (865 nodes, 1201 edges) to (489 nodes, 488 edges): best local score = 4055 @ (862 488)
+aligned (897 nodes, 1271 edges) to (486 nodes, 485 edges): best local score = 4082 @ (893 485)
+aligned (875 nodes, 1227 edges) to (505 nodes, 504 edges): best local score = 4209 @ (872 504)
+aligned (908 nodes, 1298 edges) to (492 nodes, 491 edges): best local score = 3997 @ (903 491)
+aligned (889 nodes, 1255 edges) to (502 nodes, 501 edges): best local score = 4197 @ (886 501)
+aligned (930 nodes, 1340 edges) to (486 nodes, 485 edges): best local score = 4174 @ (925 485)
+aligned (907 nodes, 1289 edges) to (505 nodes, 504 edges): best local score = 4289 @ (904 501)
+aligned (935 nodes, 1351 edges) to (492 nodes, 491 edges): best local score = 3936 @ (930 491)
+aligned (919 nodes, 1309 edges) to (419 nodes, 418 edges): best local score = 3510 @ (913 418)
+aligned (955 nodes, 1390 edges) to (489 nodes, 488 edges): best local score = 3857 @ (950 488)
+aligned (929 nodes, 1332 edges) to (318 nodes, 317 edges): best local score = 2680 @ (925 316)
+aligned (990 nodes, 1456 edges) to (488 nodes, 487 edges): best local score = 4142 @ (985 487)
+cpu.
+aligned (937 nodes, 1349 edges) to (168 nodes, 167 edges): best local score = 1353 @ (930 167)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 24 sequences incuding consensus were bundled.
+
+...Wrote 27 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_47
+acc 253506
+acc 265188
+acc 283810
+acc 321062
+acc 315684
+acc 337280
+acc 348500
+acc 366898
+acc 372240
+acc 370173
+acc 374503
+acc 400176
+acc 406000
+acc 409180
+acc 397818
+acc 429639
+acc 422985
+acc 441875
+acc 446278
+acc 458035
+acc 385061
+acc 295422
+cpu 157416
+aligned (996 nodes, 1472 edges) to (481 nodes, 480 edges): best local score = 3905 @ (986 480)
+aligned (1024 nodes, 1526 edges) to (274 nodes, 273 edges): best local score = 2360 @ (1019 273)
+*** WARNING: bundling ended prematurely after 4 bundles.
+No sequences fit inside this last bundle.
+A total of 25 sequences incuding consensus were bundled.
+
+...Wrote 29 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_48
+acc 251490
+acc 275220
+acc 279174
+acc 326529
+acc 341360
+acc 335331
+acc 356970
+acc 367290
+acc 376200
+acc 385452
+acc 405010
+acc 406186
+acc 409356
+acc 418661
+acc 422370
+acc 440628
+acc 435942
+acc 446736
+acc 451980
+acc 460020
+acc 466995
+acc 483120
+acc 479076
+acc 280576
+...Read 25 sequences from sequence file ../../../gendp-datasets/poa/poa_49...
+...Read 25 sequences from sequence file ../../../gendp-datasets/poa/poa_50...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (501 nodes, 500 edges) to (477 nodes, 476 edges): best local score = 3597 @ (500 476)
+aligned (505 nodes, 504 edges) to (496 nodes, 495 edges): best local score = 3911 @ (504 495)
+aligned (532 nodes, 564 edges) to (509 nodes, 508 edges): best local score = 4098 @ (531 508)
+aligned (532 nodes, 564 edges) to (500 nodes, 499 edges): best local score = 3903 @ (530 497)
+aligned (560 nodes, 617 edges) to (483 nodes, 482 edges): best local score = 4011 @ (559 482)
+aligned (564 nodes, 623 edges) to (494 nodes, 493 edges): best local score = 4190 @ (561 493)
+aligned (571 nodes, 647 edges) to (516 nodes, 515 edges): best local score = 3506 @ (569 509)
+aligned (575 nodes, 650 edges) to (493 nodes, 492 edges): best local score = 3211 @ (572 492)
+aligned (645 nodes, 776 edges) to (504 nodes, 503 edges): best local score = 3927 @ (638 503)
+aligned (657 nodes, 791 edges) to (511 nodes, 510 edges): best local score = 3919 @ (655 510)
+aligned (683 nodes, 841 edges) to (486 nodes, 485 edges): best local score = 4062 @ (676 485)
+aligned (708 nodes, 882 edges) to (499 nodes, 498 edges): best local score = 4068 @ (704 498)
+aligned (696 nodes, 874 edges) to (486 nodes, 485 edges): best local score = 3995 @ (689 485)
+aligned (730 nodes, 925 edges) to (493 nodes, 492 edges): best local score = 4057 @ (727 492)
+aligned (713 nodes, 910 edges) to (492 nodes, 491 edges): best local score = 3808 @ (706 491)
+aligned (747 nodes, 965 edges) to (488 nodes, 487 edges): best local score = 4018 @ (743 487)
+aligned (744 nodes, 967 edges) to (497 nodes, 496 edges): best local score = 4309 @ (737 496)
+aligned (764 nodes, 1004 edges) to (498 nodes, 497 edges): best local score = 4213 @ (761 497)
+aligned (755 nodes, 987 edges) to (496 nodes, 495 edges): best local score = 4116 @ (748 495)
+aligned (779 nodes, 1033 edges) to (507 nodes, 506 edges): best local score = 4376 @ (776 506)
+aligned (775 nodes, 1030 edges) to (494 nodes, 493 edges): best local score = 4273 @ (768 493)
+aligned (788 nodes, 1052 edges) to (490 nodes, 489 edges): best local score = 4225 @ (785 489)
+aligned (781 nodes, 1045 edges) to (503 nodes, 502 edges): best local score = 4193 @ (774 502)
+aligned (800 nodes, 1077 edges) to (511 nodes, 510 edges): best local score = 4276 @ (797 510)
+aligned (801 nodes, 1079 edges) to (484 nodes, 483 edges): best local score = 4139 @ (794 483)
+aligned (820 nodes, 1114 edges) to (483 nodes, 482 edges): best local score = 3613 @ (817 482)
+aligned (808 nodes, 1099 edges) to (505 nodes, 504 edges): best local score = 4214 @ (801 504)
+aligned (865 nodes, 1205 edges) to (489 nodes, 488 edges): best local score = 4111 @ (862 488)
+aligned (826 nodes, 1134 edges) to (498 nodes, 497 edges): best local score = 4162 @ (819 497)
+aligned (880 nodes, 1240 edges) to (507 nodes, 506 edges): best local score = 4195 @ (877 506)
+aligned (841 nodes, 1165 edges) to (427 nodes, 426 edges): best local score = 3485 @ (834 426)
+aligned (902 nodes, 1279 edges) to (502 nodes, 501 edges): best local score = 4280 @ (899 501)
+aligned (866 nodes, 1212 edges) to (492 nodes, 491 edges): best local score = 4317 @ (859 491)
+aligned (918 nodes, 1310 edges) to (448 nodes, 447 edges): best local score = 3282 @ (915 447)
+aligned (871 nodes, 1222 edges) to (504 nodes, 503 edges): best local score = 4320 @ (864 503)
+aligned (959 nodes, 1398 edges) to (501 nodes, 500 edges): best local score = 4368 @ (956 500)
+aligned (882 nodes, 1242 edges) to (496 nodes, 495 edges): best local score = 4295 @ (875 495)
+aligned (968 nodes, 1413 edges) to (497 nodes, 496 edges): best local score = 4224 @ (965 496)
+aligned (893 nodes, 1263 edges) to (505 nodes, 504 edges): best local score = 4226 @ (886 504)
+aligned (981 nodes, 1441 edges) to (495 nodes, 494 edges): best local score = 4134 @ (978 494)
+aligned (911 nodes, 1301 edges) to (490 nodes, 489 edges): best local score = 4268 @ (904 489)
+aligned (1004 nodes, 1488 edges) to (490 nodes, 489 edges): best local score = 4050 @ (1001 489)
+aligned (919 nodes, 1320 edges) to (492 nodes, 491 edges): best local score = 4062 @ (909 491)
+aligned (1025 nodes, 1525 edges) to (484 nodes, 483 edges): best local score = 4141 @ (1022 483)
+aligned (940 nodes, 1360 edges) to (505 nodes, 504 edges): best local score = 4271 @ (933 504)
+aligned (957 nodes, 1392 edges) to (486 nodes, 485 edges): best local score = 3999 @ (944 485)
+aligned (1037 nodes, 1550 edges) to (496 nodes, 495 edges): best local score = 4159 @ (1034 495)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 25 sequences incuding consensus were bundled.
+
+...Wrote 27 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_50
+acc 238977
+acc 270788
+acc 270480
+acc 294636
+acc 325080
+acc 331938
+acc 338256
+acc 350796
+acc 369768
+acc 374480
+acc 382850
+acc 392843
+acc 387684
+acc 408040
+acc 411348
+acc 359107
+acc 426072
+acc 438984
+acc 437472
+acc 450965
+acc 446390
+acc 452148
+acc 474700
+acc 465102
+aligned (1058 nodes, 1591 edges) to (508 nodes, 507 edges): best local score = 4212 @ (1054 507)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 21 sequences incuding consensus were bundled.
+
+...Wrote 28 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_49
+acc 250480
+acc 266000
+acc 278616
+acc 283475
+acc 335727
+acc 353292
+acc 359890
+acc 364536
+acc 380472
+acc 394953
+acc 386120
+acc 408800
+acc 396060
+acc 422985
+acc 446160
+acc 452804
+acc 411264
+acc 480459
+acc 481096
+acc 485595
+acc 491960
+acc 496100
+acc 514352
+acc 537464
+...Read 27 sequences from sequence file ../../../gendp-datasets/poa/poa_52...
+...Read 27 sequences from sequence file ../../../gendp-datasets/poa/poa_51...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (486 nodes, 485 edges) to (486 nodes, 485 edges): best local score = 3335 @ (485 485)
+aligned (495 nodes, 494 edges) to (488 nodes, 487 edges): best local score = 3312 @ (494 487)
+aligned (543 nodes, 595 edges) to (498 nodes, 497 edges): best local score = 4032 @ (542 497)
+aligned (556 nodes, 603 edges) to (502 nodes, 501 edges): best local score = 3929 @ (555 501)
+aligned (563 nodes, 633 edges) to (507 nodes, 506 edges): best local score = 3993 @ (562 506)
+aligned (581 nodes, 653 edges) to (486 nodes, 485 edges): best local score = 4111 @ (580 485)
+aligned (590 nodes, 680 edges) to (501 nodes, 500 edges): best local score = 3225 @ (586 499)
+aligned (588 nodes, 675 edges) to (514 nodes, 513 edges): best local score = 3617 @ (587 513)
+aligned (676 nodes, 830 edges) to (501 nodes, 500 edges): best local score = 3852 @ (674 500)
+aligned (659 nodes, 791 edges) to (515 nodes, 514 edges): best local score = 4000 @ (658 514)
+aligned (703 nodes, 883 edges) to (491 nodes, 490 edges): best local score = 3946 @ (698 490)
+aligned (701 nodes, 859 edges) to (496 nodes, 495 edges): best local score = 4134 @ (700 495)
+aligned (725 nodes, 926 edges) to (365 nodes, 364 edges): best local score = 3064 @ (546 364)
+aligned (715 nodes, 893 edges) to (471 nodes, 470 edges): best local score = 3815 @ (714 470)
+aligned (737 nodes, 951 edges) to (499 nodes, 498 edges): best local score = 4204 @ (735 498)
+aligned (731 nodes, 929 edges) to (471 nodes, 470 edges): best local score = 3556 @ (730 470)
+aligned (746 nodes, 972 edges) to (498 nodes, 497 edges): best local score = 4324 @ (744 497)
+aligned (771 nodes, 1008 edges) to (501 nodes, 500 edges): best local score = 4258 @ (770 500)
+aligned (751 nodes, 983 edges) to (490 nodes, 489 edges): best local score = 4021 @ (749 489)
+aligned (786 nodes, 1035 edges) to (495 nodes, 494 edges): best local score = 4229 @ (785 494)
+aligned (768 nodes, 1019 edges) to (498 nodes, 497 edges): best local score = 4067 @ (766 497)
+aligned (801 nodes, 1060 edges) to (496 nodes, 495 edges): best local score = 4325 @ (799 493)
+aligned (789 nodes, 1059 edges) to (196 nodes, 195 edges): best local score = 1737 @ (324 195)
+aligned (811 nodes, 1080 edges) to (491 nodes, 490 edges): best local score = 3959 @ (808 490)
+aligned (790 nodes, 1062 edges) to (503 nodes, 502 edges): best local score = 4279 @ (788 502)
+aligned (832 nodes, 1126 edges) to (509 nodes, 508 edges): best local score = 4320 @ (829 508)
+aligned (798 nodes, 1078 edges) to (523 nodes, 522 edges): best local score = 4075 @ (796 522)
+aligned (848 nodes, 1153 edges) to (503 nodes, 502 edges): best local score = 4119 @ (845 502)
+aligned (835 nodes, 1141 edges) to (501 nodes, 500 edges): best local score = 4112 @ (833 500)
+aligned (877 nodes, 1204 edges) to (496 nodes, 495 edges): best local score = 4270 @ (874 495)
+aligned (851 nodes, 1176 edges) to (494 nodes, 493 edges): best local score = 3870 @ (849 493)
+aligned (884 nodes, 1220 edges) to (470 nodes, 469 edges): best local score = 3772 @ (881 469)
+aligned (886 nodes, 1242 edges) to (487 nodes, 486 edges): best local score = 3906 @ (884 486)
+aligned (906 nodes, 1271 edges) to (502 nodes, 501 edges): best local score = 4231 @ (903 501)
+aligned (909 nodes, 1289 edges) to (488 nodes, 487 edges): best local score = 4068 @ (907 487)
+aligned (925 nodes, 1309 edges) to (494 nodes, 493 edges): best local score = 4237 @ (920 493)
+aligned (924 nodes, 1319 edges) to (504 nodes, 503 edges): best local score = 4240 @ (922 503)
+aligned (937 nodes, 1334 edges) to (496 nodes, 495 edges): best local score = 4174 @ (934 495)
+aligned (940 nodes, 1348 edges) to (500 nodes, 499 edges): best local score = 4187 @ (938 499)
+aligned (952 nodes, 1366 edges) to (493 nodes, 492 edges): best local score = 4173 @ (949 491)
+aligned (952 nodes, 1375 edges) to (501 nodes, 500 edges): best local score = 4265 @ (950 500)
+aligned (964 nodes, 1392 edges) to (499 nodes, 498 edges): best local score = 4339 @ (960 498)
+aligned (961 nodes, 1391 edges) to (486 nodes, 485 edges): best local score = 3878 @ (959 485)
+aligned (969 nodes, 1405 edges) to (488 nodes, 487 edges): best local score = 4020 @ (964 487)
+aligned (984 nodes, 1443 edges) to (486 nodes, 485 edges): best local score = 4154 @ (982 485)
+aligned (989 nodes, 1446 edges) to (503 nodes, 502 edges): best local score = 4179 @ (985 502)
+aligned (993 nodes, 1464 edges) to (482 nodes, 481 edges): best local score = 4076 @ (991 481)
+aligned (1015 nodes, 1495 edges) to (468 nodes, 467 edges): best local score = 3876 @ (1011 467)
+aligned (1005 nodes, 1489 edges) to (487 nodes, 486 edges): best local score = 4003 @ (1003 486)
+aligned (1034 nodes, 1537 edges) to (402 nodes, 401 edges): best local score = 3245 @ (1030 401)
+aligned (1021 nodes, 1524 edges) to (499 nodes, 498 edges): best local score = 4241 @ (1019 498)
+cpu.
+aligned (1056 nodes, 1579 edges) to (192 nodes, 191 edges): best local score = 1690 @ (1052 191)
+*** WARNING: bundling ended prematurely after 4 bundles.
+No sequences fit inside this last bundle.
+A total of 27 sequences incuding consensus were bundled.
+
+...Wrote 31 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_52
+acc 236196
+acc 270414
+acc 285441
+acc 295590
+acc 338676
+acc 345173
+acc 264625
+acc 367763
+acc 371508
+acc 367990
+acc 382464
+acc 154644
+acc 397370
+acc 417354
+acc 418335
+acc 420394
+acc 431482
+acc 443592
+acc 465696
+acc 470000
+acc 476952
+acc 467046
+acc 478224
+acc 478626
+acc 489435
+acc 509479
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 22 sequences incuding consensus were bundled.
+
+...Wrote 30 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_51
+acc 241560
+acc 279112
+acc 282366
+acc 302232
+acc 339385
+acc 347696
+acc 336765
+acc 344301
+acc 386271
+acc 389070
+acc 397296
+acc 398201
+acc 423488
+acc 426544
+acc 434992
+acc 415480
+acc 454812
+acc 456950
+acc 464752
+acc 469336
+acc 481036
+acc 472872
+acc 497467
+acc 475020
+acc 415668
+cpu 202752
+...Read 25 sequences from sequence file ../../../gendp-datasets/poa/poa_54...
+...Read 25 sequences from sequence file ../../../gendp-datasets/poa/poa_53...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (500 nodes, 499 edges) to (485 nodes, 484 edges): best local score = 3074 @ (499 484)
+aligned (481 nodes, 480 edges) to (495 nodes, 494 edges): best local score = 3487 @ (480 493)
+aligned (551 nodes, 609 edges) to (500 nodes, 499 edges): best local score = 3930 @ (550 499)
+aligned (556 nodes, 610 edges) to (489 nodes, 488 edges): best local score = 3757 @ (555 488)
+aligned (591 nodes, 682 edges) to (503 nodes, 502 edges): best local score = 4053 @ (588 500)
+aligned (592 nodes, 682 edges) to (502 nodes, 501 edges): best local score = 4009 @ (591 501)
+aligned (626 nodes, 745 edges) to (506 nodes, 505 edges): best local score = 3178 @ (623 504)
+aligned (616 nodes, 730 edges) to (503 nodes, 502 edges): best local score = 3502 @ (607 501)
+aligned (678 nodes, 841 edges) to (508 nodes, 507 edges): best local score = 3995 @ (676 507)
+aligned (732 nodes, 926 edges) to (493 nodes, 492 edges): best local score = 4039 @ (723 492)
+aligned (712 nodes, 907 edges) to (480 nodes, 479 edges): best local score = 3917 @ (710 479)
+aligned (764 nodes, 990 edges) to (495 nodes, 494 edges): best local score = 4336 @ (760 494)
+aligned (727 nodes, 944 edges) to (487 nodes, 486 edges): best local score = 3914 @ (725 486)
+aligned (775 nodes, 1014 edges) to (484 nodes, 483 edges): best local score = 3957 @ (774 483)
+aligned (751 nodes, 992 edges) to (498 nodes, 497 edges): best local score = 4350 @ (749 497)
+aligned (805 nodes, 1074 edges) to (508 nodes, 507 edges): best local score = 4315 @ (804 507)
+aligned (755 nodes, 1000 edges) to (494 nodes, 493 edges): best local score = 4119 @ (753 493)
+aligned (826 nodes, 1111 edges) to (488 nodes, 487 edges): best local score = 4257 @ (822 487)
+aligned (767 nodes, 1026 edges) to (491 nodes, 490 edges): best local score = 4159 @ (765 490)
+aligned (838 nodes, 1135 edges) to (499 nodes, 498 edges): best local score = 4308 @ (834 498)
+aligned (777 nodes, 1051 edges) to (499 nodes, 498 edges): best local score = 4167 @ (774 497)
+aligned (856 nodes, 1170 edges) to (488 nodes, 487 edges): best local score = 4035 @ (855 487)
+aligned (795 nodes, 1083 edges) to (491 nodes, 490 edges): best local score = 4025 @ (792 490)
+aligned (888 nodes, 1228 edges) to (498 nodes, 497 edges): best local score = 4162 @ (884 497)
+aligned (816 nodes, 1122 edges) to (486 nodes, 485 edges): best local score = 4077 @ (813 485)
+aligned (917 nodes, 1281 edges) to (495 nodes, 494 edges): best local score = 4325 @ (913 494)
+aligned (828 nodes, 1149 edges) to (496 nodes, 495 edges): best local score = 4141 @ (825 495)
+aligned (935 nodes, 1314 edges) to (496 nodes, 495 edges): best local score = 4223 @ (934 495)
+aligned (844 nodes, 1180 edges) to (498 nodes, 497 edges): best local score = 4221 @ (841 497)
+aligned (952 nodes, 1352 edges) to (470 nodes, 469 edges): best local score = 3812 @ (946 469)
+aligned (855 nodes, 1204 edges) to (498 nodes, 497 edges): best local score = 3992 @ (852 497)
+aligned (989 nodes, 1417 edges) to (508 nodes, 507 edges): best local score = 4461 @ (985 507)
+aligned (880 nodes, 1255 edges) to (496 nodes, 495 edges): best local score = 4202 @ (877 495)
+aligned (892 nodes, 1276 edges) to (498 nodes, 497 edges): best local score = 4119 @ (889 497)
+aligned (1001 nodes, 1440 edges) to (494 nodes, 493 edges): best local score = 4257 @ (998 493)
+aligned (913 nodes, 1313 edges) to (496 nodes, 495 edges): best local score = 4151 @ (910 495)
+aligned (1011 nodes, 1467 edges) to (495 nodes, 494 edges): best local score = 4514 @ (1007 494)
+aligned (929 nodes, 1345 edges) to (480 nodes, 479 edges): best local score = 3892 @ (926 477)
+aligned (1014 nodes, 1471 edges) to (494 nodes, 493 edges): best local score = 4411 @ (1013 493)
+aligned (957 nodes, 1399 edges) to (492 nodes, 491 edges): best local score = 3675 @ (952 491)
+aligned (1025 nodes, 1491 edges) to (493 nodes, 492 edges): best local score = 4447 @ (1021 492)
+aligned (1008 nodes, 1498 edges) to (509 nodes, 508 edges): best local score = 4259 @ (1006 508)
+aligned (1033 nodes, 1508 edges) to (484 nodes, 483 edges): best local score = 4216 @ (1029 483)
+aligned (1021 nodes, 1524 edges) to (495 nodes, 494 edges): best local score = 4052 @ (1016 494)
+aligned (1050 nodes, 1540 edges) to (512 nodes, 511 edges): best local score = 4039 @ (1049 511)
+aligned (1042 nodes, 1566 edges) to (500 nodes, 499 edges): best local score = 3589 @ (1037 499)
+aligned (1089 nodes, 1620 edges) to (503 nodes, 502 edges): best local score = 4442 @ (1088 501)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 20 sequences incuding consensus were bundled.
+
+...Wrote 27 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_53
+acc 242500
+acc 271884
+acc 297184
+acc 309848
+acc 344424
+acc 341760
+acc 354049
+acc 373998
+acc 372970
+acc 376597
+acc 387723
+acc 390345
+acc 396576
+acc 410688
+acc 420312
+acc 425790
+acc 436480
+acc 444216
+acc 452848
+acc 445920
+acc 470844
+acc 513072
+acc 505395
+acc 521000
+aligned (1105 nodes, 1649 edges) to (490 nodes, 489 edges): best local score = 4284 @ (1103 489)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 22 sequences incuding consensus were bundled.
+
+...Wrote 27 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_54
+acc 238095
+acc 275500
+acc 297273
+acc 316756
+acc 360876
+acc 378180
+acc 375100
+acc 408940
+acc 403088
+acc 418162
+acc 417728
+acc 442224
+acc 453915
+acc 463760
+acc 447440
+acc 502412
+acc 494494
+acc 500445
+acc 500916
+acc 505325
+acc 499972
+acc 537600
+acc 547767
+acc 541450
+...Read 25 sequences from sequence file ../../../gendp-datasets/poa/poa_55...
+...Read 26 sequences from sequence file ../../../gendp-datasets/poa/poa_56...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (489 nodes, 488 edges) to (490 nodes, 489 edges): best local score = 3609 @ (488 489)
+aligned (496 nodes, 495 edges) to (501 nodes, 500 edges): best local score = 3784 @ (495 500)
+aligned (537 nodes, 581 edges) to (496 nodes, 495 edges): best local score = 4056 @ (536 495)
+aligned (538 nodes, 575 edges) to (475 nodes, 474 edges): best local score = 3798 @ (535 474)
+aligned (558 nodes, 626 edges) to (495 nodes, 494 edges): best local score = 4153 @ (557 494)
+aligned (564 nodes, 629 edges) to (523 nodes, 522 edges): best local score = 3105 @ (562 519)
+aligned (576 nodes, 663 edges) to (504 nodes, 503 edges): best local score = 3956 @ (573 501)
+aligned (669 nodes, 805 edges) to (489 nodes, 488 edges): best local score = 3834 @ (665 488)
+aligned (615 nodes, 730 edges) to (495 nodes, 494 edges): best local score = 4154 @ (612 494)
+aligned (704 nodes, 871 edges) to (488 nodes, 487 edges): best local score = 4091 @ (700 487)
+aligned (631 nodes, 768 edges) to (469 nodes, 468 edges): best local score = 3644 @ (625 467)
+aligned (724 nodes, 910 edges) to (481 nodes, 480 edges): best local score = 4024 @ (718 480)
+aligned (664 nodes, 841 edges) to (494 nodes, 493 edges): best local score = 4240 @ (660 493)
+aligned (741 nodes, 948 edges) to (492 nodes, 491 edges): best local score = 4365 @ (736 491)
+aligned (676 nodes, 864 edges) to (488 nodes, 487 edges): best local score = 4286 @ (672 487)
+aligned (749 nodes, 964 edges) to (492 nodes, 491 edges): best local score = 4155 @ (745 491)
+aligned (686 nodes, 888 edges) to (498 nodes, 497 edges): best local score = 4308 @ (682 497)
+aligned (771 nodes, 1008 edges) to (505 nodes, 504 edges): best local score = 4417 @ (767 504)
+aligned (701 nodes, 916 edges) to (491 nodes, 490 edges): best local score = 4076 @ (697 490)
+aligned (782 nodes, 1029 edges) to (494 nodes, 493 edges): best local score = 4186 @ (778 493)
+aligned (724 nodes, 965 edges) to (476 nodes, 475 edges): best local score = 3941 @ (720 475)
+aligned (800 nodes, 1063 edges) to (492 nodes, 491 edges): best local score = 4023 @ (796 491)
+aligned (749 nodes, 1015 edges) to (502 nodes, 501 edges): best local score = 4228 @ (745 501)
+aligned (820 nodes, 1105 edges) to (503 nodes, 502 edges): best local score = 4214 @ (816 502)
+aligned (774 nodes, 1061 edges) to (468 nodes, 467 edges): best local score = 3875 @ (770 467)
+aligned (798 nodes, 1112 edges) to (506 nodes, 505 edges): best local score = 4518 @ (794 505)
+aligned (843 nodes, 1144 edges) to (504 nodes, 503 edges): best local score = 4253 @ (839 503)
+aligned (804 nodes, 1124 edges) to (502 nodes, 501 edges): best local score = 4288 @ (800 501)
+aligned (869 nodes, 1191 edges) to (495 nodes, 494 edges): best local score = 4392 @ (865 494)
+aligned (821 nodes, 1161 edges) to (485 nodes, 484 edges): best local score = 4253 @ (817 484)
+aligned (873 nodes, 1200 edges) to (497 nodes, 496 edges): best local score = 4340 @ (869 496)
+aligned (830 nodes, 1182 edges) to (504 nodes, 503 edges): best local score = 4325 @ (826 503)
+aligned (880 nodes, 1215 edges) to (495 nodes, 494 edges): best local score = 4397 @ (876 494)
+aligned (853 nodes, 1222 edges) to (485 nodes, 484 edges): best local score = 4307 @ (849 484)
+aligned (883 nodes, 1222 edges) to (490 nodes, 489 edges): best local score = 4340 @ (879 489)
+aligned (860 nodes, 1238 edges) to (501 nodes, 500 edges): best local score = 4204 @ (856 500)
+aligned (890 nodes, 1237 edges) to (486 nodes, 485 edges): best local score = 4160 @ (886 485)
+aligned (885 nodes, 1285 edges) to (480 nodes, 479 edges): best local score = 3662 @ (881 479)
+aligned (904 nodes, 1268 edges) to (500 nodes, 499 edges): best local score = 3866 @ (900 498)
+aligned (933 nodes, 1379 edges) to (507 nodes, 506 edges): best local score = 4253 @ (929 506)
+aligned (951 nodes, 1359 edges) to (474 nodes, 473 edges): best local score = 3500 @ (946 473)
+aligned (952 nodes, 1421 edges) to (478 nodes, 477 edges): best local score = 4133 @ (948 477)
+aligned (1012 nodes, 1470 edges) to (490 nodes, 489 edges): best local score = 4227 @ (1007 489)
+aligned (969 nodes, 1455 edges) to (492 nodes, 491 edges): best local score = 4370 @ (965 491)
+aligned (1025 nodes, 1496 edges) to (491 nodes, 490 edges): best local score = 4263 @ (1020 490)
+aligned (978 nodes, 1471 edges) to (407 nodes, 406 edges): best local score = 3380 @ (974 406)
+aligned (1034 nodes, 1517 edges) to (501 nodes, 500 edges): best local score = 4325 @ (1029 500)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 25 sequences incuding consensus were bundled.
+
+...Wrote 27 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_55
+acc 248496
+acc 255550
+acc 276210
+acc 290304
+acc 304425
+acc 295939
+acc 328016
+acc 329888
+acc 341628
+acc 344191
+acc 344624
+acc 375998
+acc 362232
+acc 403788
+acc 403608
+acc 398185
+acc 418320
+acc 413705
+acc 430860
+acc 424800
+acc 473031
+acc 455056
+acc 476748
+acc 398046
+aligned (1051 nodes, 1551 edges) to (495 nodes, 494 edges): best local score = 4354 @ (1046 494)
+aligned (1060 nodes, 1572 edges) to (485 nodes, 484 edges): best local score = 3712 @ (1055 484)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 22 sequences incuding consensus were bundled.
+
+...Wrote 28 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_56
+acc 239610
+acc 266352
+acc 294972
+acc 327141
+acc 343552
+acc 348244
+acc 364572
+acc 368508
+acc 389355
+acc 386308
+acc 393600
+acc 412460
+acc 424872
+acc 430155
+acc 433881
+acc 435600
+acc 432670
+acc 432540
+acc 452000
+acc 450774
+acc 495880
+acc 503275
+acc 518034
+acc 520245
+acc 514100
+...Read 26 sequences from sequence file ../../../gendp-datasets/poa/poa_57...
+...Read 26 sequences from sequence file ../../../gendp-datasets/poa/poa_58...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (511 nodes, 510 edges) to (507 nodes, 506 edges): best local score = 3594 @ (510 504)
+aligned (491 nodes, 490 edges) to (505 nodes, 504 edges): best local score = 3426 @ (490 504)
+aligned (551 nodes, 597 edges) to (488 nodes, 487 edges): best local score = 3837 @ (550 487)
+aligned (563 nodes, 602 edges) to (494 nodes, 493 edges): best local score = 3993 @ (562 493)
+aligned (579 nodes, 654 edges) to (478 nodes, 477 edges): best local score = 3889 @ (578 477)
+aligned (583 nodes, 648 edges) to (499 nodes, 498 edges): best local score = 4109 @ (582 498)
+aligned (594 nodes, 691 edges) to (525 nodes, 524 edges): best local score = 3453 @ (593 524)
+aligned (602 nodes, 683 edges) to (483 nodes, 482 edges): best local score = 3815 @ (601 482)
+aligned (675 nodes, 827 edges) to (487 nodes, 486 edges): best local score = 3890 @ (674 486)
+aligned (629 nodes, 736 edges) to (337 nodes, 336 edges): best local score = 2654 @ (423 336)
+aligned (648 nodes, 772 edges) to (497 nodes, 496 edges): best local score = 4003 @ (647 496)
+aligned (697 nodes, 874 edges) to (487 nodes, 486 edges): best local score = 3995 @ (696 486)
+aligned (674 nodes, 823 edges) to (470 nodes, 469 edges): best local score = 3739 @ (671 468)
+aligned (712 nodes, 906 edges) to (495 nodes, 494 edges): best local score = 4159 @ (711 494)
+aligned (697 nodes, 867 edges) to (492 nodes, 491 edges): best local score = 4126 @ (696 491)
+aligned (722 nodes, 929 edges) to (488 nodes, 487 edges): best local score = 4118 @ (721 487)
+aligned (708 nodes, 894 edges) to (497 nodes, 496 edges): best local score = 4077 @ (706 496)
+aligned (733 nodes, 954 edges) to (493 nodes, 492 edges): best local score = 4263 @ (732 492)
+aligned (729 nodes, 934 edges) to (503 nodes, 502 edges): best local score = 4195 @ (727 502)
+aligned (740 nodes, 966 edges) to (501 nodes, 500 edges): best local score = 4061 @ (739 500)
+aligned (747 nodes, 966 edges) to (494 nodes, 493 edges): best local score = 4241 @ (745 493)
+aligned (764 nodes, 1013 edges) to (496 nodes, 495 edges): best local score = 4203 @ (763 495)
+aligned (757 nodes, 987 edges) to (487 nodes, 486 edges): best local score = 3962 @ (752 486)
+aligned (777 nodes, 1041 edges) to (496 nodes, 495 edges): best local score = 4078 @ (774 495)
+aligned (782 nodes, 1035 edges) to (499 nodes, 498 edges): best local score = 4139 @ (780 498)
+aligned (791 nodes, 1075 edges) to (501 nodes, 500 edges): best local score = 4172 @ (790 500)
+aligned (799 nodes, 1069 edges) to (496 nodes, 495 edges): best local score = 4263 @ (797 495)
+aligned (809 nodes, 1110 edges) to (456 nodes, 455 edges): best local score = 3345 @ (802 454)
+aligned (808 nodes, 1088 edges) to (491 nodes, 490 edges): best local score = 4063 @ (805 488)
+aligned (852 nodes, 1194 edges) to (502 nodes, 501 edges): best local score = 4339 @ (850 501)
+aligned (836 nodes, 1136 edges) to (505 nodes, 504 edges): best local score = 4303 @ (832 504)
+aligned (858 nodes, 1206 edges) to (505 nodes, 504 edges): best local score = 4229 @ (856 504)
+aligned (848 nodes, 1159 edges) to (496 nodes, 495 edges): best local score = 4153 @ (847 495)
+aligned (872 nodes, 1236 edges) to (500 nodes, 499 edges): best local score = 4130 @ (870 499)
+aligned (860 nodes, 1183 edges) to (490 nodes, 489 edges): best local score = 3958 @ (856 489)
+aligned (893 nodes, 1280 edges) to (509 nodes, 508 edges): best local score = 4230 @ (890 505)
+aligned (892 nodes, 1245 edges) to (500 nodes, 499 edges): best local score = 4233 @ (888 499)
+aligned (915 nodes, 1320 edges) to (488 nodes, 487 edges): best local score = 4136 @ (909 487)
+aligned (902 nodes, 1267 edges) to (486 nodes, 485 edges): best local score = 4070 @ (898 485)
+aligned (925 nodes, 1342 edges) to (485 nodes, 484 edges): best local score = 3815 @ (920 484)
+aligned (919 nodes, 1304 edges) to (495 nodes, 494 edges): best local score = 3797 @ (915 494)
+aligned (956 nodes, 1405 edges) to (508 nodes, 507 edges): best local score = 3740 @ (951 507)
+aligned (963 nodes, 1389 edges) to (495 nodes, 494 edges): best local score = 4172 @ (959 494)
+aligned (1018 nodes, 1511 edges) to (500 nodes, 499 edges): best local score = 4007 @ (1013 499)
+aligned (975 nodes, 1414 edges) to (489 nodes, 488 edges): best local score = 4002 @ (971 488)
+aligned (1047 nodes, 1566 edges) to (471 nodes, 470 edges): best local score = 3881 @ (1042 470)
+aligned (998 nodes, 1461 edges) to (486 nodes, 485 edges): best local score = 4074 @ (994 485)
+aligned (1061 nodes, 1597 edges) to (491 nodes, 490 edges): best local score = 4155 @ (1057 490)
+aligned (1009 nodes, 1486 edges) to (497 nodes, 496 edges): best local score = 4342 @ (1005 496)
+aligned (1070 nodes, 1618 edges) to (480 nodes, 479 edges): best local score = 4012 @ (1065 479)
+*** WARNING: bundling ended prematurely after 4 bundles.
+No sequences fit inside this last bundle.
+A total of 26 sequences incuding consensus were bundled.
+
+...Wrote 30 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_58
+acc 259077
+acc 278122
+acc 290917
+acc 290766
+acc 211973
+acc 322056
+acc 316780
+acc 342924
+acc 351876
+acc 366687
+acc 369018
+acc 368659
+acc 390218
+acc 396304
+acc 396728
+acc 422180
+acc 420608
+acc 421400
+acc 446000
+acc 438372
+acc 454905
+acc 476685
+acc 476775
+acc 485028
+acc 501473
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 21 sequences incuding consensus were bundled.
+
+...Wrote 29 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_57
+acc 247955
+acc 268888
+acc 276762
+acc 311850
+acc 328725
+acc 339439
+acc 352440
+acc 352336
+acc 361369
+acc 370740
+acc 378944
+acc 385392
+acc 396291
+acc 368904
+acc 427704
+acc 433290
+acc 436000
+acc 454537
+acc 446520
+acc 448625
+acc 485648
+acc 509000
+acc 493137
+acc 520951
+acc 513600
+...Read 25 sequences from sequence file ../../../gendp-datasets/poa/poa_59...
+...Read 25 sequences from sequence file ../../../gendp-datasets/poa/poa_60...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (493 nodes, 492 edges) to (476 nodes, 475 edges): best local score = 2851 @ (492 475)
+aligned (504 nodes, 503 edges) to (498 nodes, 497 edges): best local score = 3547 @ (502 497)
+aligned (583 nodes, 662 edges) to (496 nodes, 495 edges): best local score = 3891 @ (581 495)
+aligned (551 nodes, 594 edges) to (503 nodes, 502 edges): best local score = 3933 @ (549 502)
+aligned (614 nodes, 726 edges) to (494 nodes, 493 edges): best local score = 4231 @ (613 493)
+aligned (576 nodes, 642 edges) to (484 nodes, 483 edges): best local score = 3984 @ (575 483)
+aligned (583 nodes, 665 edges) to (353 nodes, 352 edges): best local score = 2133 @ (446 352)
+aligned (625 nodes, 749 edges) to (478 nodes, 477 edges): best local score = 3728 @ (624 477)
+aligned (646 nodes, 784 edges) to (493 nodes, 492 edges): best local score = 3984 @ (645 492)
+aligned (660 nodes, 817 edges) to (493 nodes, 492 edges): best local score = 4121 @ (659 492)
+aligned (665 nodes, 828 edges) to (483 nodes, 482 edges): best local score = 3978 @ (664 482)
+aligned (677 nodes, 851 edges) to (484 nodes, 483 edges): best local score = 3911 @ (676 483)
+aligned (675 nodes, 857 edges) to (496 nodes, 495 edges): best local score = 4107 @ (674 495)
+aligned (703 nodes, 901 edges) to (489 nodes, 488 edges): best local score = 4150 @ (702 488)
+aligned (689 nodes, 884 edges) to (506 nodes, 505 edges): best local score = 4131 @ (688 505)
+aligned (718 nodes, 932 edges) to (488 nodes, 487 edges): best local score = 4223 @ (717 487)
+aligned (709 nodes, 918 edges) to (493 nodes, 492 edges): best local score = 4111 @ (708 492)
+aligned (725 nodes, 953 edges) to (495 nodes, 494 edges): best local score = 4284 @ (724 494)
+aligned (727 nodes, 952 edges) to (494 nodes, 493 edges): best local score = 4083 @ (726 493)
+aligned (734 nodes, 974 edges) to (495 nodes, 494 edges): best local score = 4169 @ (733 494)
+aligned (746 nodes, 987 edges) to (491 nodes, 490 edges): best local score = 4042 @ (745 490)
+aligned (751 nodes, 1007 edges) to (497 nodes, 496 edges): best local score = 4073 @ (750 496)
+aligned (759 nodes, 1018 edges) to (478 nodes, 477 edges): best local score = 3880 @ (758 477)
+aligned (775 nodes, 1053 edges) to (487 nodes, 486 edges): best local score = 3995 @ (774 486)
+aligned (776 nodes, 1059 edges) to (501 nodes, 500 edges): best local score = 4318 @ (775 500)
+aligned (799 nodes, 1104 edges) to (502 nodes, 501 edges): best local score = 4249 @ (798 497)
+aligned (781 nodes, 1070 edges) to (494 nodes, 493 edges): best local score = 4151 @ (780 493)
+aligned (817 nodes, 1139 edges) to (493 nodes, 492 edges): best local score = 4117 @ (812 492)
+aligned (791 nodes, 1091 edges) to (498 nodes, 497 edges): best local score = 4239 @ (790 497)
+aligned (837 nodes, 1176 edges) to (500 nodes, 499 edges): best local score = 4394 @ (832 499)
+aligned (802 nodes, 1114 edges) to (493 nodes, 492 edges): best local score = 4171 @ (800 492)
+aligned (845 nodes, 1191 edges) to (493 nodes, 492 edges): best local score = 4170 @ (840 492)
+aligned (815 nodes, 1141 edges) to (498 nodes, 497 edges): best local score = 3918 @ (814 497)
+aligned (862 nodes, 1225 edges) to (498 nodes, 497 edges): best local score = 4221 @ (859 497)
+aligned (843 nodes, 1193 edges) to (489 nodes, 488 edges): best local score = 3521 @ (841 488)
+aligned (878 nodes, 1254 edges) to (503 nodes, 502 edges): best local score = 4167 @ (872 502)
+aligned (896 nodes, 1298 edges) to (506 nodes, 505 edges): best local score = 4172 @ (895 505)
+aligned (903 nodes, 1301 edges) to (495 nodes, 494 edges): best local score = 4181 @ (897 494)
+aligned (914 nodes, 1332 edges) to (486 nodes, 485 edges): best local score = 4114 @ (913 485)
+aligned (922 nodes, 1342 edges) to (497 nodes, 496 edges): best local score = 4113 @ (915 496)
+aligned (923 nodes, 1353 edges) to (501 nodes, 500 edges): best local score = 4177 @ (922 500)
+aligned (945 nodes, 1388 edges) to (474 nodes, 473 edges): best local score = 3707 @ (944 473)
+aligned (942 nodes, 1387 edges) to (487 nodes, 486 edges): best local score = 3981 @ (940 486)
+aligned (980 nodes, 1464 edges) to (491 nodes, 490 edges): best local score = 4287 @ (974 490)
+aligned (963 nodes, 1429 edges) to (488 nodes, 487 edges): best local score = 4067 @ (962 487)
+aligned (986 nodes, 1480 edges) to (489 nodes, 488 edges): best local score = 4188 @ (980 488)
+aligned (979 nodes, 1463 edges) to (500 nodes, 499 edges): best local score = 4343 @ (978 499)
+aligned (998 nodes, 1508 edges) to (499 nodes, 498 edges): best local score = 4364 @ (992 498)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 25 sequences incuding consensus were bundled.
+
+...Wrote 28 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_59
+acc 250992
+acc 277153
+acc 278784
+acc 205799
+acc 318478
+acc 321195
+acc 334800
+acc 348634
+acc 349537
+acc 359138
+acc 366286
+acc 362802
+acc 388776
+acc 385814
+acc 393918
+acc 395386
+acc 405870
+acc 412227
+acc 453376
+acc 444204
+acc 462423
+acc 458754
+acc 469944
+acc 489500
+*** WARNING: bundling ended prematurely after 4 bundles.
+No sequences fit inside this last bundle.
+A total of 25 sequences incuding consensus were bundled.
+
+...Wrote 29 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_60
+acc 234668
+acc 289168
+acc 303316
+acc 298750
+acc 325380
+acc 327668
+acc 343767
+acc 350384
+acc 358875
+acc 363330
+acc 373247
+acc 377425
+acc 401098
+acc 402781
+acc 418500
+acc 416585
+acc 429276
+acc 441634
+acc 446985
+acc 458234
+acc 447930
+acc 481180
+acc 482154
+acc 498002
+...Read 25 sequences from sequence file ../../../gendp-datasets/poa/poa_62...
+...Read 25 sequences from sequence file ../../../gendp-datasets/poa/poa_61...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (495 nodes, 494 edges) to (491 nodes, 490 edges): best local score = 3553 @ (492 490)
+aligned (480 nodes, 479 edges) to (500 nodes, 499 edges): best local score = 3617 @ (479 499)
+aligned (543 nodes, 584 edges) to (487 nodes, 486 edges): best local score = 4167 @ (541 486)
+aligned (554 nodes, 591 edges) to (494 nodes, 493 edges): best local score = 3695 @ (551 493)
+aligned (558 nodes, 614 edges) to (487 nodes, 486 edges): best local score = 3406 @ (557 486)
+aligned (585 nodes, 655 edges) to (483 nodes, 482 edges): best local score = 3895 @ (582 482)
+aligned (623 nodes, 731 edges) to (492 nodes, 491 edges): best local score = 4134 @ (622 491)
+aligned (604 nodes, 695 edges) to (515 nodes, 514 edges): best local score = 3134 @ (603 514)
+aligned (643 nodes, 773 edges) to (454 nodes, 453 edges): best local score = 3473 @ (642 453)
+aligned (719 nodes, 873 edges) to (495 nodes, 494 edges): best local score = 4085 @ (716 494)
+aligned (678 nodes, 842 edges) to (483 nodes, 482 edges): best local score = 4050 @ (677 481)
+aligned (732 nodes, 902 edges) to (464 nodes, 463 edges): best local score = 3492 @ (679 463)
+aligned (699 nodes, 885 edges) to (493 nodes, 492 edges): best local score = 4145 @ (698 491)
+aligned (778 nodes, 980 edges) to (485 nodes, 484 edges): best local score = 3990 @ (775 484)
+aligned (720 nodes, 926 edges) to (500 nodes, 499 edges): best local score = 4422 @ (717 499)
+aligned (802 nodes, 1023 edges) to (500 nodes, 499 edges): best local score = 4024 @ (799 499)
+aligned (730 nodes, 946 edges) to (491 nodes, 490 edges): best local score = 4305 @ (726 490)
+aligned (826 nodes, 1067 edges) to (498 nodes, 497 edges): best local score = 4042 @ (823 497)
+aligned (742 nodes, 971 edges) to (483 nodes, 482 edges): best local score = 3872 @ (738 482)
+aligned (844 nodes, 1098 edges) to (493 nodes, 492 edges): best local score = 3997 @ (841 492)
+aligned (778 nodes, 1040 edges) to (495 nodes, 494 edges): best local score = 4164 @ (775 494)
+aligned (860 nodes, 1133 edges) to (480 nodes, 479 edges): best local score = 4089 @ (857 479)
+aligned (803 nodes, 1085 edges) to (499 nodes, 498 edges): best local score = 4331 @ (800 498)
+aligned (869 nodes, 1153 edges) to (493 nodes, 492 edges): best local score = 4061 @ (866 492)
+aligned (818 nodes, 1114 edges) to (480 nodes, 479 edges): best local score = 4110 @ (815 479)
+aligned (888 nodes, 1189 edges) to (491 nodes, 490 edges): best local score = 4107 @ (884 489)
+aligned (840 nodes, 1157 edges) to (498 nodes, 497 edges): best local score = 4271 @ (837 497)
+aligned (901 nodes, 1218 edges) to (479 nodes, 478 edges): best local score = 4006 @ (897 478)
+aligned (857 nodes, 1190 edges) to (501 nodes, 500 edges): best local score = 4381 @ (853 500)
+aligned (916 nodes, 1251 edges) to (399 nodes, 398 edges): best local score = 3265 @ (699 398)
+aligned (871 nodes, 1216 edges) to (491 nodes, 490 edges): best local score = 4397 @ (868 490)
+aligned (937 nodes, 1288 edges) to (65 nodes, 64 edges): best local score = 550 @ (106 64)
+aligned (939 nodes, 1291 edges) to (495 nodes, 494 edges): best local score = 4239 @ (935 494)
+aligned (878 nodes, 1229 edges) to (501 nodes, 500 edges): best local score = 4204 @ (875 500)
+aligned (948 nodes, 1310 edges) to (503 nodes, 502 edges): best local score = 4257 @ (946 502)
+aligned (906 nodes, 1284 edges) to (498 nodes, 497 edges): best local score = 4327 @ (903 497)
+aligned (923 nodes, 1313 edges) to (490 nodes, 489 edges): best local score = 4150 @ (922 489)
+aligned (962 nodes, 1336 edges) to (488 nodes, 487 edges): best local score = 4236 @ (958 487)
+aligned (943 nodes, 1349 edges) to (489 nodes, 488 edges): best local score = 3645 @ (932 488)
+aligned (967 nodes, 1347 edges) to (497 nodes, 496 edges): best local score = 4062 @ (963 496)
+aligned (993 nodes, 1451 edges) to (501 nodes, 500 edges): best local score = 4314 @ (990 500)
+aligned (991 nodes, 1390 edges) to (487 nodes, 486 edges): best local score = 3454 @ (987 486)
+aligned (1013 nodes, 1491 edges) to (485 nodes, 484 edges): best local score = 4317 @ (1010 484)
+aligned (1053 nodes, 1511 edges) to (503 nodes, 502 edges): best local score = 4166 @ (1049 502)
+aligned (1022 nodes, 1511 edges) to (497 nodes, 496 edges): best local score = 4341 @ (1020 496)
+aligned (1073 nodes, 1550 edges) to (475 nodes, 474 edges): best local score = 3902 @ (1069 474)
+aligned (1036 nodes, 1542 edges) to (465 nodes, 464 edges): best local score = 3712 @ (1033 464)
+aligned (1090 nodes, 1583 edges) to (488 nodes, 487 edges): best local score = 4089 @ (1086 487)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 21 sequences incuding consensus were bundled.
+
+...Wrote 27 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_61
+acc 240000
+acc 264441
+acc 271746
+acc 306516
+acc 291922
+acc 327474
+acc 344607
+acc 360000
+acc 358430
+acc 358386
+acc 385110
+acc 400697
+acc 392640
+acc 418320
+acc 429357
+acc 427661
+acc 439878
+acc 451188
+acc 452270
+acc 461127
+acc 497493
+acc 491305
+acc 507934
+acc 481740
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 22 sequences incuding consensus were bundled.
+
+...Wrote 27 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_62
+acc 243045
+acc 273676
+acc 282555
+acc 311060
+acc 355905
+acc 339648
+acc 377330
+acc 401000
+acc 411348
+acc 416092
+acc 412800
+acc 428417
+acc 436008
+acc 431579
+acc 365484
+acc 60905
+acc 464805
+acc 476844
+acc 469456
+acc 480599
+acc 482617
+acc 529659
+acc 509675
+acc 531920
+...Read 19 sequences from sequence file ../../../gendp-datasets/poa/poa_64...
+...Read 21 sequences from sequence file ../../../gendp-datasets/poa/poa_63...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (489 nodes, 488 edges) to (499 nodes, 498 edges): best local score = 3695 @ (488 498)
+aligned (502 nodes, 501 edges) to (499 nodes, 498 edges): best local score = 3658 @ (501 498)
+aligned (532 nodes, 568 edges) to (495 nodes, 494 edges): best local score = 4051 @ (531 494)
+aligned (545 nodes, 582 edges) to (510 nodes, 509 edges): best local score = 3817 @ (544 509)
+aligned (551 nodes, 604 edges) to (494 nodes, 493 edges): best local score = 4028 @ (550 493)
+aligned (586 nodes, 656 edges) to (416 nodes, 415 edges): best local score = 3446 @ (499 415)
+aligned (595 nodes, 685 edges) to (487 nodes, 486 edges): best local score = 4066 @ (594 486)
+aligned (572 nodes, 643 edges) to (487 nodes, 486 edges): best local score = 3923 @ (571 486)
+aligned (592 nodes, 688 edges) to (492 nodes, 491 edges): best local score = 4068 @ (591 491)
+aligned (601 nodes, 709 edges) to (495 nodes, 494 edges): best local score = 4047 @ (600 494)
+aligned (611 nodes, 728 edges) to (177 nodes, 176 edges): best local score = 1322 @ (203 176)
+aligned (620 nodes, 748 edges) to (491 nodes, 490 edges): best local score = 4119 @ (619 490)
+aligned (628 nodes, 759 edges) to (493 nodes, 492 edges): best local score = 4075 @ (627 492)
+aligned (636 nodes, 778 edges) to (499 nodes, 498 edges): best local score = 4287 @ (635 496)
+aligned (645 nodes, 795 edges) to (487 nodes, 486 edges): best local score = 3970 @ (644 486)
+aligned (646 nodes, 798 edges) to (493 nodes, 492 edges): best local score = 4070 @ (643 492)
+aligned (670 nodes, 847 edges) to (502 nodes, 501 edges): best local score = 4253 @ (669 501)
+aligned (659 nodes, 826 edges) to (494 nodes, 493 edges): best local score = 4142 @ (656 493)
+aligned (686 nodes, 878 edges) to (500 nodes, 499 edges): best local score = 4069 @ (685 499)
+aligned (669 nodes, 852 edges) to (491 nodes, 490 edges): best local score = 4052 @ (666 490)
+aligned (710 nodes, 922 edges) to (254 nodes, 253 edges): best local score = 2120 @ (354 253)
+aligned (728 nodes, 951 edges) to (500 nodes, 499 edges): best local score = 4199 @ (723 499)
+aligned (685 nodes, 888 edges) to (509 nodes, 508 edges): best local score = 4145 @ (684 508)
+aligned (744 nodes, 984 edges) to (488 nodes, 487 edges): best local score = 4018 @ (743 487)
+aligned (707 nodes, 928 edges) to (480 nodes, 479 edges): best local score = 3582 @ (704 479)
+aligned (750 nodes, 1017 edges) to (497 nodes, 496 edges): best local score = 4231 @ (747 496)
+aligned (763 nodes, 1024 edges) to (473 nodes, 472 edges): best local score = 3919 @ (762 472)
+aligned (760 nodes, 1037 edges) to (62 nodes, 61 edges): best local score = 539 @ (98 61)
+aligned (775 nodes, 1055 edges) to (488 nodes, 487 edges): best local score = 3497 @ (774 487)
+aligned (762 nodes, 1041 edges) to (499 nodes, 498 edges): best local score = 4206 @ (759 498)
+aligned (840 nodes, 1170 edges) to (505 nodes, 504 edges): best local score = 4332 @ (839 504)
+aligned (776 nodes, 1069 edges) to (497 nodes, 496 edges): best local score = 4088 @ (772 496)
+aligned (853 nodes, 1193 edges) to (486 nodes, 485 edges): best local score = 3966 @ (852 485)
+aligned (797 nodes, 1110 edges) to (483 nodes, 482 edges): best local score = 3387 @ (790 482)
+aligned (867 nodes, 1238 edges) to (489 nodes, 488 edges): best local score = 3945 @ (864 488)
+aligned (873 nodes, 1233 edges) to (477 nodes, 476 edges): best local score = 3904 @ (863 475)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 19 sequences incuding consensus were bundled.
+
+aligned (891 nodes, 1282 edges) to (481 nodes, 480 edges): best local score = 4037 @ (890 480)
+...Wrote 21 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_64
+acc 244011
+acc 263340
+acc 272194
+acc 278564
+acc 291264
+acc 108147
+acc 309604
+acc 314115
+acc 336340
+acc 343000
+acc 180340
+acc 364000
+acc 363072
+acc 360899
+acc 378200
+acc 424200
+acc 414558
+acc 416421
+aligned (905 nodes, 1314 edges) to (504 nodes, 503 edges): best local score = 4191 @ (902 503)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 21 sequences incuding consensus were bundled.
+
+...Wrote 24 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_63
+acc 250498
+acc 277950
+acc 243776
+acc 289765
+acc 297495
+acc 304420
+acc 317364
+acc 318478
+acc 325546
+acc 328479
+acc 348665
+acc 339360
+acc 372750
+acc 47120
+acc 380238
+acc 385672
+acc 384951
+acc 423963
+acc 428571
+acc 456120
+...Read 15 sequences from sequence file ../../../gendp-datasets/poa/poa_66...
+...Read 17 sequences from sequence file ../../../gendp-datasets/poa/poa_65...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (500 nodes, 499 edges) to (493 nodes, 492 edges): best local score = 3719 @ (499 492)
+aligned (505 nodes, 504 edges) to (502 nodes, 501 edges): best local score = 3191 @ (504 501)
+aligned (535 nodes, 569 edges) to (506 nodes, 505 edges): best local score = 4138 @ (534 505)
+aligned (569 nodes, 628 edges) to (497 nodes, 496 edges): best local score = 3793 @ (568 496)
+aligned (561 nodes, 620 edges) to (498 nodes, 497 edges): best local score = 4185 @ (560 497)
+aligned (595 nodes, 685 edges) to (487 nodes, 486 edges): best local score = 3579 @ (594 486)
+aligned (578 nodes, 655 edges) to (40 nodes, 39 edges): best local score = 353 @ (44 39)
+aligned (578 nodes, 655 edges) to (497 nodes, 496 edges): best local score = 4205 @ (577 496)
+aligned (639 nodes, 767 edges) to (495 nodes, 494 edges): best local score = 3914 @ (638 494)
+aligned (596 nodes, 689 edges) to (481 nodes, 480 edges): best local score = 3689 @ (594 480)
+aligned (661 nodes, 814 edges) to (503 nodes, 502 edges): best local score = 4073 @ (660 502)
+aligned (628 nodes, 756 edges) to (502 nodes, 501 edges): best local score = 4160 @ (627 501)
+aligned (684 nodes, 855 edges) to (500 nodes, 499 edges): best local score = 4202 @ (683 499)
+aligned (655 nodes, 802 edges) to (503 nodes, 502 edges): best local score = 4131 @ (653 498)
+aligned (694 nodes, 876 edges) to (497 nodes, 496 edges): best local score = 4000 @ (693 496)
+aligned (682 nodes, 848 edges) to (506 nodes, 505 edges): best local score = 4281 @ (677 505)
+aligned (717 nodes, 920 edges) to (497 nodes, 496 edges): best local score = 3958 @ (716 496)
+aligned (701 nodes, 880 edges) to (488 nodes, 487 edges): best local score = 4162 @ (696 487)
+aligned (748 nodes, 980 edges) to (484 nodes, 483 edges): best local score = 3889 @ (747 483)
+aligned (712 nodes, 903 edges) to (504 nodes, 503 edges): best local score = 4294 @ (706 502)
+aligned (769 nodes, 1022 edges) to (490 nodes, 489 edges): best local score = 3377 @ (767 487)
+aligned (731 nodes, 936 edges) to (484 nodes, 483 edges): best local score = 3693 @ (725 483)
+aligned (834 nodes, 1143 edges) to (505 nodes, 504 edges): best local score = 3943 @ (831 504)
+aligned (769 nodes, 1010 edges) to (481 nodes, 480 edges): best local score = 3451 @ (765 480)
+aligned (866 nodes, 1200 edges) to (489 nodes, 488 edges): best local score = 4108 @ (863 488)
+aligned (827 nodes, 1125 edges) to (494 nodes, 493 edges): best local score = 4064 @ (821 493)
+aligned (873 nodes, 1218 edges) to (494 nodes, 493 edges): best local score = 4234 @ (870 493)
+aligned (856 nodes, 1181 edges) to (505 nodes, 504 edges): best local score = 4380 @ (850 504)
+aligned (881 nodes, 1232 edges) to (483 nodes, 482 edges): best local score = 4058 @ (878 482)
+aligned (869 nodes, 1204 edges) to (490 nodes, 489 edges): best local score = 4110 @ (863 489)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 15 sequences incuding consensus were bundled.
+
+...Wrote 18 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_66
+acc 253510
+acc 282793
+acc 289765
+acc 316305
+acc 332483
+acc 342000
+acc 344918
+acc 356349
+acc 362032
+acc 376810
+acc 421170
+acc 423474
+acc 431262
+acc 425523
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 17 sequences incuding consensus were bundled.
+
+...Wrote 20 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_65
+acc 246500
+acc 270710
+acc 279378
+acc 23120
+acc 287266
+acc 286676
+acc 315256
+acc 329465
+acc 345092
+acc 342088
+acc 358848
+acc 353804
+acc 369889
+acc 408538
+acc 432280
+acc 425810
+...Read 15 sequences from sequence file ../../../gendp-datasets/poa/poa_67...
+...Read 13 sequences from sequence file ../../../gendp-datasets/poa/poa_68...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (495 nodes, 494 edges) to (495 nodes, 494 edges): best local score = 3392 @ (494 494)
+aligned (526 nodes, 525 edges) to (495 nodes, 494 edges): best local score = 3291 @ (524 493)
+aligned (549 nodes, 592 edges) to (492 nodes, 491 edges): best local score = 3960 @ (548 491)
+aligned (576 nodes, 639 edges) to (230 nodes, 229 edges): best local score = 1777 @ (265 229)
+aligned (590 nodes, 666 edges) to (505 nodes, 504 edges): best local score = 3832 @ (588 504)
+aligned (565 nodes, 626 edges) to (494 nodes, 493 edges): best local score = 3430 @ (564 493)
+aligned (624 nodes, 736 edges) to (496 nodes, 495 edges): best local score = 3649 @ (621 495)
+aligned (621 nodes, 733 edges) to (496 nodes, 495 edges): best local score = 3993 @ (620 495)
+aligned (665 nodes, 821 edges) to (304 nodes, 303 edges): best local score = 2405 @ (403 303)
+aligned (646 nodes, 778 edges) to (497 nodes, 496 edges): best local score = 4097 @ (645 496)
+aligned (681 nodes, 858 edges) to (491 nodes, 490 edges): best local score = 4006 @ (679 490)
+aligned (660 nodes, 805 edges) to (510 nodes, 509 edges): best local score = 4111 @ (659 509)
+aligned (699 nodes, 899 edges) to (503 nodes, 502 edges): best local score = 4128 @ (697 502)
+aligned (680 nodes, 840 edges) to (502 nodes, 501 edges): best local score = 4034 @ (679 501)
+aligned (718 nodes, 936 edges) to (505 nodes, 504 edges): best local score = 4249 @ (716 504)
+aligned (700 nodes, 878 edges) to (501 nodes, 500 edges): best local score = 4202 @ (699 500)
+aligned (731 nodes, 961 edges) to (491 nodes, 490 edges): best local score = 4135 @ (729 490)
+aligned (709 nodes, 898 edges) to (485 nodes, 484 edges): best local score = 3895 @ (708 484)
+aligned (744 nodes, 990 edges) to (490 nodes, 489 edges): best local score = 4061 @ (742 489)
+aligned (725 nodes, 938 edges) to (493 nodes, 492 edges): best local score = 3919 @ (724 492)
+aligned (764 nodes, 1029 edges) to (509 nodes, 508 edges): best local score = 3760 @ (760 497)
+aligned (752 nodes, 988 edges) to (486 nodes, 485 edges): best local score = 4043 @ (751 485)
+aligned (820 nodes, 1120 edges) to (498 nodes, 497 edges): best local score = 4122 @ (807 497)
+aligned (757 nodes, 1005 edges) to (494 nodes, 493 edges): best local score = 4022 @ (756 493)
+aligned (834 nodes, 1148 edges) to (503 nodes, 502 edges): best local score = 4142 @ (821 502)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 13 sequences incuding consensus were bundled.
+
+...Wrote 15 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_68
+acc 245025
+acc 270108
+acc 279110
+acc 308016
+acc 321062
+acc 336600
+acc 341360
+acc 350700
+acc 343865
+acc 357425
+acc 365472
+acc 373958
+aligned (861 nodes, 1198 edges) to (501 nodes, 500 edges): best local score = 4225 @ (848 500)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 15 sequences incuding consensus were bundled.
+
+...Wrote 18 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_67
+acc 260370
+acc 132480
+acc 297950
+acc 309504
+acc 202160
+acc 334371
+acc 351597
+acc 362590
+acc 358921
+acc 364560
+acc 388876
+acc 408360
+acc 419502
+acc 431361
+...Read 13 sequences from sequence file ../../../gendp-datasets/poa/poa_70...
+...Read 13 sequences from sequence file ../../../gendp-datasets/poa/poa_69...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (489 nodes, 488 edges) to (483 nodes, 482 edges): best local score = 3279 @ (488 482)
+aligned (504 nodes, 503 edges) to (501 nodes, 500 edges): best local score = 3661 @ (501 497)
+aligned (545 nodes, 594 edges) to (500 nodes, 499 edges): best local score = 3480 @ (544 499)
+aligned (545 nodes, 591 edges) to (511 nodes, 510 edges): best local score = 4077 @ (544 510)
+aligned (596 nodes, 696 edges) to (490 nodes, 489 edges): best local score = 3464 @ (595 489)
+aligned (570 nodes, 643 edges) to (495 nodes, 494 edges): best local score = 3239 @ (569 494)
+aligned (655 nodes, 806 edges) to (500 nodes, 499 edges): best local score = 4118 @ (654 499)
+aligned (640 nodes, 772 edges) to (502 nodes, 501 edges): best local score = 4283 @ (639 501)
+aligned (674 nodes, 846 edges) to (488 nodes, 487 edges): best local score = 3987 @ (673 487)
+aligned (652 nodes, 796 edges) to (486 nodes, 485 edges): best local score = 3421 @ (651 485)
+aligned (710 nodes, 909 edges) to (492 nodes, 491 edges): best local score = 4160 @ (709 491)
+aligned (696 nodes, 895 edges) to (494 nodes, 493 edges): best local score = 4169 @ (695 493)
+aligned (723 nodes, 937 edges) to (491 nodes, 490 edges): best local score = 3972 @ (714 490)
+aligned (706 nodes, 918 edges) to (484 nodes, 483 edges): best local score = 3921 @ (705 483)
+aligned (729 nodes, 968 edges) to (491 nodes, 490 edges): best local score = 3940 @ (726 490)
+aligned (749 nodes, 985 edges) to (494 nodes, 493 edges): best local score = 4113 @ (748 493)
+aligned (758 nodes, 1022 edges) to (331 nodes, 330 edges): best local score = 2750 @ (505 330)
+aligned (768 nodes, 1023 edges) to (499 nodes, 498 edges): best local score = 4220 @ (767 498)
+aligned (767 nodes, 1042 edges) to (493 nodes, 492 edges): best local score = 4117 @ (766 492)
+aligned (778 nodes, 1047 edges) to (503 nodes, 502 edges): best local score = 4044 @ (777 502)
+aligned (779 nodes, 1071 edges) to (494 nodes, 493 edges): best local score = 4013 @ (778 493)
+aligned (803 nodes, 1094 edges) to (502 nodes, 501 edges): best local score = 4228 @ (802 501)
+aligned (802 nodes, 1115 edges) to (478 nodes, 477 edges): best local score = 4058 @ (780 477)
+aligned (817 nodes, 1123 edges) to (499 nodes, 498 edges): best local score = 4396 @ (816 498)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 13 sequences incuding consensus were bundled.
+
+...Wrote 15 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_70
+acc 236187
+acc 272500
+acc 292040
+acc 327500
+acc 328912
+acc 343824
+acc 341704
+acc 357939
+acc 250898
+acc 378131
+acc 384826
+acc 383356
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 13 sequences incuding consensus were bundled.
+
+...Wrote 16 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_69
+acc 252504
+acc 278495
+acc 282150
+acc 321280
+acc 316872
+acc 349320
+acc 354993
+acc 370006
+acc 383232
+acc 391334
+acc 403106
+acc 407683
+...Read 11 sequences from sequence file ../../../gendp-datasets/poa/poa_71...
+...Read 11 sequences from sequence file ../../../gendp-datasets/poa/poa_72...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (499 nodes, 498 edges) to (498 nodes, 497 edges): best local score = 3237 @ (496 496)
+aligned (661 nodes, 660 edges) to (376 nodes, 375 edges): best local score = 2134 @ (390 374)
+cpu.
+aligned (744 nodes, 802 edges) to (499 nodes, 498 edges): best local score = 3368 @ (616 498)
+aligned (564 nodes, 617 edges) to (506 nodes, 505 edges): best local score = 3822 @ (562 505)
+aligned (599 nodes, 688 edges) to (491 nodes, 490 edges): best local score = 3771 @ (598 490)
+cpu.
+aligned (819 nodes, 935 edges) to (258 nodes, 257 edges): best local score = 1874 @ (318 257)
+cpu.
+aligned (842 nodes, 975 edges) to (492 nodes, 491 edges): best local score = 3897 @ (714 490)
+aligned (629 nodes, 756 edges) to (502 nodes, 501 edges): best local score = 3697 @ (628 501)
+aligned (678 nodes, 841 edges) to (501 nodes, 500 edges): best local score = 4337 @ (677 500)
+cpu.
+aligned (860 nodes, 1018 edges) to (496 nodes, 495 edges): best local score = 4177 @ (731 495)
+aligned (683 nodes, 853 edges) to (507 nodes, 506 edges): best local score = 4186 @ (682 506)
+cpu.
+aligned (873 nodes, 1048 edges) to (503 nodes, 502 edges): best local score = 4290 @ (744 502)
+aligned (702 nodes, 890 edges) to (493 nodes, 492 edges): best local score = 3939 @ (701 492)
+cpu.
+aligned (883 nodes, 1070 edges) to (502 nodes, 501 edges): best local score = 4319 @ (754 501)
+aligned (735 nodes, 948 edges) to (477 nodes, 476 edges): best local score = 3753 @ (734 476)
+cpu.
+aligned (895 nodes, 1092 edges) to (504 nodes, 503 edges): best local score = 4024 @ (766 503)
+aligned (764 nodes, 1007 edges) to (511 nodes, 510 edges): best local score = 4238 @ (762 510)
+aligned (779 nodes, 1035 edges) to (514 nodes, 513 edges): best local score = 4236 @ (776 510)
+cpu.
+aligned (920 nodes, 1142 edges) to (500 nodes, 499 edges): best local score = 4072 @ (791 499)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 11 sequences incuding consensus were bundled.
+
+...Wrote 13 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_71
+acc 248502
+acc 285384
+acc 294109
+acc 315758
+acc 339678
+acc 346281
+acc 346086
+acc 350595
+acc 390404
+acc 400406
+cpu.
+aligned (942 nodes, 1183 edges) to (498 nodes, 497 edges): best local score = 4225 @ (813 497)
+*** WARNING: bundling ended prematurely after 3 bundles.
+No sequences fit inside this last bundle.
+A total of 11 sequences incuding consensus were bundled.
+
+...Wrote 14 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_72
+acc 248536
+cpu 371256
+cpu 211302
+cpu 414264
+cpu 426560
+cpu 439119
+cpu 443266
+cpu 451080
+cpu 460000
+cpu 469116
+...Read 9 sequences from sequence file ../../../gendp-datasets/poa/poa_74...
+...Read 9 sequences from sequence file ../../../gendp-datasets/poa/poa_73...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (424 nodes, 423 edges) to (496 nodes, 495 edges): best local score = 3115 @ (423 425)
+aligned (493 nodes, 492 edges) to (531 nodes, 530 edges): best local score = 3427 @ (492 529)
+aligned (532 nodes, 561 edges) to (499 nodes, 498 edges): best local score = 4175 @ (531 498)
+aligned (567 nodes, 608 edges) to (483 nodes, 482 edges): best local score = 3817 @ (566 482)
+aligned (547 nodes, 590 edges) to (497 nodes, 496 edges): best local score = 4231 @ (546 496)
+aligned (589 nodes, 655 edges) to (496 nodes, 495 edges): best local score = 4256 @ (588 495)
+aligned (559 nodes, 613 edges) to (449 nodes, 448 edges): best local score = 3701 @ (510 448)
+aligned (597 nodes, 676 edges) to (496 nodes, 495 edges): best local score = 4190 @ (596 495)
+aligned (571 nodes, 643 edges) to (508 nodes, 507 edges): best local score = 4193 @ (570 507)
+aligned (606 nodes, 698 edges) to (508 nodes, 507 edges): best local score = 4008 @ (605 507)
+aligned (592 nodes, 676 edges) to (499 nodes, 498 edges): best local score = 4205 @ (591 498)
+aligned (632 nodes, 745 edges) to (496 nodes, 495 edges): best local score = 4014 @ (631 495)
+aligned (604 nodes, 704 edges) to (484 nodes, 483 edges): best local score = 4019 @ (603 483)
+aligned (655 nodes, 791 edges) to (481 nodes, 480 edges): best local score = 4067 @ (650 480)
+aligned (614 nodes, 731 edges) to (496 nodes, 495 edges): best local score = 4033 @ (613 495)
+aligned (661 nodes, 811 edges) to (509 nodes, 508 edges): best local score = 4279 @ (660 508)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 9 sequences incuding consensus were bundled.
+
+...Wrote 10 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_74
+acc 210304
+acc 265468
+acc 271859
+acc 250991
+acc 290068
+acc 295408
+acc 292336
+acc 304544
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 9 sequences incuding consensus were bundled.
+
+...Wrote 11 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_73
+acc 261783
+acc 273861
+acc 292144
+acc 296112
+acc 307848
+acc 313472
+acc 315055
+acc 336449
+...Read 7 sequences from sequence file ../../../gendp-datasets/poa/poa_75...
+...Read 6 sequences from sequence file ../../../gendp-datasets/poa/poa_76...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (46 nodes, 45 edges) to (495 nodes, 494 edges): best local score = 388 @ (45 46)
+aligned (492 nodes, 491 edges) to (505 nodes, 504 edges): best local score = 3534 @ (491 504)
+aligned (496 nodes, 497 edges) to (503 nodes, 502 edges): best local score = 3768 @ (495 502)
+aligned (545 nodes, 580 edges) to (502 nodes, 501 edges): best local score = 3904 @ (544 501)
+aligned (538 nodes, 574 edges) to (497 nodes, 496 edges): best local score = 4028 @ (537 496)
+aligned (570 nodes, 632 edges) to (488 nodes, 487 edges): best local score = 3849 @ (568 485)
+aligned (557 nodes, 611 edges) to (494 nodes, 493 edges): best local score = 3850 @ (556 493)
+aligned (591 nodes, 672 edges) to (341 nodes, 340 edges): best local score = 2799 @ (390 340)
+aligned (589 nodes, 674 edges) to (491 nodes, 490 edges): best local score = 3937 @ (588 490)
+aligned (601 nodes, 695 edges) to (513 nodes, 512 edges): best local score = 3991 @ (598 512)
+aligned (613 nodes, 725 edges) to (499 nodes, 498 edges): best local score = 4046 @ (611 498)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 6 sequences incuding consensus were bundled.
+
+...Wrote 7 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_76
+acc 248460
+acc 273590
+acc 278160
+acc 201531
+acc 308313
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 7 sequences incuding consensus were bundled.
+
+...Wrote 8 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_75
+acc 22770
+acc 249488
+acc 267386
+acc 275158
+acc 289199
+acc 305887
+...Read 5 sequences from sequence file ../../../gendp-datasets/poa/poa_78...
+...Read 5 sequences from sequence file ../../../gendp-datasets/poa/poa_77...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (494 nodes, 493 edges) to (495 nodes, 494 edges): best local score = 3810 @ (493 494)
+aligned (508 nodes, 507 edges) to (507 nodes, 506 edges): best local score = 3946 @ (507 506)
+aligned (524 nodes, 553 edges) to (493 nodes, 492 edges): best local score = 3872 @ (522 490)
+aligned (535 nodes, 560 edges) to (500 nodes, 499 edges): best local score = 3934 @ (534 499)
+aligned (552 nodes, 605 edges) to (490 nodes, 489 edges): best local score = 3924 @ (548 489)
+aligned (555 nodes, 605 edges) to (500 nodes, 499 edges): best local score = 3907 @ (554 499)
+aligned (580 nodes, 660 edges) to (494 nodes, 493 edges): best local score = 4149 @ (577 493)
+aligned (578 nodes, 654 edges) to (497 nodes, 496 edges): best local score = 3996 @ (577 496)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 5 sequences incuding consensus were bundled.
+
+...Wrote 6 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_78
+acc 244530
+acc 258332
+acc 270480
+acc 286520
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 5 sequences incuding consensus were bundled.
+
+...Wrote 6 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_77
+acc 257556
+acc 267500
+acc 277500
+acc 287266
+...Read 5 sequences from sequence file ../../../gendp-datasets/poa/poa_79...
+...Read 5 sequences from sequence file ../../../gendp-datasets/poa/poa_80...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (493 nodes, 492 edges) to (497 nodes, 496 edges): best local score = 3753 @ (490 491)
+aligned (502 nodes, 501 edges) to (501 nodes, 500 edges): best local score = 3789 @ (501 500)
+aligned (540 nodes, 570 edges) to (498 nodes, 497 edges): best local score = 4131 @ (539 497)
+aligned (545 nodes, 578 edges) to (511 nodes, 510 edges): best local score = 4090 @ (544 510)
+aligned (556 nodes, 606 edges) to (489 nodes, 488 edges): best local score = 3918 @ (554 488)
+aligned (574 nodes, 629 edges) to (99 nodes, 98 edges): best local score = 840 @ (112 98)
+aligned (574 nodes, 631 edges) to (505 nodes, 504 edges): best local score = 4204 @ (573 504)
+aligned (577 nodes, 653 edges) to (499 nodes, 498 edges): best local score = 4123 @ (576 498)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 5 sequences incuding consensus were bundled.
+
+...Wrote 6 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_80
+acc 251502
+acc 278495
+acc 56826
+acc 289870
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 5 sequences incuding consensus were bundled.
+
+...Wrote 6 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_79
+acc 245021
+acc 268920
+acc 271884
+acc 287923
+...Read 2 sequences from sequence file ../../../gendp-datasets/poa/poa_82...
+...Read 4 sequences from sequence file ../../../gendp-datasets/poa/poa_81...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (159 nodes, 158 edges) to (148 nodes, 147 edges): best local score = 1034 @ (148 147)
+aligned (227 nodes, 226 edges) to (47 nodes, 46 edges): best local score = 326 @ (46 46)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 2 sequences incuding consensus were bundled.
+
+...Wrote 3 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_82
+acc 10669
+aligned (172 nodes, 185 edges) to (499 nodes, 498 edges): best local score = 1193 @ (171 160)
+aligned (523 nodes, 548 edges) to (501 nodes, 500 edges): best local score = 3864 @ (522 500)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 4 sequences incuding consensus were bundled.
+
+...Wrote 5 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_81
+acc 23532
+acc 85828
+acc 262023
+...Read 2 sequences from sequence file ../../../gendp-datasets/poa/poa_83...
+...Read 2 sequences from sequence file ../../../gendp-datasets/poa/poa_84...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (498 nodes, 497 edges) to (401 nodes, 400 edges): best local score = 2671 @ (496 399)
+aligned (486 nodes, 485 edges) to (505 nodes, 504 edges): best local score = 3428 @ (485 504)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 2 sequences incuding consensus were bundled.
+
+...Wrote 3 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_83
+acc 199698
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 2 sequences incuding consensus were bundled.
+
+...Wrote 3 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_84
+acc 245430
+...Read 2 sequences from sequence file ../../../gendp-datasets/poa/poa_85...
+...Read 3 sequences from sequence file ../../../gendp-datasets/poa/poa_86...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (492 nodes, 491 edges) to (491 nodes, 490 edges): best local score = 3581 @ (491 490)
+aligned (483 nodes, 482 edges) to (510 nodes, 509 edges): best local score = 3547 @ (482 509)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 2 sequences incuding consensus were bundled.
+
+...Wrote 3 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_85
+acc 241572
+aligned (532 nodes, 563 edges) to (182 nodes, 181 edges): best local score = 1445 @ (531 181)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 3 sequences incuding consensus were bundled.
+
+...Wrote 4 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_86
+acc 246330
+acc 96824
+...Read 3 sequences from sequence file ../../../gendp-datasets/poa/poa_87...
+...Read 4 sequences from sequence file ../../../gendp-datasets/poa/poa_88...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (505 nodes, 504 edges) to (490 nodes, 489 edges): best local score = 3579 @ (503 489)
+aligned (512 nodes, 511 edges) to (499 nodes, 498 edges): best local score = 3604 @ (511 498)
+aligned (538 nodes, 573 edges) to (505 nodes, 504 edges): best local score = 4008 @ (537 504)
+aligned (548 nodes, 587 edges) to (495 nodes, 494 edges): best local score = 3864 @ (542 491)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 3 sequences incuding consensus were bundled.
+
+...Wrote 4 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_87
+acc 247450
+acc 271690
+aligned (571 nodes, 632 edges) to (80 nodes, 79 edges): best local score = 534 @ (568 79)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 4 sequences incuding consensus were bundled.
+
+...Wrote 6 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_88
+acc 255488
+acc 271260
+acc 45680
+...Read 4 sequences from sequence file ../../../gendp-datasets/poa/poa_90...
+...Read 4 sequences from sequence file ../../../gendp-datasets/poa/poa_89...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (505 nodes, 504 edges) to (495 nodes, 494 edges): best local score = 3771 @ (504 494)
+aligned (495 nodes, 494 edges) to (503 nodes, 502 edges): best local score = 3751 @ (491 498)
+aligned (536 nodes, 566 edges) to (499 nodes, 498 edges): best local score = 3830 @ (535 498)
+aligned (532 nodes, 563 edges) to (504 nodes, 503 edges): best local score = 4084 @ (531 503)
+aligned (567 nodes, 622 edges) to (495 nodes, 494 edges): best local score = 3869 @ (566 494)
+aligned (552 nodes, 600 edges) to (494 nodes, 493 edges): best local score = 3760 @ (551 493)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 4 sequences incuding consensus were bundled.
+
+...Wrote 5 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_89
+acc 249975
+acc 268128
+acc 272688
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 4 sequences incuding consensus were bundled.
+
+...Wrote 5 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_90
+acc 248985
+acc 267464
+acc 280665
+...Read 4 sequences from sequence file ../../../gendp-datasets/poa/poa_92...
+...Read 4 sequences from sequence file ../../../gendp-datasets/poa/poa_91...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (509 nodes, 508 edges) to (502 nodes, 501 edges): best local score = 3755 @ (505 500)
+aligned (503 nodes, 502 edges) to (498 nodes, 497 edges): best local score = 3858 @ (502 497)
+aligned (531 nodes, 558 edges) to (504 nodes, 503 edges): best local score = 4201 @ (530 503)
+aligned (543 nodes, 572 edges) to (504 nodes, 503 edges): best local score = 3951 @ (541 503)
+aligned (547 nodes, 592 edges) to (501 nodes, 500 edges): best local score = 4077 @ (546 500)
+aligned (564 nodes, 619 edges) to (492 nodes, 491 edges): best local score = 3982 @ (562 491)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 4 sequences incuding consensus were bundled.
+
+...Wrote 5 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_92
+acc 250494
+acc 267624
+acc 274047
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 4 sequences incuding consensus were bundled.
+
+...Wrote 5 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_91
+acc 255518
+acc 273672
+acc 277488
+...Read 4 sequences from sequence file ../../../gendp-datasets/poa/poa_93...
+...Read 4 sequences from sequence file ../../../gendp-datasets/poa/poa_94...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (501 nodes, 500 edges) to (505 nodes, 504 edges): best local score = 3964 @ (500 504)
+aligned (501 nodes, 500 edges) to (501 nodes, 500 edges): best local score = 3754 @ (500 500)
+aligned (534 nodes, 571 edges) to (501 nodes, 500 edges): best local score = 3979 @ (531 500)
+aligned (524 nodes, 545 edges) to (509 nodes, 508 edges): best local score = 4021 @ (523 508)
+aligned (549 nodes, 592 edges) to (492 nodes, 491 edges): best local score = 4104 @ (548 490)
+aligned (555 nodes, 614 edges) to (504 nodes, 503 edges): best local score = 4227 @ (554 503)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 4 sequences incuding consensus were bundled.
+
+...Wrote 5 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_93
+acc 253005
+acc 266716
+acc 270108
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 4 sequences incuding consensus were bundled.
+
+...Wrote 5 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_94
+acc 251001
+acc 267534
+acc 279720
+...Read 6 sequences from sequence file ../../../gendp-datasets/poa/poa_95...
+...Read 6 sequences from sequence file ../../../gendp-datasets/poa/poa_96...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (507 nodes, 506 edges) to (507 nodes, 506 edges): best local score = 3817 @ (506 506)
+aligned (488 nodes, 487 edges) to (498 nodes, 497 edges): best local score = 3769 @ (487 497)
+aligned (529 nodes, 560 edges) to (484 nodes, 483 edges): best local score = 3911 @ (528 483)
+aligned (546 nodes, 581 edges) to (496 nodes, 495 edges): best local score = 4222 @ (545 495)
+aligned (553 nodes, 609 edges) to (502 nodes, 501 edges): best local score = 3465 @ (552 501)
+aligned (555 nodes, 600 edges) to (510 nodes, 509 edges): best local score = 4249 @ (554 509)
+aligned (629 nodes, 742 edges) to (499 nodes, 498 edges): best local score = 4157 @ (628 498)
+aligned (572 nodes, 629 edges) to (420 nodes, 419 edges): best local score = 3292 @ (571 419)
+aligned (602 nodes, 683 edges) to (223 nodes, 222 edges): best local score = 1926 @ (601 222)
+aligned (649 nodes, 783 edges) to (498 nodes, 497 edges): best local score = 4389 @ (648 497)
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 6 sequences incuding consensus were bundled.
+
+...Wrote 7 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_95
+acc 257049
+acc 270816
+acc 283050
+acc 240240
+acc 134246
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 6 sequences incuding consensus were bundled.
+
+...Wrote 8 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_96
+acc 243024
+acc 256036
+acc 277606
+acc 313871
+acc 323202
+...Read 6 sequences from sequence file ../../../gendp-datasets/poa/poa_97...
+...Read 7 sequences from sequence file ../../../gendp-datasets/poa/poa_98...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (503 nodes, 502 edges) to (493 nodes, 492 edges): best local score = 3534 @ (502 492)
+aligned (507 nodes, 506 edges) to (505 nodes, 504 edges): best local score = 3727 @ (505 504)
+aligned (545 nodes, 582 edges) to (499 nodes, 498 edges): best local score = 4002 @ (544 498)
+aligned (542 nodes, 571 edges) to (490 nodes, 489 edges): best local score = 3882 @ (541 489)
+aligned (566 nodes, 621 edges) to (505 nodes, 504 edges): best local score = 3473 @ (565 504)
+aligned (554 nodes, 602 edges) to (491 nodes, 490 edges): best local score = 3336 @ (549 489)
+aligned (610 nodes, 712 edges) to (501 nodes, 500 edges): best local score = 4044 @ (609 499)
+aligned (632 nodes, 731 edges) to (496 nodes, 495 edges): best local score = 3833 @ (631 495)
+aligned (628 nodes, 748 edges) to (498 nodes, 497 edges): best local score = 4151 @ (626 497)
+aligned (659 nodes, 784 edges) to (503 nodes, 502 edges): best local score = 4217 @ (658 502)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 6 sequences incuding consensus were bundled.
+
+...Wrote 8 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_97
+acc 256035
+acc 265580
+acc 272014
+acc 305610
+acc 312744
+aligned (670 nodes, 803 edges) to (405 nodes, 404 edges): best local score = 3177 @ (669 404)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 7 sequences incuding consensus were bundled.
+
+...Wrote 9 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_98
+acc 247979
+acc 271955
+acc 285830
+acc 313472
+acc 331477
+acc 271350
+...Read 7 sequences from sequence file ../../../gendp-datasets/poa/poa_99...
+...Read 7 sequences from sequence file ../../../gendp-datasets/poa/poa_100...
+Performing iterative alignment...
+Performing iterative alignment...
+aligned (481 nodes, 480 edges) to (502 nodes, 501 edges): best local score = 3448 @ (480 501)
+aligned (488 nodes, 487 edges) to (505 nodes, 504 edges): best local score = 3357 @ (487 504)
+aligned (539 nodes, 575 edges) to (498 nodes, 497 edges): best local score = 4123 @ (538 496)
+aligned (555 nodes, 603 edges) to (507 nodes, 506 edges): best local score = 3848 @ (554 506)
+aligned (554 nodes, 606 edges) to (498 nodes, 497 edges): best local score = 4114 @ (552 497)
+aligned (588 nodes, 666 edges) to (493 nodes, 492 edges): best local score = 3994 @ (587 492)
+aligned (570 nodes, 637 edges) to (513 nodes, 512 edges): best local score = 3610 @ (568 512)
+aligned (605 nodes, 699 edges) to (489 nodes, 488 edges): best local score = 3687 @ (604 488)
+aligned (631 nodes, 737 edges) to (480 nodes, 479 edges): best local score = 3901 @ (629 479)
+aligned (642 nodes, 772 edges) to (496 nodes, 495 edges): best local score = 4116 @ (641 495)
+aligned (645 nodes, 766 edges) to (500 nodes, 499 edges): best local score = 4086 @ (643 499)
+aligned (656 nodes, 797 edges) to (505 nodes, 504 edges): best local score = 4027 @ (655 504)
+*** WARNING: bundling ended prematurely after 2 bundles.
+No sequences fit inside this last bundle.
+A total of 7 sequences incuding consensus were bundled.
+
+...Wrote 9 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_99
+acc 241462
+acc 268422
+acc 275892
+acc 292410
+acc 302880
+acc 322500
+*** WARNING: bundling ended prematurely after 1 bundles.
+No sequences fit inside this last bundle.
+A total of 7 sequences incuding consensus were bundled.
+
+...Wrote 8 sequences to CLUSTAL file tmp...
+../../../gendp-datasets/poa/input/input_100
+acc 246440
+acc 281385
+acc 289884
+acc 295845
+acc 318432
+acc 331280

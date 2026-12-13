@@ -1,0 +1,20 @@
+# RUN 0030: Nussinov: GenDP microbenchmark runs + negative control
+# start 2026-11-18 17:07:08   cwd /mnt/r/code/570/eval/nussinov
+# command: for k in 8 64 256 500; do echo "\$ ./gendp_microbench $k"; ./gendp_microbench $k; done; echo; echo "\$ ./gendp_microbench 64 1 conflict   # negative control"; ./gendp_microbench 64 1 conflict; echo "exit $?"
+
+$ ./gendp_microbench 8
+K=8 words  total_cycles=41  acc=1986 want=1986 OK  forwarded_in_order=8/8
+main pushes 1 word / 2 cycles (16 cycles for the stream); PE0 keeps up iff acc is right
+$ ./gendp_microbench 64
+K=64 words  total_cycles=153  acc=2253 want=2253 OK  forwarded_in_order=64/64
+main pushes 1 word / 2 cycles (128 cycles for the stream); PE0 keeps up iff acc is right
+$ ./gendp_microbench 256
+K=256 words  total_cycles=537  acc=3734 want=3734 OK  forwarded_in_order=256/256
+main pushes 1 word / 2 cycles (512 cycles for the stream); PE0 keeps up iff acc is right
+$ ./gendp_microbench 500
+K=500 words  total_cycles=1025  acc=5427 want=5427 OK  forwarded_in_order=500/500
+main pushes 1 word / 2 cycles (1000 cycles for the stream); PE0 keeps up iff acc is right
+
+$ ./gendp_microbench 64 1 conflict   # negative control
+PE[0] PC[5 5] dest position confliction.
+exit 255

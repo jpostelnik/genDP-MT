@@ -1,0 +1,1 @@
+Copied with: git show fc76142:<path> (design repo main, merge of PR #3, 2026-11-18). Repo itself switches to fc76142 at the 'switch' step of eval/rerun_rest.sh.

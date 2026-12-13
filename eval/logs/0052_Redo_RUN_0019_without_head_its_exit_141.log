@@ -1,0 +1,6 @@
+# RUN 0052: Redo RUN 0019 without head (its exit 141 was SIGPIPE from head under pipefail; output was correct)
+# start 2026-11-18 17:18:55   cwd /mnt/r/code/570/eval/gendp_baseline
+# command: awk '/^cycle/ && n<16 {s+=$NF; n++} END{print "profile build:", s}' ../gendp_profile/bsw64_profile.txt; awk '/^cycle/ && n<16 {s+=$NF; n++} END{print "normal build: ", s}' bsw_51200_sim_result.txt
+
+profile build: 31570
+normal build:  31570

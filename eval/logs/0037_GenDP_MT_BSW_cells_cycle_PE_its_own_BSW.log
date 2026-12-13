@@ -1,0 +1,12 @@
+# RUN 0037: GenDP-MT BSW cells/cycle/PE (its own BSW test)
+# start 2026-11-18 17:15:55   cwd /mnt/r/code/570/eval
+# command: python3 gendpmt_bsw_cells.py | tee gendpmt_bsw_cells.md
+
+| N_PE | ref len (rows) | query len | lanes | cells | L2 lat | cycles | cells/cycle/PE |
+|---|---|---|---|---|---|---|---|
+| 4 | 64 | 150 | 2 | 19200 | 1 | 32614 | 0.147 |
+| 4 | 64 | 150 | 2 | 19200 | 200 | 36470 | 0.132 |
+| 16 | 256 | 150 | 2 | 76800 | 1 | 35533 | 0.135 |
+| 16 | 256 | 150 | 2 | 76800 | 200 | 38893 | 0.123 |
+| 64 | 1024 | 150 | 2 | 307200 | 1 | 46529 | 0.103 |
+| 64 | 1024 | 150 | 2 | 307200 | 200 | 49974 | 0.096 |

@@ -1,0 +1,40 @@
++ W=/mnt/r/code/570
++ G=/mnt/r/code/570/GenDP/gendp
++ D=/mnt/r/code/570/GenDP/gendp-datasets
++ O=/mnt/r/code/570/eval/gendp_baseline
++ export ASAN_OPTIONS=max_malloc_fill_size=0:detect_leaks=0
++ ASAN_OPTIONS=max_malloc_fill_size=0:detect_leaks=0
++ export GenDP_WORK_DIR=/mnt/r/code/570/GenDP
++ GenDP_WORK_DIR=/mnt/r/code/570/GenDP
++ cd /mnt/r/code/570/GenDP/gendp
++ NPOA=100
++ NT=8
++ t 'POA start'
+++ date +%H:%M:%S
++ echo '### POA start: 06:17:50'
+### POA start: 06:17:50
++ python3 scripts/poa_generate_script.py scripts/poa_throughput.sh kernel/poaV2/run.sh 100 8
++ '[' -d /mnt/r/code/570/GenDP/gendp-datasets/poa/input ']'
+++ ls /mnt/r/code/570/GenDP/gendp-datasets/poa/input
++ '[' -n '' ']'
++ python3 scripts/preprocess_poa_datasets.py /mnt/r/code/570/GenDP/gendp-datasets/poa_input.fasta /mnt/r/code/570/GenDP/gendp-datasets/poa
+Generate 6216 POA input filts.
++ cd kernel/poaV2
++ make -j 'LIBS=-llpo -fsanitize=address -static-libasan'
++ ./run.sh
++ t 'POA reference done'
+++ date +%H:%M:%S
++ echo '### POA reference done: 06:23:29'
+### POA reference done: 06:23:29
++ bash scripts/poa_throughput.sh
++ t 'POA done'
+++ date +%H:%M:%S
++ echo '### POA done: 07:07:37'
+### POA done: 07:07:37
++ cp -r poa_sim_results poa_correctness /mnt/r/code/570/eval/gendp_baseline/
++ tail -5 /mnt/r/code/570/eval/gendp_baseline/poa_throughput.txt
+read input ../gendp-datasets/poa/input/input_98
+read input ../gendp-datasets/poa/input/input_100
+read input ../gendp-datasets/poa/input/input_99
+POA Simulation results verified.
+POA Throughput: 3434.280 MCUPS/mm2

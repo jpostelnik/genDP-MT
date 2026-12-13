@@ -1,0 +1,34 @@
+# RUN 0176: GenDP's own Chain on its dataset cut to the first 20 reads x first 500 anchors each (10,000 anchors): golden (chain_dp_accelerator -s 4) + GenDP simulator (64-PE setting) cycles + its correctness check
+# start 2026-12-05 23:48:58   cwd /mnt/r/code/570/eval/chain
+# command: nice bash gendp_chain.sh first20x500 20
+
+input /mnt/r/code/570/GenDP/gendp-datasets/c_elegans_40x.first20x500.in: 20 reads, 10000 anchors, md5 0e31b35b7923
+Unskipped 599680 Cells
+Total 0 Cycles
+GCUPS: inf
+Time in kernel: 0.00 sec
+read input /mnt/r/code/570/GenDP/gendp-datasets/c_elegans_40x.first20x500.in
+0 errors out of 10000 scores.
+Chain Simulation results verified.
+Chain Throughput: 3064.067 MCUPS/mm2
+per read: cells cycles
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305
+32000	8305

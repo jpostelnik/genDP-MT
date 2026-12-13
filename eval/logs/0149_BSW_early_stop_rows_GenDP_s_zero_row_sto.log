@@ -1,0 +1,6 @@
+# RUN 0149: BSW early stop: rows GenDP's zero-row stop skips on the 2,048 section-9 pairs (estimate, GenDP recurrence, batches of 4)
+# start 2026-12-01 21:38:53   cwd /mnt/r/code/570/eval/baseline_on_mt
+# command: cd /mnt/r/code/570/eval/baseline_on_mt && python3 bsw_early_stop.py | tee bsw_early_stop.txt
+
+2048 pairs; pairs that reach a row with best H = 0 before their last row: 765
+GenDP batches of 4: rows run without the stop 30400, with it 28404: 6.6% fewer rows

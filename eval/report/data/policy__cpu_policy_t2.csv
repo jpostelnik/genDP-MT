@@ -1,0 +1,5 @@
+problem,CPU best float32,CPU best fixed32,GenDP-MT 64 PEs (F16 / I32 as measured),GenDP chip lower bound
+"256 states, 4 nonzeros/row",450,505,F16 232,168
+"512 states, 4 nonzeros/row",539,752,I32 584,336
+"1024 states, 4 nonzeros/row",851,1258,F16 602,n/a (does not fit)
+"1024 states, 8 nonzeros/row",1099,1620,F16 618,n/a (does not fit)

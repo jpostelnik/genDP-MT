@@ -1,0 +1,5 @@
+# RUN 0029: Nussinov: GenDP microbenchmark build (GenDP's unmodified libsimulator.a)
+# start 2026-11-18 17:07:06   cwd /mnt/r/code/570/eval/nussinov
+# command: g++ -O2 -std=c++11 -w -I/mnt/r/code/570/GenDP/gendp gendp_microbench.cpp /mnt/r/code/570/GenDP/gendp/libsimulator.a -fsanitize=address -static-libasan -lpthread -o gendp_microbench && ls -la gendp_microbench
+
+-rwxrwxrwx 1 carlknox carlknox 2566536 Nov 18 17:07 gendp_microbench

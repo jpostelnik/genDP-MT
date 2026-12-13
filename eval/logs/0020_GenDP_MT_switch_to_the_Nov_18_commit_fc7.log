@@ -1,0 +1,8 @@
+# RUN 0020: GenDP-MT: switch to the Nov 18 commit fc76142 (branch rtl/pe64-defaults-clock-gating; was d3c93b4)
+# start 2026-11-18 16:47:44   cwd /mnt/r/code/570/570_gendb_addition
+# command: git fetch -q origin && git checkout --detach fc76142 && git log -3 --format='%h %ad %an: %s' --date=short
+
+HEAD is now at fc76142 Merge pull request #3 from jpostelnik/rtl/pe64-defaults-clock-gating
+fc76142 2026-11-18 Jonathan Postelnik: Merge pull request #3 from jpostelnik/rtl/pe64-defaults-clock-gating
+d662713 2026-11-18 jpostelnik: Measure 2 and 4 contexts at 64 PEs; fix a testbench done race
+776155e 2026-11-18 jpostelnik: update .gitignore

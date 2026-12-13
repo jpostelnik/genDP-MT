@@ -1,0 +1,121 @@
+rm -rf sim *.o *.so *.a
+compiling main.o
+compiling bsw.o
+compiling poa.o
+compiling chain.o
+compiling phmm.o
+compiling alu_32.o
+compiling compute_unit_32.o
+compiling crossbar.o
+compiling regfile.o
+compiling comp_decoder.o
+compiling data_buffer.o
+compiling pe.o
+compiling FIFO.o
+compiling pe_array.o
+rm -f libsimulator.a
+generating static library libsimulator.a
+ranlib libsimulator.a
+linking sim
+read input ../gendp-datasets/poa/input/input_2
+read input ../gendp-datasets/poa/input/input_1
+read input ../gendp-datasets/poa/input/input_3
+read input ../gendp-datasets/poa/input/input_4
+read input ../gendp-datasets/poa/input/input_6
+read input ../gendp-datasets/poa/input/input_5
+read input ../gendp-datasets/poa/input/input_8
+read input ../gendp-datasets/poa/input/input_7
+read input ../gendp-datasets/poa/input/input_9
+read input ../gendp-datasets/poa/input/input_10
+read input ../gendp-datasets/poa/input/input_12
+read input ../gendp-datasets/poa/input/input_11
+read input ../gendp-datasets/poa/input/input_14
+read input ../gendp-datasets/poa/input/input_13
+read input ../gendp-datasets/poa/input/input_16
+read input ../gendp-datasets/poa/input/input_15
+read input ../gendp-datasets/poa/input/input_18
+read input ../gendp-datasets/poa/input/input_17
+read input ../gendp-datasets/poa/input/input_19
+read input ../gendp-datasets/poa/input/input_20
+read input ../gendp-datasets/poa/input/input_22
+read input ../gendp-datasets/poa/input/input_21
+read input ../gendp-datasets/poa/input/input_23
+read input ../gendp-datasets/poa/input/input_24
+read input ../gendp-datasets/poa/input/input_25
+read input ../gendp-datasets/poa/input/input_26
+read input ../gendp-datasets/poa/input/input_28
+read input ../gendp-datasets/poa/input/input_27
+read input ../gendp-datasets/poa/input/input_29
+read input ../gendp-datasets/poa/input/input_30
+read input ../gendp-datasets/poa/input/input_31
+read input ../gendp-datasets/poa/input/input_32
+read input ../gendp-datasets/poa/input/input_33
+read input ../gendp-datasets/poa/input/input_34
+read input ../gendp-datasets/poa/input/input_36
+read input ../gendp-datasets/poa/input/input_35
+read input ../gendp-datasets/poa/input/input_37
+read input ../gendp-datasets/poa/input/input_38
+read input ../gendp-datasets/poa/input/input_40
+read input ../gendp-datasets/poa/input/input_39
+read input ../gendp-datasets/poa/input/input_41
+read input ../gendp-datasets/poa/input/input_42
+read input ../gendp-datasets/poa/input/input_44
+read input ../gendp-datasets/poa/input/input_43
+read input ../gendp-datasets/poa/input/input_45
+read input ../gendp-datasets/poa/input/input_46
+read input ../gendp-datasets/poa/input/input_48
+read input ../gendp-datasets/poa/input/input_47
+read input ../gendp-datasets/poa/input/input_49
+read input ../gendp-datasets/poa/input/input_50
+read input ../gendp-datasets/poa/input/input_52
+read input ../gendp-datasets/poa/input/input_51
+read input ../gendp-datasets/poa/input/input_54
+read input ../gendp-datasets/poa/input/input_53
+read input ../gendp-datasets/poa/input/input_55
+read input ../gendp-datasets/poa/input/input_56
+read input ../gendp-datasets/poa/input/input_57
+read input ../gendp-datasets/poa/input/input_58
+read input ../gendp-datasets/poa/input/input_60
+read input ../gendp-datasets/poa/input/input_59
+read input ../gendp-datasets/poa/input/input_61
+read input ../gendp-datasets/poa/input/input_62
+read input ../gendp-datasets/poa/input/input_63
+read input ../gendp-datasets/poa/input/input_64
+read input ../gendp-datasets/poa/input/input_66
+read input ../gendp-datasets/poa/input/input_65
+read input ../gendp-datasets/poa/input/input_67
+read input ../gendp-datasets/poa/input/input_68
+read input ../gendp-datasets/poa/input/input_70
+read input ../gendp-datasets/poa/input/input_69
+read input ../gendp-datasets/poa/input/input_72
+read input ../gendp-datasets/poa/input/input_71
+read input ../gendp-datasets/poa/input/input_73
+read input ../gendp-datasets/poa/input/input_74
+read input ../gendp-datasets/poa/input/input_76
+read input ../gendp-datasets/poa/input/input_75
+read input ../gendp-datasets/poa/input/input_78
+read input ../gendp-datasets/poa/input/input_77
+read input ../gendp-datasets/poa/input/input_79
+read input ../gendp-datasets/poa/input/input_80
+read input ../gendp-datasets/poa/input/input_81
+read input ../gendp-datasets/poa/input/input_82
+read input ../gendp-datasets/poa/input/input_83
+read input ../gendp-datasets/poa/input/input_84
+read input ../gendp-datasets/poa/input/input_86
+read input ../gendp-datasets/poa/input/input_85
+read input ../gendp-datasets/poa/input/input_88
+read input ../gendp-datasets/poa/input/input_87
+read input ../gendp-datasets/poa/input/input_89
+read input ../gendp-datasets/poa/input/input_90
+read input ../gendp-datasets/poa/input/input_91
+read input ../gendp-datasets/poa/input/input_92
+read input ../gendp-datasets/poa/input/input_93
+read input ../gendp-datasets/poa/input/input_94
+read input ../gendp-datasets/poa/input/input_95
+read input ../gendp-datasets/poa/input/input_96
+read input ../gendp-datasets/poa/input/input_97
+read input ../gendp-datasets/poa/input/input_98
+read input ../gendp-datasets/poa/input/input_99
+read input ../gendp-datasets/poa/input/input_100
+POA Simulation results verified.
+POA Throughput: 3434.280 MCUPS/mm2

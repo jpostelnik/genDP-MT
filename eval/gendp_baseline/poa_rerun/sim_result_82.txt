@@ -1,0 +1,9 @@
+# 11:24 ./sim_poa_throughput -k 3 -i ../gendp-datasets/poa/input/input_82 -o /mnt/r/code/570/eval/gendp_baseline/poa_rerun/output_82 -s
+Start Simulation: Wed Nov 11 11:24:48 2026
+
+read input ../gendp-datasets/poa/input/input_82
+DRAM load 309
+DRAM store 12937
+End Simulation: Wed Nov 11 11:24:48 2026
+
+exit 0

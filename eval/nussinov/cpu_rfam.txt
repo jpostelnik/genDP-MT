@@ -1,0 +1,14 @@
+start 17:17:58
+single   seqs/rfam_5S_rRNA_120.txt 120 47 0.000062 4.645
+omp16    seqs/rfam_5S_rRNA_120.txt 120 47 0.000178 1.621
+batch16  seqs/rfam_5S_rRNA_120.txt  62.059 Gops/s (sum of 16 cores)
+single   seqs/rfam_RNaseP_bact_a_350.txt 350 130 0.001023 6.987
+omp16    seqs/rfam_RNaseP_bact_a_350.txt 350 130 0.001142 6.255
+batch16  seqs/rfam_RNaseP_bact_a_350.txt  86.618 Gops/s (sum of 16 cores)
+single   seqs/rfam_SSU_rRNA_bacteria_1499.txt 1499 577 0.071763 7.823
+omp16    seqs/rfam_SSU_rRNA_bacteria_1499.txt 1499 577 0.016021 35.040
+batch16  seqs/rfam_SSU_rRNA_bacteria_1499.txt  106.005 Gops/s (sum of 16 cores)
+single   seqs/rfam_tRNA_76.txt 76 28 0.000013 5.625
+omp16    seqs/rfam_tRNA_76.txt 76 28 0.000057 1.287
+batch16  seqs/rfam_tRNA_76.txt  70.326 Gops/s (sum of 16 cores)
+end 17:18:06

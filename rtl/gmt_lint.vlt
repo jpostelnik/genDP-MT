@@ -1,0 +1,22 @@
+`verilator_config
+// Yosys needs a file-scope package import (it rejects a module-header import).
+lint_off -rule IMPORTSTAR
+// Partly used packed words, such as instruction fields and address slices. Wholly unused signals
+// stay reported.
+lint_off -rule UNUSEDSIGNAL -file "*" -match "Bits of *"
+// Section 3.2 lists parameters that the design does not read directly.
+lint_off -rule UNUSEDPARAM -file "*gmt_pkg.sv"
+// The multipliers keep their two halves (E1a product, E1b round) beside the combined module.
+lint_off -rule DECLFILENAME -file "*gmt_mul.sv" -match "*gmt_mul_*"
+lint_off -rule DECLFILENAME -file "*gmt_f16_mul.sv" -match "*gmt_f16_mul_*"
+// The AC has no shared SPM or LUT port, so it leaves the control core's go_o and mrd_want_o open.
+lint_off -rule PINCONNECTEMPTY -file "*gmt_ac.sv" -match "*go_o*"
+lint_off -rule PINCONNECTEMPTY -file "*gmt_ac.sv" -match "*mrd_want_o*"
+// The WCB's entry searches use only the one-hot or only the index output of some gmt_ffs trees.
+lint_off -rule PINCONNECTEMPTY -file "*gmt_l1_wcb.sv" -match "*idx_o*"
+// gmt_l1's prefetch pick shares the demand pick's pointer, so it leaves the duplicate cur_o open.
+lint_off -rule PINCONNECTEMPTY -file "*gmt_l1.sv" -match "*cur_o*"
+// The AXI master's slices do not need to see the second entry.
+lint_off -rule PINCONNECTEMPTY -file "*gmt_axi_m.sv" -match "*buf_*"
+// The L1 bank's waiter search uses only the one-hot output of its gmt_ffs tree.
+lint_off -rule PINCONNECTEMPTY -file "*gmt_l1_bank.sv" -match "*idx_o*"

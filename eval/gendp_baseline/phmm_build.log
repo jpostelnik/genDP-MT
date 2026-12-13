@@ -1,0 +1,6 @@
+make: Entering directory '/mnt/r/code/570/GenDP/gendp/kernel/PairHMM'
+make -C src
+make[1]: Entering directory '/mnt/r/code/570/GenDP/gendp/kernel/PairHMM/src'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/mnt/r/code/570/GenDP/gendp/kernel/PairHMM/src'
+make: Leaving directory '/mnt/r/code/570/GenDP/gendp/kernel/PairHMM'

@@ -1,0 +1,31 @@
+# RUN 0011: GenDP POA: 100 tasks (reference kernel, simulate 8 at a time, check)
+# start 2026-11-12 13:12:05   cwd /mnt/r/code/570/GenDP/gendp
+# command: bash /mnt/r/code/570/eval/gendp_baseline/run_poa.sh
+
++ W=/mnt/r/code/570
++ G=/mnt/r/code/570/GenDP/gendp
++ D=/mnt/r/code/570/GenDP/gendp-datasets
++ O=/mnt/r/code/570/eval/gendp_baseline
++ export ASAN_OPTIONS=max_malloc_fill_size=0:detect_leaks=0
++ ASAN_OPTIONS=max_malloc_fill_size=0:detect_leaks=0
++ export GenDP_WORK_DIR=/mnt/r/code/570/GenDP
++ GenDP_WORK_DIR=/mnt/r/code/570/GenDP
++ cd /mnt/r/code/570/GenDP/gendp
++ NPOA=100
++ NT=8
++ t 'POA start'
+++ date +%H:%M:%S
++ echo '### POA start: 13:12:05'
+### POA start: 13:12:05
++ python3 scripts/poa_generate_script.py scripts/poa_throughput.sh kernel/poaV2/run.sh 100 8
++ '[' -d /mnt/r/code/570/GenDP/gendp-datasets/poa/input ']'
+++ ls /mnt/r/code/570/GenDP/gendp-datasets/poa/input
++ '[' -n $'input_1\ninput_10\ninput_100\ninput_11\ninput_12\ninput_13\ninput_14\ninput_15\ninput_16\ninput_17\ninput_18\ninput_19\ninput_2\ninput_20\ninput_21\ninput_22\ninput_23\ninput_24\ninput_25\ninput_26\ninput_27\ninput_28\ninput_29\ninput_3\ninput_30\ninput_31\ninput_32\ninput_33\ninput_34\ninput_35\ninput_36\ninput_37\ninput_38\ninput_39\ninput_4\ninput_40\ninput_41\ninput_42\ninput_43\ninput_44\ninput_45\ninput_46\ninput_47\ninput_48\ninput_49\ninput_5\ninput_50\ninput_51\ninput_52\ninput_53\ninput_54\ninput_55\ninput_56\ninput_57\ninput_58\ninput_59\ninput_6\ninput_60\ninput_61\ninput_62\ninput_63\ninput_64\ninput_65\ninput_66\ninput_67\ninput_68\ninput_69\ninput_7\ninput_70\ninput_71\ninput_72\ninput_73\ninput_74\ninput_75\ninput_76\ninput_77\ninput_78\ninput_79\ninput_8\ninput_80\ninput_81\ninput_82\ninput_83\ninput_84\ninput_85\ninput_86\ninput_87\ninput_88\ninput_89\ninput_9\ninput_90\ninput_91\ninput_92\ninput_93\ninput_94\ninput_95\ninput_96\ninput_97\ninput_98\ninput_99' ']'
++ cd kernel/poaV2
++ make -j 'LIBS=-llpo -fsanitize=address -static-libasan'
++ ./run.sh
++ t 'POA reference done'
+++ date +%H:%M:%S
++ echo '### POA reference done: 13:17:47'
+### POA reference done: 13:17:47
++ bash scripts/poa_throughput.sh

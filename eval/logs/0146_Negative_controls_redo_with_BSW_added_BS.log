@@ -1,0 +1,10 @@
+# RUN 0146: Negative controls (redo with BSW added): BSW, PairHMM and POA GenDP-matched kernels with one deliberate error must fail their checks (ISS)
+# start 2026-12-01 20:52:23   cwd /mnt/r/Nextcloud/School/EECS570/final_project
+# command: cd /mnt/r/code/570/eval/baseline_on_mt && python3 negative_controls.py
+
+PairHMM correct kernel: result 5631718, GenDP model 5631718: PASS
+PairHMM every log-sum entry +1: result 5628845, GenDP model 5631718: FAIL
+POA correct kernel: PASS
+POA gap open 11: FAIL: 11 moves differ, first (2, 33, '0x1', '0x10001'); best 119 at (x 13, y 12), GenDP (13, 12, 118)
+BSW correct kernel: 0 of 16 pairs differ from GenDP golden: PASS
+BSW mismatch -3: 1 of 16 pairs differ from GenDP golden: FAIL

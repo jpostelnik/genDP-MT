@@ -1,0 +1,5 @@
+# RUN 0141: Python model of GenDP's PairHMM vs GenDP golden output, first 300 records
+# start 2026-12-01 20:35:50   cwd /mnt/r/code/570/eval/baseline_on_mt
+# command: cd /mnt/r/code/570/eval/baseline_on_mt && python3 phmm_gendp_model.py 300
+
+300 records: 0 differ from GenDP golden output; tables: 256 prob, 256 err, 17 logsum; XX -217705 GM -9961

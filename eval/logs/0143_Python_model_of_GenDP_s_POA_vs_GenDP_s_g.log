@@ -1,0 +1,5 @@
+# RUN 0143: Python model of GenDP's POA vs GenDP's golden POA output (every move, best score/position), tasks 1-4
+# start 2026-12-01 20:51:27   cwd /mnt/r/code/570/eval/baseline_on_mt
+# command: cd /mnt/r/code/570/eval/baseline_on_mt && python3 poa_gendp_model.py 1 2 3 4
+
+tasks [1, 2, 3, 4]: 27 records, 7810747 golden moves compared, 0 differ; best (x, y, score) differs in 0 records

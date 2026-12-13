@@ -1,0 +1,625 @@
+rm -rf sim *.o *.so *.a
+compiling main.o
+compiling bsw.o
+compiling poa.o
+compiling chain.o
+compiling phmm.o
+compiling alu_32.o
+compiling compute_unit_32.o
+compiling crossbar.o
+compiling regfile.o
+compiling comp_decoder.o
+compiling data_buffer.o
+compiling pe.o
+compiling FIFO.o
+compiling pe_array.o
+rm -f libsimulator.a
+generating static library libsimulator.a
+ranlib libsimulator.a
+linking sim
+read input ../gendp-datasets/poa/input/input_2
+read input ../gendp-datasets/poa/input/input_4
+read input ../gendp-datasets/poa/input/input_1
+read input ../gendp-datasets/poa/input/input_5
+Cannot open file ../gendp-datasets/poa/input/input_4.
+Cannot open file ../gendp-datasets/poa/input/input_2.
+Cannot open file ../gendp-datasets/poa/input/input_5.
+Cannot open file ../gendp-datasets/poa/input/input_1.
+read input ../gendp-datasets/poa/input/input_6
+read input ../gendp-datasets/poa/input/input_7
+read input ../gendp-datasets/poa/input/input_3
+Cannot open file ../gendp-datasets/poa/input/input_6.
+Cannot open file ../gendp-datasets/poa/input/input_3.
+Cannot open file ../gendp-datasets/poa/input/input_7.
+read input ../gendp-datasets/poa/input/input_8
+Cannot open file ../gendp-datasets/poa/input/input_8.
+read input ../gendp-datasets/poa/input/input_9
+Cannot open file ../gendp-datasets/poa/input/input_9.
+read input ../gendp-datasets/poa/input/input_10
+Cannot open file ../gendp-datasets/poa/input/input_10.
+read input ../gendp-datasets/poa/input/input_14
+read input ../gendp-datasets/poa/input/input_11
+read input ../gendp-datasets/poa/input/input_15
+read input ../gendp-datasets/poa/input/input_13
+read input ../gendp-datasets/poa/input/input_12
+Cannot open file ../gendp-datasets/poa/input/input_14.
+Cannot open file ../gendp-datasets/poa/input/input_13.
+Cannot open file ../gendp-datasets/poa/input/input_15.
+Cannot open file ../gendp-datasets/poa/input/input_11.
+read input ../gendp-datasets/poa/input/input_16
+Cannot open file ../gendp-datasets/poa/input/input_12.
+Cannot open file ../gendp-datasets/poa/input/input_16.
+read input ../gendp-datasets/poa/input/input_17
+read input ../gendp-datasets/poa/input/input_18
+Cannot open file ../gendp-datasets/poa/input/input_17.
+Cannot open file ../gendp-datasets/poa/input/input_18.
+read input ../gendp-datasets/poa/input/input_19
+read input ../gendp-datasets/poa/input/input_20
+Cannot open file ../gendp-datasets/poa/input/input_19.
+read input ../gendp-datasets/poa/input/input_21
+Cannot open file ../gendp-datasets/poa/input/input_20.
+read input ../gendp-datasets/poa/input/input_22
+Cannot open file ../gendp-datasets/poa/input/input_21.
+Cannot open file ../gendp-datasets/poa/input/input_22.
+read input ../gendp-datasets/poa/input/input_23
+read input ../gendp-datasets/poa/input/input_24
+Cannot open file ../gendp-datasets/poa/input/input_23.
+Cannot open file ../gendp-datasets/poa/input/input_24.
+read input ../gendp-datasets/poa/input/input_25
+read input ../gendp-datasets/poa/input/input_28
+read input ../gendp-datasets/poa/input/input_27
+read input ../gendp-datasets/poa/input/input_29
+read input ../gendp-datasets/poa/input/input_26
+read input ../gendp-datasets/poa/input/input_30
+Cannot open file ../gendp-datasets/poa/input/input_25.
+Cannot open file ../gendp-datasets/poa/input/input_29.
+Cannot open file ../gendp-datasets/poa/input/input_28.
+Cannot open file ../gendp-datasets/poa/input/input_27.
+read input ../gendp-datasets/poa/input/input_31
+Cannot open file ../gendp-datasets/poa/input/input_26.
+Cannot open file ../gendp-datasets/poa/input/input_30.
+read input ../gendp-datasets/poa/input/input_32
+Cannot open file ../gendp-datasets/poa/input/input_31.
+Cannot open file ../gendp-datasets/poa/input/input_32.
+read input ../gendp-datasets/poa/input/input_33
+read input ../gendp-datasets/poa/input/input_35
+read input ../gendp-datasets/poa/input/input_34
+read input ../gendp-datasets/poa/input/input_36
+read input ../gendp-datasets/poa/input/input_37
+read input ../gendp-datasets/poa/input/input_38
+Cannot open file ../gendp-datasets/poa/input/input_33.
+Cannot open file ../gendp-datasets/poa/input/input_36.
+Cannot open file ../gendp-datasets/poa/input/input_35.
+Cannot open file ../gendp-datasets/poa/input/input_34.
+Cannot open file ../gendp-datasets/poa/input/input_37.
+read input ../gendp-datasets/poa/input/input_39
+read input ../gendp-datasets/poa/input/input_40
+Cannot open file ../gendp-datasets/poa/input/input_38.
+Cannot open file ../gendp-datasets/poa/input/input_39.
+Cannot open file ../gendp-datasets/poa/input/input_40.
+read input ../gendp-datasets/poa/input/input_43
+read input ../gendp-datasets/poa/input/input_41
+read input ../gendp-datasets/poa/input/input_44
+read input ../gendp-datasets/poa/input/input_42
+read input ../gendp-datasets/poa/input/input_45
+read input ../gendp-datasets/poa/input/input_46
+Cannot open file ../gendp-datasets/poa/input/input_43.
+read input ../gendp-datasets/poa/input/input_47
+Cannot open file ../gendp-datasets/poa/input/input_41.
+Cannot open file ../gendp-datasets/poa/input/input_42.
+Cannot open file ../gendp-datasets/poa/input/input_44.
+Cannot open file ../gendp-datasets/poa/input/input_45.
+Cannot open file ../gendp-datasets/poa/input/input_46.
+read input ../gendp-datasets/poa/input/input_48
+Cannot open file ../gendp-datasets/poa/input/input_47.
+Cannot open file ../gendp-datasets/poa/input/input_48.
+read input ../gendp-datasets/poa/input/input_51
+read input ../gendp-datasets/poa/input/input_49
+read input ../gendp-datasets/poa/input/input_50
+read input ../gendp-datasets/poa/input/input_52
+read input ../gendp-datasets/poa/input/input_53
+read input ../gendp-datasets/poa/input/input_54
+Cannot open file ../gendp-datasets/poa/input/input_51.
+Cannot open file ../gendp-datasets/poa/input/input_52.
+Cannot open file ../gendp-datasets/poa/input/input_50.
+Cannot open file ../gendp-datasets/poa/input/input_49.
+Cannot open file ../gendp-datasets/poa/input/input_53.
+Cannot open file ../gendp-datasets/poa/input/input_54.
+read input ../gendp-datasets/poa/input/input_55
+read input ../gendp-datasets/poa/input/input_56
+Cannot open file ../gendp-datasets/poa/input/input_55.
+Cannot open file ../gendp-datasets/poa/input/input_56.
+read input ../gendp-datasets/poa/input/input_57
+read input ../gendp-datasets/poa/input/input_58
+read input ../gendp-datasets/poa/input/input_59
+read input ../gendp-datasets/poa/input/input_60
+Cannot open file ../gendp-datasets/poa/input/input_57.
+Cannot open file ../gendp-datasets/poa/input/input_58.
+Cannot open file ../gendp-datasets/poa/input/input_60.
+Cannot open file ../gendp-datasets/poa/input/input_59.
+read input ../gendp-datasets/poa/input/input_64
+read input ../gendp-datasets/poa/input/input_62
+read input ../gendp-datasets/poa/input/input_61
+read input ../gendp-datasets/poa/input/input_63
+Cannot open file ../gendp-datasets/poa/input/input_62.
+Cannot open file ../gendp-datasets/poa/input/input_64.
+Cannot open file ../gendp-datasets/poa/input/input_63.
+Cannot open file ../gendp-datasets/poa/input/input_61.
+read input ../gendp-datasets/poa/input/input_66
+read input ../gendp-datasets/poa/input/input_65
+read input ../gendp-datasets/poa/input/input_68
+read input ../gendp-datasets/poa/input/input_67
+read input ../gendp-datasets/poa/input/input_69
+Cannot open file ../gendp-datasets/poa/input/input_65.
+read input ../gendp-datasets/poa/input/input_70
+Cannot open file ../gendp-datasets/poa/input/input_66.
+Cannot open file ../gendp-datasets/poa/input/input_67.
+Cannot open file ../gendp-datasets/poa/input/input_68.
+Cannot open file ../gendp-datasets/poa/input/input_69.
+read input ../gendp-datasets/poa/input/input_71
+read input ../gendp-datasets/poa/input/input_72
+Cannot open file ../gendp-datasets/poa/input/input_70.
+Cannot open file ../gendp-datasets/poa/input/input_71.
+Cannot open file ../gendp-datasets/poa/input/input_72.
+read input ../gendp-datasets/poa/input/input_73
+read input ../gendp-datasets/poa/input/input_74
+read input ../gendp-datasets/poa/input/input_75
+read input ../gendp-datasets/poa/input/input_76
+read input ../gendp-datasets/poa/input/input_80
+read input ../gendp-datasets/poa/input/input_77
+Cannot open file ../gendp-datasets/poa/input/input_73.
+Cannot open file ../gendp-datasets/poa/input/input_76.
+Cannot open file ../gendp-datasets/poa/input/input_75.
+Cannot open file ../gendp-datasets/poa/input/input_74.
+Cannot open file ../gendp-datasets/poa/input/input_80.
+read input ../gendp-datasets/poa/input/input_78
+Cannot open file ../gendp-datasets/poa/input/input_77.
+read input ../gendp-datasets/poa/input/input_79
+Cannot open file ../gendp-datasets/poa/input/input_78.
+Cannot open file ../gendp-datasets/poa/input/input_79.
+read input ../gendp-datasets/poa/input/input_81
+read input ../gendp-datasets/poa/input/input_82
+read input ../gendp-datasets/poa/input/input_83
+read input ../gendp-datasets/poa/input/input_84
+read input ../gendp-datasets/poa/input/input_85
+read input ../gendp-datasets/poa/input/input_86
+Cannot open file ../gendp-datasets/poa/input/input_81.
+Cannot open file ../gendp-datasets/poa/input/input_84.
+Cannot open file ../gendp-datasets/poa/input/input_83.
+Cannot open file ../gendp-datasets/poa/input/input_82.
+Cannot open file ../gendp-datasets/poa/input/input_85.
+read input ../gendp-datasets/poa/input/input_87
+Cannot open file ../gendp-datasets/poa/input/input_86.
+read input ../gendp-datasets/poa/input/input_88
+Cannot open file ../gendp-datasets/poa/input/input_87.
+Cannot open file ../gendp-datasets/poa/input/input_88.
+read input ../gendp-datasets/poa/input/input_95
+read input ../gendp-datasets/poa/input/input_91
+read input ../gendp-datasets/poa/input/input_89
+read input ../gendp-datasets/poa/input/input_90
+Cannot open file ../gendp-datasets/poa/input/input_95.
+Cannot open file ../gendp-datasets/poa/input/input_89.
+Cannot open file ../gendp-datasets/poa/input/input_91.
+Cannot open file ../gendp-datasets/poa/input/input_90.
+read input ../gendp-datasets/poa/input/input_93
+read input ../gendp-datasets/poa/input/input_96
+read input ../gendp-datasets/poa/input/input_94
+read input ../gendp-datasets/poa/input/input_92
+Cannot open file ../gendp-datasets/poa/input/input_93.
+Cannot open file ../gendp-datasets/poa/input/input_92.
+Cannot open file ../gendp-datasets/poa/input/input_96.
+Cannot open file ../gendp-datasets/poa/input/input_94.
+read input ../gendp-datasets/poa/input/input_100
+read input ../gendp-datasets/poa/input/input_98
+read input ../gendp-datasets/poa/input/input_99
+read input ../gendp-datasets/poa/input/input_97
+Cannot open file ../gendp-datasets/poa/input/input_100.
+Cannot open file ../gendp-datasets/poa/input/input_99.
+Cannot open file ../gendp-datasets/poa/input/input_98.
+Cannot open file ../gendp-datasets/poa/input/input_97.
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_7'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_8'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_1'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_2'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_4'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_5'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_6'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_3'
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_9'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_10'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_15'
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_12'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_14'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_11'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_13'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_16'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_17'
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_24'
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_20'
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_19'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_18'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_21'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_22'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_23'
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_25'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_29'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_30'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_27'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_26'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_28'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_31'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_32'
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_35'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_34'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_33'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_37'
+Traceback (most recent call last):
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_36'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_38'
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_40'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_39'
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_44'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_41'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_45'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_42'
+Traceback (most recent call last):
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_47'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_43'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_46'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_48'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_56'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_51'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_50'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_55'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_49'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_54'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_52'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_53'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_63'
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_57'
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_58'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_60'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_61'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_59'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_62'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_64'
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_67'
+Traceback (most recent call last):
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_66'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_65'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_68'
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_71'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_69'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_72'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_70'
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_75'
+Traceback (most recent call last):
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_74'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_73'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_76'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_79'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_80'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_77'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_78'
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_82'
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_81'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_83'
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_85'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_86'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_84'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_87'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_88'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_91'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_90'
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_92'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_96'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_89'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_95'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_93'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_94'
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_97'
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_check_correctness.py", line 7, in <module>
+    f_sim = open(file_sim, "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_98'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_99'
+FileNotFoundError: [Errno 2] No such file or directory: 'poa_output/output_100'
+POA Simulation results verified.
+Traceback (most recent call last):
+  File "/mnt/r/code/570/GenDP/gendp/scripts/poa_throughput.py", line 62, in <module>
+    print("POA Throughput: {:.3f} MCUPS/mm2".format(16*dic["cells"]*freq/time/(1024*1024)/area*area_scaling_factor_7nm))
+                                                    ~~~~~~~~~~~~~~~~~~~~^~~~~
+ZeroDivisionError: division by zero

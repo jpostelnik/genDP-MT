@@ -1,0 +1,2 @@
+2048 pairs; pairs that reach a row with best H = 0 before their last row: 765
+GenDP batches of 4: rows run without the stop 30400, with it 28404: 6.6% fewer rows

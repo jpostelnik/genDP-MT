@@ -1,0 +1,43 @@
+# Spec 13.3: elaborate and synthesize to generic gates. SRAMs stay black boxes: the wrapper is what a
+# physical setup maps onto its own memories. Spec 14.4: stat gives cell counts per module.
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_pkg.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_skid.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_ffs.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_rr_pick.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_popcnt.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_f16_add.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_f16_mul.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_alu.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_mul.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_cu.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_rf.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_spm.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_spm_map.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_lut.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_link_fifo.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_gather.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_slot_dec.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_sq.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_comp_ctrl.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_ctrl_core.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_pe.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_pe_array.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_loop_fifo.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_hs_ts.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_ac.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_l1_wcb.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_l1_bank.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_l1.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_l1_inq.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_axi_m.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_loader.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_sched.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_csr.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 rtl/gmt_top.sv
+read_verilog -sv -DSYNTHESIS -DGMT_N_PE=4 -lib rtl/gmt_sram_1rw.sv
+hierarchy -check -top gmt_top
+proc
+check -assert
+synth -top gmt_top
+stat -top gmt_top
+tee -o build/yosys_cells.txt stat -top gmt_top

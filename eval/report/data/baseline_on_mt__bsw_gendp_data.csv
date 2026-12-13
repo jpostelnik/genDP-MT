@@ -1,0 +1,5 @@
+design,PEs,pairs,cells computed,"cycles (one array, tasks in sequence)",cells/cycle/PE,cycles/pair
+"GenDP (its simulator, banded ksw_extend)",4 (one array),2048,2634223,2932313,0.225,1432
+"GenDP-MT (RTL, full-table SW)",4,2048,5183717,11392953,0.114,5563
+"GenDP-MT (RTL, full-table SW)",16,2048,5183717,4717500,0.069,2303
+"GenDP-MT (RTL, full-table SW)",64,2048,5183717,2863473,0.028,1398

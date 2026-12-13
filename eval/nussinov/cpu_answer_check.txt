@@ -1,0 +1,7 @@
+seqs/rand_64.txt  python_ref=21  cpu(n N seconds Gops)=64 21 0.000021 2.069  omp=64 21 0.000038 1.150
+seqs/rand_128.txt  python_ref=48  cpu(n N seconds Gops)=128 48 0.000096 3.659  omp=128 48 0.013032 0.027
+seqs/rand_256.txt  python_ref=97  cpu(n N seconds Gops)=256 97 0.000460 6.075  omp=256 97 0.111923 0.025
+seqs/rfam_5S_rRNA_120.txt  python_ref=47  cpu(n N seconds Gops)=120 47 0.000084 3.427  omp=120 47 0.010844 0.027
+seqs/rfam_RNaseP_bact_a_350.txt  python_ref=130  cpu(n N seconds Gops)=350 130 0.001221 5.855  omp=350 130 0.127941 0.056
+seqs/rfam_SSU_rRNA_bacteria_1499.txt  python_ref=not run (n>400, slow)  cpu(n N seconds Gops)=1499 577 0.075137 7.471  omp=1499 577 0.021718 25.848
+seqs/rfam_tRNA_76.txt  python_ref=28  cpu(n N seconds Gops)=76 28 0.000028 2.580  omp=76 28 0.068388 0.001

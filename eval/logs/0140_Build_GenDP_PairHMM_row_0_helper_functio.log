@@ -1,0 +1,5 @@
+# RUN 0140: Build GenDP PairHMM row-0 helper (functions copied verbatim from GenDP phmm.cpp), with GenDP's -O3 flags
+# start 2026-12-01 20:35:50   cwd /mnt/r/code/570/eval/baseline_on_mt
+# command: cd /mnt/r/code/570/eval/baseline_on_mt && g++ -std=c++11 -O3 gendp_phmm_init.cpp -o gendp_phmm_init && ./gendp_phmm_init 104
+
+7883952

@@ -1,0 +1,7 @@
+# RUN 0073: MT check: same Policy pairs at L2 latency 200, N_CTX=1 (to reproduce the design's pairs table, which reports 1.085x for policy F16 + policy F16)
+# start 2026-11-30 18:08:08   cwd /mnt/r/code/570/eval/mt
+# command: GMT_L2LAT=200 python3 eval_mix_lat.py '' '' 1 'pairs~policy F16 + policy' | tee pairs_policy_ctx1_lat200.md
+
+RESULT policy F16 + policy F16 var=default defs="" n_ctx=1 rc=0 cycles=40110 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=14s
+RESULT policy F16 + policy I16 var=default defs="" n_ctx=1 rc=0 cycles=40110 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=14s
+RESULT policy F16 + policy I32 var=default defs="" n_ctx=1 rc=0 cycles=34510 l1_hit=92.2% switches=1 codes=[1, 1] golden_fail=[] wall=12s

@@ -1,0 +1,12 @@
+single16b  seqs/rfam_5S_rRNA_120.txt 120 47 0.000053 5.437
+batch16_16b  seqs/rfam_5S_rRNA_120.txt  51.532 Gops/s (sum of 16 cores)
+batch32_16b  seqs/rfam_5S_rRNA_120.txt  115.869 Gops/s (sum of 32 hardware threads)
+single16b  seqs/rfam_RNaseP_bact_a_350.txt 350 130 0.000815 8.768
+batch16_16b  seqs/rfam_RNaseP_bact_a_350.txt  122.267 Gops/s (sum of 16 cores)
+batch32_16b  seqs/rfam_RNaseP_bact_a_350.txt  145.847 Gops/s (sum of 32 hardware threads)
+single16b  seqs/rfam_SSU_rRNA_bacteria_1499.txt 1499 577 0.037072 15.143
+batch16_16b  seqs/rfam_SSU_rRNA_bacteria_1499.txt  200.912 Gops/s (sum of 16 cores)
+batch32_16b  seqs/rfam_SSU_rRNA_bacteria_1499.txt  268.901 Gops/s (sum of 32 hardware threads)
+single16b  seqs/rfam_tRNA_76.txt 76 28 0.000015 4.991
+batch16_16b  seqs/rfam_tRNA_76.txt  66.051 Gops/s (sum of 16 cores)
+batch32_16b  seqs/rfam_tRNA_76.txt  121.881 Gops/s (sum of 32 hardware threads)

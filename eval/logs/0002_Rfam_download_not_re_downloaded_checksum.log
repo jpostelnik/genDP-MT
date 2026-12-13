@@ -1,0 +1,10 @@
+# RUN 0002: Rfam download (not re-downloaded): checksum + licence
+# start 2026-11-12 12:25:23   cwd /mnt/r/code/570/eval/nussinov/rfam
+# command: ls -la Rfam.seed.gz; md5sum Rfam.seed.gz; grep -n "Release\|Creative Commons" README | head -3; echo "downloaded Nov 11 04:14 with: curl -o Rfam.seed.gz https://ftp.ebi.ac.uk/pub/databases/Rfam/CURRENT/Rfam.seed.gz"
+
+-rwxrwxrwx 1 carlknox carlknox 5928432 Nov 11 04:14 Rfam.seed.gz
+9a5fd1203aac3eaf3a00200f429e5aee  Rfam.seed.gz
+4:Release 15.1
+32:Rfam is freely available and in the public domain under the Creative Commons
+68:Release 15.1
+downloaded Nov 11 04:14 with: curl -o Rfam.seed.gz https://ftp.ebi.ac.uk/pub/databases/Rfam/CURRENT/Rfam.seed.gz

@@ -1,0 +1,14 @@
+# RUN 0177: GenDP's Chain workload (first 20 reads x 500 anchors) on GenDP-MT (rtl/batched 9d93b54, 1 context, one array of 4/16/64 PEs) with a kernel computing GenDP's Chain exactly, every score checked vs GenDP golden, L2 latency 200
+# start 2026-12-05 23:49:37   cwd /mnt/r/code/570/eval/baseline_on_mt
+# command: export GMT_ROOT=/mnt/r/code/570/wt_batched GMT_CTX=1 GMT_JOBS=24 GMT_CHAIN_TAG=first20x500; nice python3 chain_gendp_kernel.py | tee chain_gendp_kernel.md
+
+First 20 reads of GenDP's Chain data (10000 anchors), GenDP-MT (/mnt/r/code/570/wt_batched, 1 context) running a kernel that computes GenDP's Chain; every anchor's score checked against GenDP's golden output. L2 latency 200. Reads with a wrong result or failure: 0
+
+| design | PEs | reads | cells | cycles (one array, reads in sequence) | cells/cycle/PE | cycles/anchor |
+|---|---|---|---|---|---|---|
+| GenDP (its simulator) | 64 (one array) | 20 | 640000 | 166100 | 0.060 | 16.6 |
+| GenDP-MT (RTL, GenDP's Chain) | 4 | 20 | 640000 | 6919460 | 0.023 | 691.9 |
+| GenDP-MT (RTL, GenDP's Chain) | 16 | 20 | 640000 | 3487580 | 0.011 | 348.8 |
+| GenDP-MT (RTL, GenDP's Chain) | 64 | 20 | 640000 | 4888540 | 0.002 | 488.9 |
+
+GenDP runs Chain on its whole 64-PE array, one read at a time, so its chip time is 166100 cycles.

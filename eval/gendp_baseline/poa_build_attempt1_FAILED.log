@@ -1,0 +1,2672 @@
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o align_score.o align_score.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o main.o main.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o black_flag.o black_flag.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o seq_util.o seq_util.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o fasta_format.o fasta_format.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o msa_format.o msa_format.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o align_lpo2.o align_lpo2.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o align_lpo_po2.o align_lpo_po2.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o buildup_lpo.o buildup_lpo.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o lpo.o lpo.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o heaviest_bundle.o heaviest_bundle.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o lpo_format.o lpo_format.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o create_seq.o create_seq.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o remove_bundle.o remove_bundle.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o numeric_data.o numeric_data.cpp
+g++ -g -DUSE_WEIGHTED_LINKS -DUSE_PROJECT_HEADER -fpermissive -static-libasan -I../../   -c -o stringptr.o stringptr.cpp
+In file included from lpo.h:6,
+                 from numeric_data.cpp:3:
+numeric_data.cpp: In function ‘LPONumericData_T* new_numeric_data(LPOSourceInfo_T*, char*, char*, double)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+default.h:213:5: note: in expansion of macro ‘CALLOC’
+  213 |     CALLOC(memptr,BUF,ATYPE) } \
+      |     ^~~~~~
+numeric_data.cpp:18:3: note: in expansion of macro ‘REBUFF’
+   18 |   REBUFF(source_seq->data,source_seq->ndata,NUMDATA_BUFFER_CHUNK,LPONumericData_T);
+      |   ^~~~~~
+In file included from lpo_format.cpp:3:
+lpo_format.cpp: In function ‘LPOSequence_T* read_lpo(FILE*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:60:3: note: in expansion of macro ‘CALLOC’
+   60 |   CALLOC(seq,1,LPOSequence_T);
+      |   ^~~~~~
+In file included from lpo.cpp:3:
+lpo.cpp: In function ‘void lpo_init(LPOSequence_T*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:15:3: note: in expansion of macro ‘CALLOC’
+   15 |   CALLOC(seq->letter,seq->length,LPOLetter_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+In file included from align_lpo2.cpp:2:
+align_lpo2.cpp: In function ‘void get_seq_left_and_final(LPOSequence_T*, LPOLetterLink_T***, int**)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:60:3: note: in expansion of macro ‘CALLOC’
+   60 |   CALLOC (is_final_node_x, len_x, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+default.h:216:5: note: in expansion of macro ‘REALLOC’
+  216 |     REALLOC(memptr,(NUM)+(BUF),ATYPE); \
+      |     ^~~~~~~
+numeric_data.cpp:18:3: note: in expansion of macro ‘REBUFF’
+   18 |   REBUFF(source_seq->data,source_seq->ndata,NUMDATA_BUFFER_CHUNK,LPONumericData_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:71:3: note: in expansion of macro ‘CALLOC’
+   71 |   CALLOC(seq->letter,length,LPOLetter_T);
+      |   ^~~~~~
+lpo.cpp: In function ‘void build_seq_to_po_index(LPOSequence_T*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:157:5: note: in expansion of macro ‘CALLOC’
+  157 |     CALLOC(seq->source_seq[i].seq_to_po,seq->source_seq[i].length,int);
+      |     ^~~~~~
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:66:3: note: in expansion of macro ‘CALLOC’
+   66 |   CALLOC (x_left, len_x, LPOLetterLink_T *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+numeric_data.cpp:25:3: note: in expansion of macro ‘CALLOC’
+   25 |   CALLOC(data->data,source_seq->length,double); /* ALLOCATE THE ARRAY */
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+default.h:242:5: note: in expansion of macro ‘CALLOC’
+  242 |     CALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~
+lpo_format.cpp:72:3: note: in expansion of macro ‘GETMEM’
+   72 |   GETMEM(seq->source_seq,nsource_seq,last_alloc,SOURCE_SEQ_BUFFER_CHUNK,LPOSourceInfo_T);
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:158:5: note: in expansion of macro ‘CALLOC’
+  158 |     CALLOC(seq->source_seq[i].po_to_seq,seq->length,int);
+      |     ^~~~~~
+In file included from stringptr.cpp:2:
+stringptr.cpp: In function ‘char* stringptr_cat_pos(stringptr*, const char*, int*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+stringptr.cpp:30:3: note: in expansion of macro ‘CALLOC’
+   30 |   CALLOC(s2_temp,s2_len,char); /* ALLOCATE TEMP STORAGE */
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+In file included from black_flag.cpp:4:
+black_flag.cpp: In function ‘int black_flag(int, std::string, int, std::string)’:
+black_flag.cpp:33:26: warning: format ‘%s’ expects argument of type ‘char*’, but argument 6 has type ‘std::string’ {aka ‘std::__cxx11::basic_string<char>’} [-Wformat=]
+   33 |     PRINT_DEBUG(1,(DBOUT,"black_flag: %s %s:%s %s %s,%d\n%s\nend_black_flag\n",
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+default.h:128:57: note: in definition of macro ‘PRINT_DEBUG’
+  128 | #define PRINT_DEBUG(CODE,MESSAGE) {if (CODE<=1) fprintf MESSAGE ;}
+      |                                                         ^~~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:70:7: note: in expansion of macro ‘CALLOC’
+   70 |       CALLOC (x_left[i], 1, LPOLetterLink_T);
+      |       ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+black_flag.cpp:33:49: note: format string is defined here
+   33 |     PRINT_DEBUG(1,(DBOUT,"black_flag: %s %s:%s %s %s,%d\n%s\nend_black_flag\n",
+      |                                                ~^
+      |                                                 |
+      |                                                 char*
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+default.h:246:5: note: in expansion of macro ‘REALLOC’
+  246 |     REALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~~
+lpo_format.cpp:72:3: note: in expansion of macro ‘GETMEM’
+   72 |   GETMEM(seq->source_seq,nsource_seq,last_alloc,SOURCE_SEQ_BUFFER_CHUNK,LPOSourceInfo_T);
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:159:5: note: in expansion of macro ‘CALLOC’
+  159 |     CALLOC(seq->source_seq[i].sequence,seq->source_seq[i].length+1,char);
+      |     ^~~~~~
+In file included from seq_util.cpp:2:
+seq_util.cpp: In function ‘int read_score_matrix(char*, ResidueScoreMatrix_T*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+seq_util.cpp:170:3: note: in expansion of macro ‘CALLOC’
+  170 |   CALLOC (m->gap_penalty_x, m->max_gap_length+2, LPOScore_T);
+      |   ^~~~~~
+In file included from msa_format.h:17,
+                 from msa_format.cpp:17:
+msa_format.cpp: In function ‘LPOSequence_T* read_clustal(FILE*, const char*, FILE*, int, int, ResidueScoreMatrix_T*)’:
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:169:7: note: in expansion of macro ‘REALLOC’
+  169 |       REALLOC (seq_names, n_seqs, char *);
+      |       ^~~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+default.h:242:5: note: in expansion of macro ‘CALLOC’
+  242 |     CALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~
+stringptr.cpp:40:3: note: in expansion of macro ‘GETMEM’
+   40 |   GETMEM(s1->p,total_len,
+      |   ^~~~~~
+black_flag.cpp:33:26: warning: format ‘%s’ expects argument of type ‘char*’, but argument 7 has type ‘std::string’ {aka ‘std::__cxx11::basic_string<char>’} [-Wformat=]
+   33 |     PRINT_DEBUG(1,(DBOUT,"black_flag: %s %s:%s %s %s,%d\n%s\nend_black_flag\n",
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+default.h:128:57: note: in definition of macro ‘PRINT_DEBUG’
+  128 | #define PRINT_DEBUG(CODE,MESSAGE) {if (CODE<=1) fprintf MESSAGE ;}
+      |                                                         ^~~~~~~
+In file included from remove_bundle.cpp:4:
+remove_bundle.cpp: In function ‘int compact_links(LPOLetterLink_T*, int*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+remove_bundle.cpp:16:3: note: in expansion of macro ‘CALLOC’
+   16 |   CALLOC(link,1,LPOLetterLink_T);
+      |   ^~~~~~
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+align_lpo2.cpp: In function ‘void trace_back_lpo_alignment(int, int, DPMove_T**, LPOLetterLink_T**, LPOLetterRef_T, LPOLetterRef_T, LPOLetterRef_T**, LPOLetterRef_T**)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:96:3: note: in expansion of macro ‘CALLOC’
+   96 |   CALLOC (x_al, len_x, LPOLetterRef_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+black_flag.cpp:33:52: note: format string is defined here
+   33 |     PRINT_DEBUG(1,(DBOUT,"black_flag: %s %s:%s %s %s,%d\n%s\nend_black_flag\n",
+      |                                                   ~^
+      |                                                    |
+      |                                                    char*
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:73:3: note: in expansion of macro ‘CALLOC’
+   73 |   CALLOC(pos_count,nsource_seq,int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+lpo.cpp: In function ‘int save_lpo_source(LPOSequence_T*, char*, char*, int, int, int, int, LPONumericData_T*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+default.h:213:5: note: in expansion of macro ‘CALLOC’
+  213 |     CALLOC(memptr,BUF,ATYPE) } \
+      |     ^~~~~~
+lpo.cpp:189:3: note: in expansion of macro ‘REBUFF’
+  189 |   REBUFF(seq->source_seq,seq->nsource_seq,SOURCE_SEQ_BUFFER_CHUNK,
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+seq_util.cpp:171:3: note: in expansion of macro ‘CALLOC’
+  171 |   CALLOC (m->gap_penalty_y, m->max_gap_length+2, LPOScore_T);
+      |   ^~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:171:7: note: in expansion of macro ‘REALLOC’
+  171 |       REALLOC (seq_titles, n_seqs, char *);
+      |       ^~~~~~~
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+default.h:246:5: note: in expansion of macro ‘REALLOC’
+  246 |     REALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~~
+stringptr.cpp:40:3: note: in expansion of macro ‘GETMEM’
+   40 |   GETMEM(s1->p,total_len,
+      |   ^~~~~~
+black_flag.cpp:45:26: warning: format ‘%s’ expects argument of type ‘char*’, but argument 6 has type ‘std::string’ {aka ‘std::__cxx11::basic_string<char>’} [-Wformat=]
+   45 |     PRINT_DEBUG(1,(DBOUT,"black_flag: %s %s:%s %s %s,%d\n%s\nend_black_flag\n",
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+default.h:128:57: note: in definition of macro ‘PRINT_DEBUG’
+  128 | #define PRINT_DEBUG(CODE,MESSAGE) {if (CODE<=1) fprintf MESSAGE ;}
+      |                                                         ^~~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+remove_bundle.cpp: In function ‘int compact_sources(LPOLetterSource_T*, int, LPOSourceInfo_T*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+remove_bundle.cpp:59:3: note: in expansion of macro ‘CALLOC’
+   59 |   CALLOC(source,1,LPOLetterSource_T);
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:97:3: note: in expansion of macro ‘CALLOC’
+   97 |   CALLOC (y_al, len_y, LPOLetterRef_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+lpo_format.cpp: In function ‘LPOSequence_T* read_lpo_select(FILE*, FILE*, int, int)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:159:3: note: in expansion of macro ‘CALLOC’
+  159 |   CALLOC(seq,1,LPOSequence_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:174:7: note: in expansion of macro ‘REALLOC’
+  174 |       REALLOC (aln_mat, n_seqs, char *);
+      |       ^~~~~~~
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+black_flag.cpp:45:49: note: format string is defined here
+   45 |     PRINT_DEBUG(1,(DBOUT,"black_flag: %s %s:%s %s %s,%d\n%s\nend_black_flag\n",
+      |                                                ~^
+      |                                                 |
+      |                                                 char*
+In file included from lpo.h:6,
+                 from main.cpp:1:
+main.cpp: In function ‘int main(int, char**)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+main.cpp:212:3: note: in expansion of macro ‘CALLOC’
+  212 |   CALLOC (input_seqs, max_input_seqs, LPOSequence_T *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+default.h:216:5: note: in expansion of macro ‘REALLOC’
+  216 |     REALLOC(memptr,(NUM)+(BUF),ATYPE); \
+      |     ^~~~~~~
+lpo.cpp:189:3: note: in expansion of macro ‘REBUFF’
+  189 |   REBUFF(seq->source_seq,seq->nsource_seq,SOURCE_SEQ_BUFFER_CHUNK,
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+black_flag.cpp:45:26: warning: format ‘%s’ expects argument of type ‘char*’, but argument 7 has type ‘std::string’ {aka ‘std::__cxx11::basic_string<char>’} [-Wformat=]
+   45 |     PRINT_DEBUG(1,(DBOUT,"black_flag: %s %s:%s %s %s,%d\n%s\nend_black_flag\n",
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+default.h:128:57: note: in definition of macro ‘PRINT_DEBUG’
+  128 | #define PRINT_DEBUG(CODE,MESSAGE) {if (CODE<=1) fprintf MESSAGE ;}
+      |                                                         ^~~~~~~
+stringptr.cpp: In function ‘char* stringptr_cpy(stringptr*, const char*)’:
+default.h:148:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 6 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  148 |       fprintf(stderr,"%s, line %d: *** invalid memory request: %s[%d].\n",\
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  149 |               __FILE__,__LINE__,STRINGIFY(memptr),(N));   \
+      |                                                   ~~~
+default.h:242:5: note: in expansion of macro ‘CALLOC’
+  242 |     CALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~
+stringptr.cpp:67:3: note: in expansion of macro ‘GETMEM’
+   67 |   GETMEM(s1->p,strlen(s2)+1,s1->last_alloc,STRINGPTR_BUFFER_CHUNK,char);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+remove_bundle.cpp: In function ‘int remove_bundle(LPOSequence_T*, int, int)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+remove_bundle.cpp:128:3: note: in expansion of macro ‘CALLOC’
+  128 |   CALLOC(old_to_new,seq->length,int); /* CREATE MAPPING ARRAY */
+      |   ^~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+main.cpp:250:9: note: in expansion of macro ‘REALLOC’
+  250 |         REALLOC (input_seqs, max_input_seqs, LPOSequence_T *);
+      |         ^~~~~~~
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+align_lpo2.cpp: In function ‘LPOScore_T align_lpo(LPOSequence_T*, LPOSequence_T*, ResidueScoreMatrix_T*, LPOLetterRef_T**, LPOLetterRef_T**, int)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:185:3: note: in expansion of macro ‘CALLOC’
+  185 |   CALLOC (next_gap_array, max_gap_length + 2, int);
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:170:3: note: in expansion of macro ‘CALLOC’
+  170 |   CALLOC(seq->letter,length,LPOLetter_T);
+      |   ^~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:176:7: note: in expansion of macro ‘REALLOC’
+  176 |       REALLOC (aln_lengths, n_seqs, int);
+      |       ^~~~~~~
+black_flag.cpp:45:52: note: format string is defined here
+   45 |     PRINT_DEBUG(1,(DBOUT,"black_flag: %s %s:%s %s %s,%d\n%s\nend_black_flag\n",
+      |                                                   ~^
+      |                                                    |
+      |                                                    char*
+default.h:148:68: note: format string is defined here
+  148 |       fprintf(stderr,"%s, line %d: *** invalid memory request: %s[%d].\n",\
+      |                                                                   ~^
+      |                                                                    |
+      |                                                                    int
+      |                                                                   %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+lpo.cpp: In function ‘int* save_lpo_source_list(LPOSequence_T*, int, LPOSourceInfo_T*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:213:3: note: in expansion of macro ‘CALLOC’
+  213 |   CALLOC(list,nsource_seq,int);
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:186:3: note: in expansion of macro ‘CALLOC’
+  186 |   CALLOC (next_perp_gap_array, max_gap_length + 2, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:155:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  155 |     fprintf(stderr,"Unable to meet request: %s[%d]\n",STRINGIFY(memptr),(N));    \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                   ~~~
+default.h:242:5: note: in expansion of macro ‘CALLOC’
+  242 |     CALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~
+stringptr.cpp:67:3: note: in expansion of macro ‘GETMEM’
+   67 |   GETMEM(s1->p,strlen(s2)+1,s1->last_alloc,STRINGPTR_BUFFER_CHUNK,char);
+      |   ^~~~~~
+black_flag.cpp: In function ‘void black_flag_init_args(int, char**, char*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+black_flag.cpp:109:3: note: in expansion of macro ‘CALLOC’
+  109 |   CALLOC(Program_name,len,char);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+In file included from default.h:16:
+main.cpp:254:30: warning: format ‘%s’ expects argument of type ‘char*’, but argument 3 has type ‘FILE*’ [-Wformat=]
+  254 |       WARN_MSG(USERR,(ERRTXT,"Error reading PO list file %s.\nExiting",
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  255 |                       po_list_file),"$Revision: 1.2.2.9 $");
+      |                       ~~~~~~~~~~~~
+      |                       |
+      |                       FILE*
+black_flag.h:213:10: note: in definition of macro ‘WARN_MSG’
+  213 | (sprintf MESSAGE,\
+      |          ^~~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+default.h:242:5: note: in expansion of macro ‘CALLOC’
+  242 |     CALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~
+lpo_format.cpp:171:3: note: in expansion of macro ‘GETMEM’
+  171 |   GETMEM(seq->source_seq,nsource_seq,last_alloc,SOURCE_SEQ_BUFFER_CHUNK,LPOSourceInfo_T);
+      |   ^~~~~~
+default.h:185:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 6 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  185 |       fprintf(stderr,"%s, line %d: *** invalid memory request: %s[%d].\n",\
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                       |
+      |                                                       size_t {aka long unsigned int}
+  186 |               __FILE__,__LINE__,STRINGIFY(memptr),(NUM));   \
+      |                                                   ~~~~~
+msa_format.cpp:185:5: note: in expansion of macro ‘REALLOC’
+  185 |     REALLOC (aln_mat[curr_seq], aln_lengths[curr_seq] + strlen(aln), char);
+      |     ^~~~~~~
+default.h:155:49: note: format string is defined here
+  155 |     fprintf(stderr,"Unable to meet request: %s[%d]\n",STRINGIFY(memptr),(N));    \
+      |                                                ~^
+      |                                                 |
+      |                                                 int
+      |                                                %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+lpo.cpp: In function ‘LPOLetterLink_T* add_lpo_link(LPOLetterLink_T*, LPOLetterRef_T)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:238:3: note: in expansion of macro ‘CALLOC’
+  238 |   CALLOC(list->more,1,LPOLetterLink_T); /* ADD ENTRY TO LINKED LIST */
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:199:3: note: in expansion of macro ‘CALLOC’
+  199 |   CALLOC (move, len_y, DPMove_T *);
+      |   ^~~~~~
+main.cpp:254:59: note: format string is defined here
+  254 |       WARN_MSG(USERR,(ERRTXT,"Error reading PO list file %s.\nExiting",
+      |                                                          ~^
+      |                                                           |
+      |                                                           char*
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:185:68: note: format string is defined here
+  185 |       fprintf(stderr,"%s, line %d: *** invalid memory request: %s[%d].\n",\
+      |                                                                   ~^
+      |                                                                    |
+      |                                                                    int
+      |                                                                   %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~
+default.h:242:5: note: in expansion of macro ‘CALLOC’
+  242 |     CALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~
+stringptr.cpp:67:3: note: in expansion of macro ‘GETMEM’
+   67 |   GETMEM(s1->p,strlen(s2)+1,s1->last_alloc,STRINGPTR_BUFFER_CHUNK,char);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+main.cpp:284:7: note: in expansion of macro ‘REALLOC’
+  284 |       REALLOC (input_seqs, max_input_seqs, LPOSequence_T *);
+      |       ^~~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+default.h:246:5: note: in expansion of macro ‘REALLOC’
+  246 |     REALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~~
+lpo_format.cpp:171:3: note: in expansion of macro ‘GETMEM’
+  171 |   GETMEM(seq->source_seq,nsource_seq,last_alloc,SOURCE_SEQ_BUFFER_CHUNK,LPOSourceInfo_T);
+      |   ^~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~
+msa_format.cpp:185:5: note: in expansion of macro ‘REALLOC’
+  185 |     REALLOC (aln_mat[curr_seq], aln_lengths[curr_seq] + strlen(aln), char);
+      |     ^~~~~~~
+default.h:156:32: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                               ~^
+      |                                |
+      |                                int
+      |                               %ld
+lpo.cpp: In function ‘void add_lpo_sources(LPOLetterSource_T*, LPOLetterSource_T*, int*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:252:7: note: in expansion of macro ‘CALLOC’
+  252 |       CALLOC(new_s->more,1,LPOLetterSource_T);
+      |       ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:201:5: note: in expansion of macro ‘CALLOC’
+  201 |     CALLOC (move[i], len_x, DPMove_T);
+      |     ^~~~~~
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:197:34: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                 ~^
+      |                                  |
+      |                                  int
+      |                                 %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+default.h:242:5: note: in expansion of macro ‘CALLOC’
+  242 |     CALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~
+stringptr.cpp:67:3: note: in expansion of macro ‘GETMEM’
+   67 |   GETMEM(s1->p,strlen(s2)+1,s1->last_alloc,STRINGPTR_BUFFER_CHUNK,char);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+In file included from heaviest_bundle.cpp:3:
+heaviest_bundle.cpp: In function ‘LPOLetterRef_T* heaviest_bundle(int, LPOLetter_T*, int, LPOSourceInfo_T*, int*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+heaviest_bundle.cpp:27:3: note: in expansion of macro ‘CALLOC’
+   27 |   CALLOC(path,len,LPOLetterRef_T); /* GET MEMORY FOR DYNAMIC PROGRAMMING */
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+In file included from buildup_lpo.cpp:2:
+buildup_lpo.cpp: In function ‘int clip_unaligned_ends(LPOSequence_T*, LPOLetterRef_T*, int, LPOLetter_T*, LPOLetterRef_T*, int*, int*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+buildup_lpo.cpp:148:3: note: in expansion of macro ‘CALLOC’
+  148 |   CALLOC(temp,seq->length,LPOLetter_T); /* ALLOCATE NEW letter[] COPY */
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:172:3: note: in expansion of macro ‘CALLOC’
+  172 |   CALLOC(pos_count,nsource_seq,int);
+      |   ^~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:185:5: note: in expansion of macro ‘REALLOC’
+  185 |     REALLOC (aln_mat[curr_seq], aln_lengths[curr_seq] + strlen(aln), char);
+      |     ^~~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+lpo.cpp: In function ‘void reindex_lpo_source_seqs(LPOSequence_T*, int*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:270:3: note: in expansion of macro ‘CALLOC’
+  270 |   CALLOC (map, len, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:204:3: note: in expansion of macro ‘CALLOC’
+  204 |   CALLOC (init_col_score, len_y+1, DPScore_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:185:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 6 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  185 |       fprintf(stderr,"%s, line %d: *** invalid memory request: %s[%d].\n",\
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  186 |               __FILE__,__LINE__,STRINGIFY(memptr),(NUM));   \
+      |                                                   ~~~~~
+default.h:246:5: note: in expansion of macro ‘REALLOC’
+  246 |     REALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~~
+stringptr.cpp:67:3: note: in expansion of macro ‘GETMEM’
+   67 |   GETMEM(s1->p,strlen(s2)+1,s1->last_alloc,STRINGPTR_BUFFER_CHUNK,char);
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+heaviest_bundle.cpp:28:3: note: in expansion of macro ‘CALLOC’
+   28 |   CALLOC(score,len,LPOScore_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:196:3: note: in expansion of macro ‘CALLOC’
+  196 |   CALLOC(iseq_compact,nsource_seq,int);
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:271:3: note: in expansion of macro ‘CALLOC’
+  271 |   CALLOC (invmap, len, int);
+      |   ^~~~~~
+buildup_lpo.cpp: In function ‘SeqPairScore_T* read_seqpair_scorefile(int, LPOSequence_T**, ResidueScoreMatrix_T*, LPOScore_T (*)(int, int, LPOLetter_T*, LPOLetter_T*, ResidueScoreMatrix_T*), int, int, FILE*, int*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+buildup_lpo.cpp:329:3: note: in expansion of macro ‘CALLOC’
+  329 |   CALLOC (adj_score, nseq, int);
+      |   ^~~~~~
+default.h:185:68: note: format string is defined here
+  185 |       fprintf(stderr,"%s, line %d: *** invalid memory request: %s[%d].\n",\
+      |                                                                   ~^
+      |                                                                    |
+      |                                                                    int
+      |                                                                   %ld
+msa_format.cpp: In function ‘LPOSequence_T* read_pir(FILE*, const char*, FILE*, int, int, ResidueScoreMatrix_T*)’:
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:248:7: note: in expansion of macro ‘REALLOC’
+  248 |       REALLOC (seq_names, n_seqs, char *);
+      |       ^~~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~
+default.h:246:5: note: in expansion of macro ‘REALLOC’
+  246 |     REALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~~
+stringptr.cpp:67:3: note: in expansion of macro ‘GETMEM’
+   67 |   GETMEM(s1->p,strlen(s2)+1,s1->last_alloc,STRINGPTR_BUFFER_CHUNK,char);
+      |   ^~~~~~
+In file included from create_seq.cpp:3:
+create_seq.cpp: In function ‘int create_seq(int, Sequence_T**, char*, char*, char*, int)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+default.h:213:5: note: in expansion of macro ‘CALLOC’
+  213 |     CALLOC(memptr,BUF,ATYPE) } \
+      |     ^~~~~~
+create_seq.cpp:29:3: note: in expansion of macro ‘REBUFF’
+   29 |   REBUFF(*p_seq,nseq,SEQUENCE_BUFFER_CHUNK,Sequence_T); /* ALLOCATE MEMORY*/
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:207:3: note: in expansion of macro ‘CALLOC’
+  207 |   CALLOC (curr_score, len_x+1, DPScore_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:197:34: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                 ~^
+      |                                  |
+      |                                  int
+      |                                 %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+heaviest_bundle.cpp:29:3: note: in expansion of macro ‘CALLOC’
+   29 |   CALLOC(contains_pos,nsource_seq,int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:197:3: note: in expansion of macro ‘CALLOC’
+  197 |   CALLOC(last_pos,nsource_seq,int);
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+buildup_lpo.cpp:332:3: note: in expansion of macro ‘CALLOC’
+  332 |   CALLOC (score_list, max_nscore, SeqPairScore_T);
+      |   ^~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:250:7: note: in expansion of macro ‘REALLOC’
+  250 |       REALLOC (seq_titles, n_seqs, char *);
+      |       ^~~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+default.h:246:5: note: in expansion of macro ‘REALLOC’
+  246 |     REALLOC(memptr,((NUM)+1)-((NUM)+1)%(BUF)+(BUF),TYPE);\
+      |     ^~~~~~~
+stringptr.cpp:67:3: note: in expansion of macro ‘GETMEM’
+   67 |   GETMEM(s1->p,strlen(s2)+1,s1->last_alloc,STRINGPTR_BUFFER_CHUNK,char);
+      |   ^~~~~~
+lpo.cpp: In function ‘int reindex_lpo_fusion(int, LPOLetter_T*, int, LPOLetter_T*, LPOLetterRef_T*, LPOLetterRef_T*, LPOLetterRef_T*, LPOLetterRef_T*, int, int, float)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:427:3: note: in expansion of macro ‘CALLOC’
+  427 |   CALLOC(do_fuse,len_y,char); /* MARK POSITIONS TO FUSE seq_y TO seq_x */
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+default.h:216:5: note: in expansion of macro ‘REALLOC’
+  216 |     REALLOC(memptr,(NUM)+(BUF),ATYPE); \
+      |     ^~~~~~~
+create_seq.cpp:29:3: note: in expansion of macro ‘REBUFF’
+   29 |   REBUFF(*p_seq,nseq,SEQUENCE_BUFFER_CHUNK,Sequence_T); /* ALLOCATE MEMORY*/
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo2.cpp:209:3: note: in expansion of macro ‘CALLOC’
+  209 |   CALLOC (prev_score, len_x+1, DPScore_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+lpo.cpp: In function ‘LPOSequence_T* copy_fuse_lpo_remap(LPOSequence_T*, LPOSequence_T*, LPOLetterRef_T*, LPOLetterRef_T*, int, LPOLetterRef_T*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:500:3: note: in expansion of macro ‘CALLOC’
+  500 |   CALLOC(new_seq,1,LPOSequence_T); /* CREATE A NEW HOLDER */
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+heaviest_bundle.cpp:67:3: note: in expansion of macro ‘CALLOC’
+   67 |   CALLOC(best_path,len,LPOLetterRef_T); /* MEMORY FOR STORING BEST PATH */
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:198:3: note: in expansion of macro ‘CALLOC’
+  198 |   CALLOC(match_pos,nsource_seq,int);
+      |   ^~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+buildup_lpo.cpp:355:9: note: in expansion of macro ‘REALLOC’
+  355 |         REALLOC (score_list, max_nscore, SeqPairScore_T);
+      |         ^~~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:252:7: note: in expansion of macro ‘REALLOC’
+  252 |       REALLOC (aln_mat, n_seqs, char *);
+      |       ^~~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:501:3: note: in expansion of macro ‘CALLOC’
+  501 |   CALLOC(new_x,len_x,LPOLetterRef_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+buildup_lpo.cpp:376:9: note: in expansion of macro ‘REALLOC’
+  376 |         REALLOC (score_list, max_nscore, SeqPairScore_T);
+      |         ^~~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+heaviest_bundle.cpp: In function ‘int assign_sequence_bundle_id(int, LPOLetterRef_T*, LPOSequence_T*, int, float)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+heaviest_bundle.cpp:90:3: note: in expansion of macro ‘CALLOC’
+   90 |   CALLOC(bundle_count,seq->nsource_seq,int);
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:229:3: note: in expansion of macro ‘CALLOC’
+  229 |   CALLOC(link_list,seq->length,int); /*TEMPORARY DATA FOR COMPACTION MAPPING */
+      |   ^~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:254:7: note: in expansion of macro ‘REALLOC’
+  254 |       REALLOC (aln_lengths, n_seqs, int);
+      |       ^~~~~~~
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:502:3: note: in expansion of macro ‘CALLOC’
+  502 |   CALLOC(new_y,len_y,LPOLetterRef_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+buildup_lpo.cpp:396:9: note: in expansion of macro ‘REALLOC’
+  396 |         REALLOC (score_list, max_nscore, SeqPairScore_T);
+      |         ^~~~~~~
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:230:3: note: in expansion of macro ‘CALLOC’
+  230 |   CALLOC(pos_compact,seq->length,int);
+      |   ^~~~~~
+default.h:185:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 6 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  185 |       fprintf(stderr,"%s, line %d: *** invalid memory request: %s[%d].\n",\
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  186 |               __FILE__,__LINE__,STRINGIFY(memptr),(NUM));   \
+      |                                                   ~~~~~
+msa_format.cpp:268:7: note: in expansion of macro ‘REALLOC’
+  268 |       REALLOC (aln_mat[curr_seq], aln_lengths[curr_seq] + strlen(aln), char);
+      |       ^~~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:505:3: note: in expansion of macro ‘CALLOC’
+  505 |   CALLOC(new_lpo,new_len,LPOLetter_T); /* ALLOCATE NEW LINEARIZED PO */
+      |   ^~~~~~
+buildup_lpo.cpp: In function ‘LPOSequence_T* buildup_progressive_lpo(int, LPOSequence_T**, ResidueScoreMatrix_T*, int, int, char*, LPOScore_T (*)(int, int, LPOLetter_T*, LPOLetter_T*, ResidueScoreMatrix_T*), int, int, FILE*, FILE*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+buildup_lpo.cpp:447:3: note: in expansion of macro ‘CALLOC’
+  447 |   CALLOC(seq_cluster,nseq,int);  /* MAPS SEQS (or CLUSTERS) TO CLUSTER THEY'RE IN */
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:185:68: note: format string is defined here
+  185 |       fprintf(stderr,"%s, line %d: *** invalid memory request: %s[%d].\n",\
+      |                                                                   ~^
+      |                                                                    |
+      |                                                                    int
+      |                                                                   %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:231:3: note: in expansion of macro ‘CALLOC’
+  231 |   CALLOC(ring_old,seq->length,int);
+      |   ^~~~~~
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 3 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~
+msa_format.cpp:268:7: note: in expansion of macro ‘REALLOC’
+  268 |       REALLOC (aln_mat[curr_seq], aln_lengths[curr_seq] + strlen(aln), char);
+      |       ^~~~~~~
+default.h:197:34: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                 ~^
+      |                                  |
+      |                                  int
+      |                                 %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+buildup_lpo.cpp:448:3: note: in expansion of macro ‘CALLOC’
+  448 |   CALLOC(seq_id_in_cluster,nseq,int);  /* INDEXES SEQS (or CLUSTERS) WITHIN EACH CLUSTER */
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+lpo.cpp: In function ‘LPOSequence_T* copy_lpo(LPOSequence_T*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:564:3: note: in expansion of macro ‘CALLOC’
+  564 |   CALLOC(x_to_y,holder_x->length,LPOLetterRef_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:268:7: note: in expansion of macro ‘REALLOC’
+  268 |       REALLOC (aln_mat[curr_seq], aln_lengths[curr_seq] + strlen(aln), char);
+      |       ^~~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+buildup_lpo.cpp:449:3: note: in expansion of macro ‘CALLOC’
+  449 |   CALLOC(cluster_size,nseq,int);  /* COUNTS SEQS IN SAME CLUSTER (updated w/ merges) */
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+lpo_format.cpp: In function ‘int xlate_lpo_to_al(LPOSequence_T*, int, char*, int, char, char***, char**, char**)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:353:3: note: in expansion of macro ‘CALLOC’
+  353 |   CALLOC(seq_pos,seq->nsource_seq,char *); /* ALLOCATE MAP ARRAY*/
+      |   ^~~~~~
+msa_format.cpp: In function ‘LPOSequence_T* lpo_from_aln_mat(int, char**, char**, char**, int*, int, ResidueScoreMatrix_T*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:318:3: note: in expansion of macro ‘CALLOC’
+  318 |   CALLOC (column_ids, n_seqs+1, int *);
+      |   ^~~~~~
+lpo.cpp: In function ‘LPOSequence_T* fuse_lpo_remap(LPOSequence_T*, LPOSequence_T*, LPOLetterRef_T*, LPOLetterRef_T*, int, LPOLetterRef_T*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:618:3: note: in expansion of macro ‘CALLOC’
+  618 |   CALLOC(new_x,len_x,LPOLetterRef_T);
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+buildup_lpo.cpp:450:3: note: in expansion of macro ‘CALLOC’
+  450 |   CALLOC(initial_nseq,nseq,int);  /* COUNTS SEQS INITIALLY IN EACH CLUSTER (not updated w/ merges) */
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:354:3: note: in expansion of macro ‘CALLOC’
+  354 |   CALLOC(p,seq->nsource_seq*nring,char);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:319:3: note: in expansion of macro ‘CALLOC’
+  319 |   CALLOC (res_ids, n_seqs+1, int *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo.cpp:619:3: note: in expansion of macro ‘CALLOC’
+  619 |   CALLOC(new_y,len_y,LPOLetterRef_T);
+      |   ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+buildup_lpo.cpp:540:5: note: in expansion of macro ‘CALLOC’
+  540 |     CALLOC (perm, nseq_tot, int);
+      |     ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+lpo_format.cpp:374:5: note: in expansion of macro ‘CALLOC’
+  374 |     CALLOC(include_in_save,nring,char); /* BLANK FLAGS: WHAT RINGS TO SHOW*/
+      |     ^~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:326:5: note: in expansion of macro ‘CALLOC’
+  326 |     CALLOC (column_ids[i], max_aln_length, int);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+lpo.cpp:622:3: note: in expansion of macro ‘REALLOC’
+  622 |   REALLOC(seq_x,new_len,LPOLetter_T); /* EXPAND seq_x TO HOLD FUSED LPO */
+      |   ^~~~~~~
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:327:5: note: in expansion of macro ‘CALLOC’
+  327 |     CALLOC (res_ids[i], max_aln_length, int);
+      |     ^~~~~~
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:334:3: note: in expansion of macro ‘CALLOC’
+  334 |   CALLOC (consens_row, max_aln_length, char);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:347:3: note: in expansion of macro ‘CALLOC’
+  347 |   CALLOC (lposeq, 1, LPOSequence_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:351:3: note: in expansion of macro ‘CALLOC’
+  351 |   CALLOC (lposeq->sequence, max_aln_length+1, char);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:369:3: note: in expansion of macro ‘REALLOC’
+  369 |   REALLOC (lposeq->sequence, len+1, char);
+      |   ^~~~~~~
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:375:5: note: in expansion of macro ‘CALLOC’
+  375 |     CALLOC (curr_seq, 1, LPOSequence_T);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:380:5: note: in expansion of macro ‘CALLOC’
+  380 |     CALLOC (curr_seq->sequence, aln_lengths[i]+1, char);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:197:22: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~       ~~~~~~~~~~~~~
+      |                                                         |
+      |                                                         long unsigned int
+msa_format.cpp:398:5: note: in expansion of macro ‘REALLOC’
+  398 |     REALLOC (curr_seq->sequence, len+1, char);
+      |     ^~~~~~~
+default.h:197:39: note: format string is defined here
+  197 |       fprintf(stderr,"requested %d x %d bytes \n",(NUM),sizeof(ATYPE));   \
+      |                                      ~^
+      |                                       |
+      |                                       int
+      |                                      %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:406:5: note: in expansion of macro ‘CALLOC’
+  406 |     CALLOC (al_x, len, int);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:407:5: note: in expansion of macro ‘CALLOC’
+  407 |     CALLOC (al_y, lposeq->length, int);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+msa_format.cpp: In function ‘int filter_sequence_set(int, FILE*, int, char**, char**, char**, int*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+msa_format.cpp:485:3: note: in expansion of macro ‘CALLOC’
+  485 |   CALLOC (keep_seq, n_seqs, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+In file included from align_lpo_po2.cpp:2:
+align_lpo_po2.cpp: In function ‘void get_lpo_stats(LPOSequence_T*, int*, int*, int**, int**, int*, LPOLetterLink_T***)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:77:3: note: in expansion of macro ‘CALLOC’
+   77 |   CALLOC (node_type, len, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:78:3: note: in expansion of macro ‘CALLOC’
+   78 |   CALLOC (refs_from_right, len, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:79:3: note: in expansion of macro ‘CALLOC’
+   79 |   CALLOC (tmp, len, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:80:3: note: in expansion of macro ‘CALLOC’
+   80 |   CALLOC (left_links, len, LPOLetterLink_T *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:109:7: note: in expansion of macro ‘CALLOC’
+  109 |       CALLOC (left_links[i], 1, LPOLetterLink_T);
+      |       ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+align_lpo_po2.cpp: In function ‘void trace_back_lpo_alignment(int, int, DPMove_T**, LPOLetterLink_T**, LPOLetterLink_T**, LPOLetterRef_T, LPOLetterRef_T, LPOLetterRef_T**, LPOLetterRef_T**)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:158:3: note: in expansion of macro ‘CALLOC’
+  158 |   CALLOC (x_al, len_x, LPOLetterRef_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:159:3: note: in expansion of macro ‘CALLOC’
+  159 |   CALLOC (y_al, len_y, LPOLetterRef_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+align_lpo_po2.cpp: In function ‘void accelerator_outer_loop_predecessor(int, int*, int*, int*, DPScore_T*, LPOLetter_T*, LPOLetter_T*, int, int*, int*, int*, int*, LPOScore_T*, LPOScore_T*, LPOLetterLink_T**, LPOLetterLink_T**, LPOLetterLink_T*, LPOLetterLink_T*, DPMove_T**, DPMove_T*, int, DPScore_T**, DPScore_T*, DPScore_T*, DPScore_T*, LPOScore_T*, LPOScore_T*, int*, int*, int*, int, LPOScore_T (*)(int, int, LPOLetter_T*, LPOLetter_T*, ResidueScoreMatrix_T*), ResidueScoreMatrix_T*, int, int*, int*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:809:5: note: in expansion of macro ‘CALLOC’
+  809 |     CALLOC (score_rows[i], len_x+1, DPScore_T);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+align_lpo_po2.cpp: In function ‘void accelerator_outer_loop(int, int*, int*, int*, DPScore_T*, LPOLetter_T*, LPOLetter_T*, int, int*, int*, int*, int*, LPOScore_T*, LPOScore_T*, LPOLetterLink_T**, LPOLetterLink_T**, LPOLetterLink_T*, LPOLetterLink_T*, DPMove_T**, DPMove_T*, int, DPScore_T**, DPScore_T*, DPScore_T*, DPScore_T*, LPOScore_T*, LPOScore_T*, int*, int*, int*, int, LPOScore_T (*)(int, int, LPOLetter_T*, LPOLetter_T*, ResidueScoreMatrix_T*), ResidueScoreMatrix_T*, int, int*, int*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:864:5: note: in expansion of macro ‘CALLOC’
+  864 |     CALLOC (score_rows[i], len_x+1, DPScore_T);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+align_lpo_po2.cpp: In function ‘LPOScore_T align_lpo_po_GenDP(LPOSequence_T*, LPOSequence_T*, ResidueScoreMatrix_T*, LPOLetterRef_T**, LPOLetterRef_T**, LPOScore_T (*)(int, int, LPOLetter_T*, LPOLetter_T*, ResidueScoreMatrix_T*), int, FILE*, FILE*)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1354:3: note: in expansion of macro ‘CALLOC’
+ 1354 |   CALLOC (move, len_y, DPMove_T *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1356:5: note: in expansion of macro ‘CALLOC’
+ 1356 |     CALLOC (move[i], len_x, DPMove_T);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1362:3: note: in expansion of macro ‘CALLOC’
+ 1362 |   CALLOC (score_rows, len_y+1, DPScore_T *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1365:5: note: in expansion of macro ‘CALLOC’
+ 1365 |     CALLOC (score_rows[i], len_x+1, DPScore_T);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+align_lpo_po2.cpp: In function ‘LPOScore_T align_lpo_po_accelerator(LPOSequence_T*, LPOSequence_T*, ResidueScoreMatrix_T*, LPOLetterRef_T**, LPOLetterRef_T**, LPOScore_T (*)(int, int, LPOLetter_T*, LPOLetter_T*, ResidueScoreMatrix_T*), int)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1628:3: note: in expansion of macro ‘CALLOC’
+ 1628 |   CALLOC (next_gap_array, max_gap_length + 2, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1629:3: note: in expansion of macro ‘CALLOC’
+ 1629 |   CALLOC (next_perp_gap_array, max_gap_length + 2, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1646:3: note: in expansion of macro ‘CALLOC’
+ 1646 |   CALLOC (move, len_y, DPMove_T *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1648:5: note: in expansion of macro ‘CALLOC’
+ 1648 |     CALLOC (move[i], len_x, DPMove_T);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1651:3: note: in expansion of macro ‘CALLOC’
+ 1651 |   CALLOC (init_col_score, len_y+1, DPScore_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1654:3: note: in expansion of macro ‘CALLOC’
+ 1654 |   CALLOC (score_rows, len_y+1, DPScore_T *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1656:3: note: in expansion of macro ‘CALLOC’
+ 1656 |   CALLOC (score_rows[-1], len_x+1, DPScore_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+align_lpo_po2.cpp: In function ‘LPOScore_T align_lpo_po(LPOSequence_T*, LPOSequence_T*, ResidueScoreMatrix_T*, LPOLetterRef_T**, LPOLetterRef_T**, LPOScore_T (*)(int, int, LPOLetter_T*, LPOLetter_T*, ResidueScoreMatrix_T*), int)’:
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1830:3: note: in expansion of macro ‘CALLOC’
+ 1830 |   CALLOC (next_gap_array, max_gap_length + 2, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1831:3: note: in expansion of macro ‘CALLOC’
+ 1831 |   CALLOC (next_perp_gap_array, max_gap_length + 2, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1860:3: note: in expansion of macro ‘CALLOC’
+ 1860 |   CALLOC (move, len_y, DPMove_T *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1862:5: note: in expansion of macro ‘CALLOC’
+ 1862 |     CALLOC (move[i], len_x, DPMove_T);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1865:3: note: in expansion of macro ‘CALLOC’
+ 1865 |   CALLOC (init_col_score, len_y+1, DPScore_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1868:3: note: in expansion of macro ‘CALLOC’
+ 1868 |   CALLOC (score_rows, len_y+1, DPScore_T *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1870:3: note: in expansion of macro ‘CALLOC’
+ 1870 |   CALLOC (score_rows[-1], len_x+1, DPScore_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:1925:5: note: in expansion of macro ‘CALLOC’
+ 1925 |     CALLOC (score_rows[i], len_x+1, DPScore_T);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+align_lpo_po2.cpp:2069:44: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 4 has type ‘int’ [-Wformat=]
+ 2069 |     fprintf (stderr, "aligned (%d nodes, %ld edges) to (%d nodes, %ld edges): ", len_x, n_edges_x, len_y, n_edges_y);
+      |                                          ~~^                                            ~~~~~~~~~
+      |                                            |                                            |
+      |                                            long int                                     int
+      |                                          %d
+align_lpo_po2.cpp:2069:69: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 6 has type ‘int’ [-Wformat=]
+ 2069 |     fprintf (stderr, "aligned (%d nodes, %ld edges) to (%d nodes, %ld edges): ", len_x, n_edges_x, len_y, n_edges_y);
+      |                                                                   ~~^                                     ~~~~~~~~~
+      |                                                                     |                                     |
+      |                                                                     long int                              int
+      |                                                                   %d
+align_lpo_po2.cpp: In function ‘LPOScore_T align_lpo_po_original(LPOSequence_T*, LPOSequence_T*, ResidueScoreMatrix_T*, LPOLetterRef_T**, LPOLetterRef_T**, LPOScore_T (*)(int, int, LPOLetter_T*, LPOLetter_T*, ResidueScoreMatrix_T*), int)’:
+align_lpo_po2.cpp:2163:36: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 3 has type ‘int’ [-Wformat=]
+ 2163 |   fprintf (stdout, "sequence x:  %ld nodes, %ld edges, %ld rows at most --> %ld mem\n", len_x, n_edges_x, max_rows_alloced_x, max_rows_alloced_x * len_y);
+      |                                  ~~^                                                    ~~~~~
+      |                                    |                                                    |
+      |                                    long int                                             int
+      |                                  %d
+align_lpo_po2.cpp:2163:47: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 4 has type ‘int’ [-Wformat=]
+ 2163 |   fprintf (stdout, "sequence x:  %ld nodes, %ld edges, %ld rows at most --> %ld mem\n", len_x, n_edges_x, max_rows_alloced_x, max_rows_alloced_x * len_y);
+      |                                             ~~^                                                ~~~~~~~~~
+      |                                               |                                                |
+      |                                               long int                                         int
+      |                                             %d
+align_lpo_po2.cpp:2163:58: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 5 has type ‘int’ [-Wformat=]
+ 2163 |   fprintf (stdout, "sequence x:  %ld nodes, %ld edges, %ld rows at most --> %ld mem\n", len_x, n_edges_x, max_rows_alloced_x, max_rows_alloced_x * len_y);
+      |                                                        ~~^                                                ~~~~~~~~~~~~~~~~~~
+      |                                                          |                                                |
+      |                                                          long int                                         int
+      |                                                        %d
+align_lpo_po2.cpp:2163:79: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 6 has type ‘int’ [-Wformat=]
+ 2163 |   fprintf (stdout, "sequence x:  %ld nodes, %ld edges, %ld rows at most --> %ld mem\n", len_x, n_edges_x, max_rows_alloced_x, max_rows_alloced_x * len_y);
+      |                                                                             ~~^                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                                               |                                                                  |
+      |                                                                               long int                                                           int
+      |                                                                             %d
+align_lpo_po2.cpp:2164:36: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 3 has type ‘int’ [-Wformat=]
+ 2164 |   fprintf (stdout, "sequence y:  %ld nodes, %ld edges, %ld rows at most --> %ld mem\n", len_y, n_edges_y, max_rows_alloced_y, max_rows_alloced_y * len_x);
+      |                                  ~~^                                                    ~~~~~
+      |                                    |                                                    |
+      |                                    long int                                             int
+      |                                  %d
+align_lpo_po2.cpp:2164:47: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 4 has type ‘int’ [-Wformat=]
+ 2164 |   fprintf (stdout, "sequence y:  %ld nodes, %ld edges, %ld rows at most --> %ld mem\n", len_y, n_edges_y, max_rows_alloced_y, max_rows_alloced_y * len_x);
+      |                                             ~~^                                                ~~~~~~~~~
+      |                                               |                                                |
+      |                                               long int                                         int
+      |                                             %d
+align_lpo_po2.cpp:2164:58: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 5 has type ‘int’ [-Wformat=]
+ 2164 |   fprintf (stdout, "sequence y:  %ld nodes, %ld edges, %ld rows at most --> %ld mem\n", len_y, n_edges_y, max_rows_alloced_y, max_rows_alloced_y * len_x);
+      |                                                        ~~^                                                ~~~~~~~~~~~~~~~~~~
+      |                                                          |                                                |
+      |                                                          long int                                         int
+      |                                                        %d
+align_lpo_po2.cpp:2164:79: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 6 has type ‘int’ [-Wformat=]
+ 2164 |   fprintf (stdout, "sequence y:  %ld nodes, %ld edges, %ld rows at most --> %ld mem\n", len_y, n_edges_y, max_rows_alloced_y, max_rows_alloced_y * len_x);
+      |                                                                             ~~^                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                                               |                                                                  |
+      |                                                                               long int                                                           int
+      |                                                                             %d
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:2170:3: note: in expansion of macro ‘CALLOC’
+ 2170 |   CALLOC (next_gap_array, max_gap_length + 2, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:2171:3: note: in expansion of macro ‘CALLOC’
+ 2171 |   CALLOC (next_perp_gap_array, max_gap_length + 2, int);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:2197:3: note: in expansion of macro ‘CALLOC’
+ 2197 |   CALLOC (move, len_y, DPMove_T *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:2199:5: note: in expansion of macro ‘CALLOC’
+ 2199 |     CALLOC (move[i], len_x, DPMove_T);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:2202:3: note: in expansion of macro ‘CALLOC’
+ 2202 |   CALLOC (init_col_score, len_y+1, DPScore_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:2205:3: note: in expansion of macro ‘CALLOC’
+ 2205 |   CALLOC (score_rows, len_y+1, DPScore_T *);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:2207:3: note: in expansion of macro ‘CALLOC’
+ 2207 |   CALLOC (score_rows[-1], len_x+1, DPScore_T);
+      |   ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+default.h:156:20: warning: format ‘%d’ expects argument of type ‘int’, but argument 4 has type ‘long unsigned int’ [-Wformat=]
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~     ~~~~~~~~~~~~~
+      |                                                     |
+      |                                                     long unsigned int
+align_lpo_po2.cpp:2256:5: note: in expansion of macro ‘CALLOC’
+ 2256 |     CALLOC (score_rows[i], len_x+1, DPScore_T);
+      |     ^~~~~~
+default.h:156:37: note: format string is defined here
+  156 |     fprintf(stderr,"requested %d x %d bytes \n",(N),sizeof(ATYPE));   \
+      |                                    ~^
+      |                                     |
+      |                                     int
+      |                                    %ld
+align_lpo_po2.cpp:2387:44: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 4 has type ‘int’ [-Wformat=]
+ 2387 |     fprintf (stderr, "aligned (%d nodes, %ld edges) to (%d nodes, %ld edges): ", len_x, n_edges_x, len_y, n_edges_y);
+      |                                          ~~^                                            ~~~~~~~~~
+      |                                            |                                            |
+      |                                            long int                                     int
+      |                                          %d
+align_lpo_po2.cpp:2387:69: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 6 has type ‘int’ [-Wformat=]
+ 2387 |     fprintf (stderr, "aligned (%d nodes, %ld edges) to (%d nodes, %ld edges): ", len_x, n_edges_x, len_y, n_edges_y);
+      |                                                                   ~~^                                     ~~~~~~~~~
+      |                                                                     |                                     |
+      |                                                                     long int                              int
+      |                                                                   %d
+rm -f liblpo.a
+ar rc liblpo.a ../..//comp_decoder.o ../..//alu_32.o ../..//compute_unit_32.o black_flag.o seq_util.o fasta_format.o msa_format.o align_lpo2.o align_lpo_po2.o buildup_lpo.o lpo.o heaviest_bundle.o lpo_format.o create_seq.o remove_bundle.o numeric_data.o stringptr.o
+ranlib liblpo.a
+g++ -o poa align_score.o main.o -llpo  -L.  -I../../ 
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o): in function `compute_unit_32::execute_8bit(int*, int*)':
+/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:59:(.text+0x725): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:59:(.text+0x780): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:59:(.text+0x7b8): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:59:(.text+0x8a4): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:59:(.text+0x8f0): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o):/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:59: more undefined references to `__asan_report_load1' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o): in function `compute_unit_32::execute_8bit(int*, int*)':
+/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:22:(.text+0x9e6): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:21:(.text+0x9ee): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:26:(.text+0x9f3): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:25:(.text+0x9f8): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:24:(.text+0x9fd): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o):/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:23: more undefined references to `__asan_report_load4' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o): in function `compute_unit_32::execute_8bit(int*, int*)':
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0xa25): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0xa36): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0xa47): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0xa58): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0xa69): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o):/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29: more undefined references to `__asan_report_store_n' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o): in function `compute_unit_32::execute_8bit(int*, int*)':
+/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:58:(.text+0xaa8): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:58:(.text+0xab0): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:58:(.text+0xabc): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:58:(.text+0xac8): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:58:(.text+0xacd): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:58:(.text+0xad5): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:58:(.text+0xae1): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:58:(.text+0xaed): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:58:(.text+0xaf9): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o): in function `compute_unit_32::execute(int*, int*)':
+/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:86:(.text+0xdf2): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:85:(.text+0xdf7): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:84:(.text+0xdff): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:83:(.text+0xe04): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:82:(.text+0xe09): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o):/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:81: more undefined references to `__asan_report_load4' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o): in function `compute_unit_32::LUT_init()':
+/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:636:(.text+0x76c2): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:635:(.text+0x76ca): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:634:(.text+0x76d2): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:633:(.text+0x76da): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:632:(.text+0x76e2): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o):/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:631: more undefined references to `__asan_report_store4' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o): in function `compute_unit_32::compute_unit_32()':
+/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3:(.text+0x94c4): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3:(.text+0x94c9): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3:(.text+0x94ce): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3:(.text+0x94d3): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3:(.text+0x94d8): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o):/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3: more undefined references to `__asan_report_store1' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o): in function `compute_unit_32::compute_unit_32()':
+/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3:(.text+0x9541): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3:(.text+0x9546): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3:(.text+0x954b): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3:(.text+0x9550): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3:(.text+0x9555): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o):/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:3: more undefined references to `__asan_report_store4' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o): in function `compute_unit_32::compute_unit_32()':
+(.text.unlikely+0x9): undefined reference to `__asan_handle_no_return'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(compute_unit_32.o): in function `_sub_I_00099_0':
+/mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:638:(.text.startup+0x9): undefined reference to `__asan_init'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/compute_unit_32.cpp:638:(.text.startup+0xf): undefined reference to `__asan_version_mismatch_check_v8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(comp_decoder.o): in function `comp_decoder::execute(long, int*, int*, int*, int*)':
+/mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:6:(.text+0x46): undefined reference to `__asan_option_detect_stack_use_after_return'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:31:(.text+0x4cb): undefined reference to `__asan_handle_no_return'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:24:(.text+0x4dd): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:24:(.text+0x4e5): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:24:(.text+0x4ed): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:19:(.text+0x4f5): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:19:(.text+0x4fd): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(comp_decoder.o):/mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:19: more undefined references to `__asan_report_store4' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(comp_decoder.o): in function `comp_decoder::execute(long, int*, int*, int*, int*)':
+/mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:23:(.text+0x531): undefined reference to `__asan_report_store8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:17:(.text+0x53a): undefined reference to `__asan_report_store8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:17:(.text+0x543): undefined reference to `__asan_report_store8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:17:(.text+0x54c): undefined reference to `__asan_report_store8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:23:(.text+0x558): undefined reference to `__asan_report_store8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:6:(.text+0x5c9): undefined reference to `__asan_stack_malloc_2'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:23:(.text+0x617): undefined reference to `__asan_report_store8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:17:(.text+0x620): undefined reference to `__asan_report_store8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:17:(.text+0x629): undefined reference to `__asan_report_store8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:17:(.text+0x632): undefined reference to `__asan_report_store8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:27:(.text+0x63a): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:30:(.text+0x63f): undefined reference to `__asan_report_load8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(comp_decoder.o): in function `_sub_D_00099_0':
+/mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:38:(.text.exit+0x11): undefined reference to `__asan_unregister_globals'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(comp_decoder.o): in function `_sub_I_00099_1':
+/mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:38:(.text.startup+0x9): undefined reference to `__asan_init'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:38:(.text.startup+0xe): undefined reference to `__asan_version_mismatch_check_v8'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/comp_decoder.cpp:38:(.text.startup+0x20): undefined reference to `__asan_register_globals'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::execute_8bit(int, int, int)':
+/mnt/r/code/570/GenDP/gendp/alu_32.cpp:32:(.text+0x5a0): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:37:(.text+0x77b): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:42:(.text+0x953): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::execute_8bit(int, int, int)':
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0x960): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0x96d): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0x97a): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::execute_8bit(int, int, int)':
+/mnt/r/code/570/GenDP/gendp/alu_32.cpp:32:(.text+0x982): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:32:(.text+0x98a): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:32:(.text+0x992): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:32:(.text+0x99a): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:32:(.text+0x9a2): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:32:(.text+0x9aa): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:32:(.text+0x9b2): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:47:(.text+0x9ba): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:27:(.text+0x9c2): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:27:(.text+0x9ca): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:47:(.text+0x9d2): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:47:(.text+0x9da): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:32:(.text+0x9e2): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:27:(.text+0x9ea): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:27:(.text+0x9f2): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:27:(.text+0x9fa): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:27:(.text+0xa02): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:27:(.text+0xa0a): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:27:(.text+0xa12): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:27:(.text+0xa1a): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:42:(.text+0xa22): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:42:(.text+0xa2a): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:42:(.text+0xa32): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:42:(.text+0xa3a): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:42:(.text+0xa42): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:42:(.text+0xa4a): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:42:(.text+0xa52): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:42:(.text+0xa5a): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:37:(.text+0xa62): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:37:(.text+0xa6a): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:37:(.text+0xa72): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:37:(.text+0xa7a): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:37:(.text+0xa82): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:37:(.text+0xa8a): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:37:(.text+0xa92): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:37:(.text+0xa9a): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::execute_4input_8bit(int, int, int, int, int)':
+/mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0xdc3): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:177:(.text+0x1381): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:182:(.text+0x1427): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x14db): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:167:(.text+0x1692): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x177c): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1836): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1964): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1a26): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1a5e): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1a88): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1acb): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1b13): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::execute_4input_8bit(int, int, int, int, int)':
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0x1bed): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0x1bfa): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0x1c07): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0x1c14): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:(.text+0x1c21): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::execute_4input_8bit(int, int, int, int, int)':
+/mnt/r/code/570/GenDP/gendp/alu_32.cpp:182:(.text+0x1c29): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:167:(.text+0x1c31): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:167:(.text+0x1c39): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:167:(.text+0x1c41): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:167:(.text+0x1c49): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:167:(.text+0x1c51): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:167:(.text+0x1c59): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:167:(.text+0x1c61): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:177:(.text+0x1c69): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:177:(.text+0x1c71): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:177:(.text+0x1c79): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:177:(.text+0x1c81): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:177:(.text+0x1c89): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:177:(.text+0x1c91): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:177:(.text+0x1c99): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:177:(.text+0x1ca1): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:172:(.text+0x1ca9): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:172:(.text+0x1cb1): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:172:(.text+0x1cb9): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:172:(.text+0x1cc1): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:172:(.text+0x1cc9): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:172:(.text+0x1cd1): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:172:(.text+0x1cd9): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:172:(.text+0x1ce1): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1ce9): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1cf1): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1cf9): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:162:(.text+0x1d01): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:162:(.text+0x1d09): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1d11): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o):/mnt/r/code/570/GenDP/gendp/alu_32.cpp:187: more undefined references to `__asan_report_load1' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::execute_4input_8bit(int, int, int, int, int)':
+/mnt/r/code/570/GenDP/gendp/alu_32.cpp:182:(.text+0x1d29): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1d31): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1d39): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1d41): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1d49): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:187:(.text+0x1d51): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1d59): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1d61): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1d69): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1d71): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1d79): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1d81): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1d89): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:172:(.text+0x1d91): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:162:(.text+0x1d99): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:162:(.text+0x1da1): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:162:(.text+0x1da9): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:162:(.text+0x1db1): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:162:(.text+0x1db9): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:162:(.text+0x1dc1): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:162:(.text+0x1dc9): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1dd1): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1dd9): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:192:(.text+0x1de1): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::logSumTable_init()':
+/mnt/r/code/570/GenDP/gendp/alu_32.cpp:309:(.text+0x2166): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:308:(.text+0x216e): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:307:(.text+0x2176): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:306:(.text+0x217e): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:305:(.text+0x2186): undefined reference to `__asan_report_store4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o):/mnt/r/code/570/GenDP/gendp/alu_32.cpp:304: more undefined references to `__asan_report_store4' follow
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::alu_32()':
+/mnt/r/code/570/GenDP/gendp/alu_32.cpp:3:(.text+0x2381): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:3:(.text+0x2386): undefined reference to `__asan_report_store1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:3:(.text+0x2393): undefined reference to `__asan_report_store_n'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::ilog2_32(unsigned int)':
+/mnt/r/code/570/GenDP/gendp/alu_32.cpp:315:(.text+0x240c): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:315:(.text+0x2414): undefined reference to `__asan_report_load1'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::execute(int, int, int)':
+/mnt/r/code/570/GenDP/gendp/alu_32.cpp:126:(.text+0x24d1): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:125:(.text+0x25c7): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `alu_32::execute_4input(int, int, int, int, int)':
+/mnt/r/code/570/GenDP/gendp/alu_32.cpp:268:(.text+0x279f): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:269:(.text+0x27a7): undefined reference to `__asan_report_load4'
+/usr/bin/x86_64-linux-gnu-ld.bfd: ./liblpo.a(alu_32.o): in function `_sub_I_00099_0':
+/mnt/r/code/570/GenDP/gendp/alu_32.cpp:317:(.text.startup+0x9): undefined reference to `__asan_init'
+/usr/bin/x86_64-linux-gnu-ld.bfd: /mnt/r/code/570/GenDP/gendp/alu_32.cpp:317:(.text.startup+0xf): undefined reference to `__asan_version_mismatch_check_v8'
+collect2: error: ld returned 1 exit status
+make: *** [Makefile:57: poa] Error 1

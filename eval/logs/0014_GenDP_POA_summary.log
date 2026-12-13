@@ -1,0 +1,9 @@
+# RUN 0014: GenDP POA: summary
+# start 2026-11-18 16:45:56   cwd /mnt/r/code/570/GenDP/gendp
+# command: bash /mnt/r/code/570/eval/gendp_baseline/poa_summary.sh | tee /mnt/r/code/570/eval/gendp_baseline/poa_summary.txt; tail -2 /mnt/r/code/570/eval/gendp_baseline/poa_throughput.txt
+
+tasks 100, alignments (records) 1308, simulated 1208, skipped 100 (poa.cpp:285 loops i < poa_input_index, so the last record of each task never runs)
+non-empty correctness files: 0
+simulated alignments 1208  cells 420624051  cycles 5797078952  cells/cycle (one 4-PE array) 0.073  cells/cycle/PE 0.018
+POA Simulation results verified.
+POA Throughput: 3434.280 MCUPS/mm2

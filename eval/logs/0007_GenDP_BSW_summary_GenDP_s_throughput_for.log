@@ -1,0 +1,10 @@
+# RUN 0007: GenDP BSW: summary (GenDP's throughput formula)
+# start 2026-11-12 12:28:17   cwd /mnt/r/code/570/GenDP/gendp
+# command: python3 /mnt/r/code/570/eval/gendp_baseline/bsw_summary.py /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt command:
+45576549 /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt | tee /mnt/r/code/570/eval/gendp_baseline/bsw_51200_summary.txt
+
+Traceback (most recent call last):
+  File "/mnt/r/code/570/eval/gendp_baseline/bsw_summary.py", line 8, in <module>
+    cells = int(sys.argv[2]); t = cyc / (1024**3)
+ValueError: invalid literal for int() with base 10: 'command:'
+bash: line 2: 45576549: command not found

@@ -1,0 +1,5 @@
+# RUN 0005: GenDP BSW: correctness vs golden (empty = 0 mismatches)
+# start 2026-11-12 12:28:12   cwd /mnt/r/code/570/GenDP/gendp
+# command: python3 scripts/bsw_check_correctness.py /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_output.txt /mnt/r/code/570/GenDP/gendp-datasets/bsw_147_1m_8bit_output.txt | tee /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt; echo "mismatch lines: $(wc -l < /mnt/r/code/570/eval/gendp_baseline/bsw_51200_correctness.txt)"
+
+mismatch lines: 0

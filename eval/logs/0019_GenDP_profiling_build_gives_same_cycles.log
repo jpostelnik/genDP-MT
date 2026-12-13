@@ -1,0 +1,6 @@
+# RUN 0019: GenDP profiling build gives same cycles as normal build (first 16 batches)
+# start 2026-11-18 16:47:43   cwd /mnt/r/code/570/GenDP/gendp
+# command: grep ^cycle /mnt/r/code/570/eval/gendp_profile/bsw64_profile.txt | head -16 | awk '{s+=$NF} END{print "profile build:", s}'; grep ^cycle /mnt/r/code/570/eval/gendp_baseline/bsw_51200_sim_result.txt | head -16 | awk '{s+=$NF} END{print "normal build: ", s}'
+
+profile build: 31570
+normal build:  31570
